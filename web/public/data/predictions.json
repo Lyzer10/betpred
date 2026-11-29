@@ -13785,7 +13785,7 @@
               "betpawa_price_id": "1603372717",
               "fair_odds": 1.26,
               "price_warning": false,
-              "won": null
+              "won": false
             },
             {
               "date": "2026-11-29",
@@ -13810,7 +13810,7 @@
             }
           ],
           "final": true,
-          "status": "pending",
+          "status": "lost",
           "locked": false,
           "booking_code": "CP1O5CN"
         },
@@ -20203,7 +20203,7 @@
           "betpawa_price_id": "1603372717",
           "fair_odds": 1.26,
           "price_warning": false,
-          "won": null
+          "won": false
         },
         {
           "date": "2026-11-29",
@@ -20228,7 +20228,7 @@
         }
       ],
       "final": true,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "round": "2026-11-29",
@@ -20617,6 +20617,35 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-11-29",
+      "home": "Corum",
+      "away": "Kocaelispor",
+      "score": [
+        0,
+        1
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": false,
+        "away_win": true,
+        "over_0.5": true,
+        "over_1.5": false,
+        "over_2.5": false,
+        "over_3.5": false,
+        "under_2.5": true,
+        "under_3.5": true,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": false,
+        "away_1up": true,
+        "home_first": false,
+        "away_first": true,
+        "double_1x": false,
+        "double_x2": true,
+        "double_12": true
+      }
+    },
     {
       "date": "2026-11-28",
       "home": "Guimaraes",
@@ -53535,7 +53564,7 @@
     {
       "date": "2026-11-29",
       "fixtures": 34,
-      "settled": 0
+      "settled": 1
     },
     {
       "date": "2026-11-28",
@@ -55300,8 +55329,8 @@
     "balance": 6390,
     "staked": 18000,
     "returned": 9390,
-    "pending_stake": 6000,
-    "profit": -2610,
+    "pending_stake": 4500,
+    "profit": -4110,
     "tiers": {
       "trial": {
         "slips": 3,
@@ -55324,8 +55353,8 @@
       "medium": {
         "slips": 3,
         "won": 0,
-        "lost": 2,
-        "pending": 1,
+        "lost": 3,
+        "pending": 0,
         "staked": 4500,
         "returned": 0.0,
         "profit": -4500
@@ -55426,7 +55455,7 @@
         "tier": "medium",
         "stake": 1500,
         "odds": 3.51,
-        "status": "pending",
+        "status": "lost",
         "returned": 0
       },
       {

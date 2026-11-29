@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T11:31:33.899576Z",
+ "generated_at": "2026-11-29T11:47:02.027349Z",
  "matches": [
   {
    "league": "EPL",
@@ -266,7 +266,7 @@
    "home": "Udinese",
    "away": "Fiorentina",
    "home_lineup": {
-    "formation": "3-4-2-1",
+    "formation": "3-5-2",
     "starters": [
      {
       "name": "Maduka Okoye",
@@ -299,10 +299,16 @@
       "formation_place": 8
      },
      {
-      "name": "Jesper Karlström",
-      "number": "8",
+      "name": "Sandi Lovric",
+      "number": "4",
       "position": "CM-R",
       "formation_place": 7
+     },
+     {
+      "name": "Jesper Karlström",
+      "number": "8",
+      "position": "AM",
+      "formation_place": 11
      },
      {
       "name": "Hassane Kamara",
@@ -317,20 +323,14 @@
       "formation_place": 2
      },
      {
-      "name": "Nicolò Zaniolo",
-      "number": "10",
-      "position": "F",
-      "formation_place": 9
-     },
-     {
       "name": "Jurgen Ekkelenkamp",
       "number": "32",
       "position": "CF-L",
-      "formation_place": 11
+      "formation_place": 9
      },
      {
-      "name": "Sandi Lovric",
-      "number": "4",
+      "name": "Nicolò Zaniolo",
+      "number": "10",
       "position": "CF-R",
       "formation_place": 10
      }
@@ -491,7 +491,7 @@
       "name": "Niccolò Turnone",
       "number": "77",
       "position": "SUB",
-      "formation_place": null
+      "formation_place": 0
      },
      {
       "name": "Luca Lezzerini",
@@ -1381,15 +1381,6 @@
    "slug": "fra.1",
    "espn_date": "20261129",
    "event_id": "401876389"
-  },
-  {
-   "league": "EREDIV",
-   "home": "PSV Eindhoven",
-   "away": "Go Ahead Eagles",
-   "kickoff_utc": "2026-11-28T17:45:00Z",
-   "slug": "ned.1",
-   "espn_date": "20261128",
-   "event_id": "401875531"
   },
   {
    "league": "EREDIV",

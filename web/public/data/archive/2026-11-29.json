@@ -7860,7 +7860,35 @@
      "fair_odds": 1.1,
      "betpawa_odds": 1.11
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     1,
+     5
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": false,
+     "away_win": true,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": false,
+     "double_x2": true,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401882794"
+   }
   },
   {
    "league": {
@@ -12821,7 +12849,7 @@
      "betpawa_price_id": "1593008119",
      "fair_odds": 1.25,
      "price_warning": false,
-     "won": null
+     "won": true
     },
     {
      "date": "2026-11-29",
@@ -12907,7 +12935,7 @@
      "betpawa_price_id": "1593007574",
      "fair_odds": 1.13,
      "price_warning": false,
-     "won": null
+     "won": true
     },
     {
      "date": "2026-11-29",
@@ -13098,7 +13126,7 @@
      "betpawa_price_id": "1593007557",
      "fair_odds": 1.21,
      "price_warning": false,
-     "won": null
+     "won": true
     },
     {
      "date": "2026-11-29",

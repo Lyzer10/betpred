@@ -13954,8 +13954,12 @@
             "margin": null,
             "time": "11:30",
             "kickoff_utc": "2026-11-29T11:30:00Z",
-            "won": null,
-            "betpawa_price_id": "1592680052"
+            "won": false,
+            "betpawa_price_id": "1592680052",
+            "score": [
+              1,
+              0
+            ]
           },
           {
             "match_id": "SERIEA|2026-11-29|Sassuolo|Napoli",
@@ -14031,7 +14035,7 @@
           }
         ],
         "final": true,
-        "status": "pending",
+        "status": "lost",
         "locked": false,
         "booking_code": "D5OGNJF"
       }
@@ -20672,6 +20676,35 @@
         "away_first": true,
         "double_1x": false,
         "double_x2": true,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "home": "Udinese",
+      "away": "Fiorentina",
+      "score": [
+        1,
+        0
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": false,
+        "over_2.5": false,
+        "over_3.5": false,
+        "under_2.5": true,
+        "under_3.5": true,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": false,
         "double_12": true
       }
     },
@@ -53593,7 +53626,7 @@
     {
       "date": "2026-11-29",
       "fixtures": 34,
-      "settled": 2
+      "settled": 3
     },
     {
       "date": "2026-11-28",
@@ -55358,14 +55391,14 @@
     "balance": 6390,
     "staked": 18000,
     "returned": 9390,
-    "pending_stake": 4500,
-    "profit": -4110,
+    "pending_stake": 3500,
+    "profit": -5110,
     "tiers": {
       "trial": {
         "slips": 3,
         "won": 1,
-        "lost": 1,
-        "pending": 1,
+        "lost": 2,
+        "pending": 0,
         "staked": 3000,
         "returned": 3040.0,
         "profit": 40
@@ -55468,7 +55501,7 @@
         "tier": "trial",
         "stake": 1000,
         "odds": 3.01,
-        "status": "pending",
+        "status": "lost",
         "returned": 0
       },
       {

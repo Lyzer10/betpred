@@ -8012,7 +8012,7 @@
               "betpawa_price_id": "1592662593",
               "fair_odds": 1.06,
               "price_warning": false,
-              "won": null
+              "won": true
             }
           ],
           "final": true,
@@ -8098,7 +8098,7 @@
               "betpawa_price_id": "1592662596",
               "fair_odds": 1.12,
               "price_warning": false,
-              "won": null
+              "won": true
             },
             {
               "date": "2026-11-29",
@@ -14462,7 +14462,7 @@
           "betpawa_price_id": "1592662593",
           "fair_odds": 1.06,
           "price_warning": false,
-          "won": null
+          "won": true
         }
       ],
       "final": true,
@@ -14550,7 +14550,7 @@
           "betpawa_price_id": "1592662596",
           "fair_odds": 1.12,
           "price_warning": false,
-          "won": null
+          "won": true
         },
         {
           "date": "2026-11-29",
@@ -15717,6 +15717,35 @@
         "away_first": true,
         "double_1x": false,
         "double_x2": true,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "home": "Roma",
+      "away": "Monza",
+      "score": [
+        4,
+        0
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": false,
         "double_12": true
       }
     },
@@ -48638,7 +48667,7 @@
     {
       "date": "2026-11-29",
       "fixtures": 34,
-      "settled": 23
+      "settled": 24
     },
     {
       "date": "2026-11-28",

@@ -5174,7 +5174,35 @@
      "fair_odds": 1.32,
      "betpawa_odds": 1.26
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     0,
+     0
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": true,
+     "away_win": false,
+     "over_0.5": false,
+     "over_1.5": false,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": false,
+     "btts_no": true,
+     "home_1up": false,
+     "away_1up": false,
+     "home_first": false,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": true,
+     "double_12": false
+    },
+    "source": "ESPN",
+    "event_id": "401874992"
+   }
   },
   {
    "league": {
@@ -5484,7 +5512,35 @@
      "fair_odds": 1.33,
      "betpawa_odds": 1.29
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     0,
+     2
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": false,
+     "away_win": true,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": false,
+     "btts_no": true,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": false,
+     "double_x2": true,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401876393"
+   }
   },
   {
    "league": {
@@ -5794,7 +5850,35 @@
      "fair_odds": 1.28,
      "betpawa_odds": 1.22
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     0,
+     1
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": false,
+     "away_win": true,
+     "over_0.5": true,
+     "over_1.5": false,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": false,
+     "btts_no": true,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": false,
+     "double_x2": true,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401879231"
+   }
   },
   {
    "league": {
@@ -12618,7 +12702,7 @@
      "betpawa_price_id": "1592679314",
      "fair_odds": 1.56,
      "price_warning": false,
-     "won": null
+     "won": false
     },
     {
      "date": "2026-11-29",
@@ -12644,7 +12728,7 @@
    ],
    "final": true,
    "locked": true,
-   "status": "pending"
+   "status": "lost"
   },
   "medium": {
    "total_odds": 3.51,
@@ -12704,7 +12788,7 @@
      "betpawa_price_id": "1592679331",
      "fair_odds": 1.31,
      "price_warning": false,
-     "won": null
+     "won": false
     },
     {
      "date": "2026-11-29",
@@ -12895,7 +12979,7 @@
      "betpawa_price_id": "1592679328",
      "fair_odds": 1.2,
      "price_warning": false,
-     "won": null
+     "won": true
     }
    ],
    "final": true,
@@ -12962,8 +13046,12 @@
     "margin": null,
     "time": "14:00",
     "kickoff_utc": "2026-11-29T14:00:00Z",
-    "won": null,
-    "betpawa_price_id": "1592679686"
+    "won": false,
+    "betpawa_price_id": "1592679686",
+    "score": [
+     0,
+     0
+    ]
    },
    {
     "match_id": "JUPILER|2026-11-29|St Truiden|Genk",

@@ -7991,7 +7991,7 @@
               "betpawa_price_id": "1592679314",
               "fair_odds": 1.56,
               "price_warning": false,
-              "won": null
+              "won": false
             },
             {
               "date": "2026-11-29",
@@ -8016,7 +8016,7 @@
             }
           ],
           "final": true,
-          "status": "pending",
+          "status": "lost",
           "locked": true
         },
         "medium": {
@@ -8077,7 +8077,7 @@
               "betpawa_price_id": "1592679331",
               "fair_odds": 1.31,
               "price_warning": false,
-              "won": null
+              "won": false
             },
             {
               "date": "2026-11-29",
@@ -8268,7 +8268,7 @@
               "betpawa_price_id": "1592679328",
               "fair_odds": 1.2,
               "price_warning": false,
-              "won": null
+              "won": true
             }
           ],
           "final": true,
@@ -8335,8 +8335,12 @@
             "margin": null,
             "time": "14:00",
             "kickoff_utc": "2026-11-29T14:00:00Z",
-            "won": null,
-            "betpawa_price_id": "1592679686"
+            "won": false,
+            "betpawa_price_id": "1592679686",
+            "score": [
+              0,
+              0
+            ]
           },
           {
             "match_id": "JUPILER|2026-11-29|St Truiden|Genk",
@@ -14437,7 +14441,7 @@
           "betpawa_price_id": "1592679314",
           "fair_odds": 1.56,
           "price_warning": false,
-          "won": null
+          "won": false
         },
         {
           "date": "2026-11-29",
@@ -14462,7 +14466,7 @@
         }
       ],
       "final": true,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "round": "2026-11-29",
@@ -14525,7 +14529,7 @@
           "betpawa_price_id": "1592679331",
           "fair_odds": 1.31,
           "price_warning": false,
-          "won": null
+          "won": false
         },
         {
           "date": "2026-11-29",
@@ -14718,7 +14722,7 @@
           "betpawa_price_id": "1592679328",
           "fair_odds": 1.2,
           "price_warning": false,
-          "won": null
+          "won": true
         }
       ],
       "final": true,
@@ -15308,6 +15312,93 @@
         "double_1x": true,
         "double_x2": true,
         "double_12": false
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "home": "Sassuolo",
+      "away": "Napoli",
+      "score": [
+        0,
+        0
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": true,
+        "away_win": false,
+        "over_0.5": false,
+        "over_1.5": false,
+        "over_2.5": false,
+        "over_3.5": false,
+        "under_2.5": true,
+        "under_3.5": true,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": false,
+        "away_1up": false,
+        "home_first": false,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": true,
+        "double_12": false
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "home": "Auxerre",
+      "away": "Marseille",
+      "score": [
+        0,
+        2
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": false,
+        "away_win": true,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": false,
+        "over_3.5": false,
+        "under_2.5": true,
+        "under_3.5": true,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": false,
+        "away_1up": true,
+        "home_first": false,
+        "away_first": true,
+        "double_1x": false,
+        "double_x2": true,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "home": "Brighton",
+      "away": "Newcastle",
+      "score": [
+        0,
+        1
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": false,
+        "away_win": true,
+        "over_0.5": true,
+        "over_1.5": false,
+        "over_2.5": false,
+        "over_3.5": false,
+        "under_2.5": true,
+        "under_3.5": true,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": false,
+        "away_1up": true,
+        "home_first": false,
+        "away_first": true,
+        "double_1x": false,
+        "double_x2": true,
+        "double_12": true
       }
     },
     {
@@ -48228,7 +48319,7 @@
     {
       "date": "2026-11-29",
       "fixtures": 34,
-      "settled": 9
+      "settled": 12
     },
     {
       "date": "2026-11-28",
@@ -49993,8 +50084,8 @@
     "balance": 6390,
     "staked": 18000,
     "returned": 9390,
-    "pending_stake": 3500,
-    "profit": -5110,
+    "pending_stake": 1000,
+    "profit": -7610,
     "tiers": {
       "trial": {
         "slips": 3,
@@ -50008,8 +50099,8 @@
       "safe": {
         "slips": 3,
         "won": 1,
-        "lost": 1,
-        "pending": 1,
+        "lost": 2,
+        "pending": 0,
         "staked": 7500,
         "returned": 6350.0,
         "profit": -1150
@@ -50111,7 +50202,7 @@
         "tier": "safe",
         "stake": 2500,
         "odds": 2.53,
-        "status": "pending",
+        "status": "lost",
         "returned": 0
       },
       {

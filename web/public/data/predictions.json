@@ -3057,7 +3057,7 @@
               "betpawa_price_id": "1604286143",
               "fair_odds": 1.22,
               "price_warning": false,
-              "won": null
+              "won": false
             },
             {
               "date": "2026-11-30",
@@ -3082,7 +3082,7 @@
             }
           ],
           "final": true,
-          "status": "pending",
+          "status": "lost",
           "locked": false,
           "booking_code": "ZDBCJC8"
         }
@@ -9093,7 +9093,7 @@
           "betpawa_price_id": "1604286143",
           "fair_odds": 1.22,
           "price_warning": false,
-          "won": null
+          "won": false
         },
         {
           "date": "2026-11-30",
@@ -9118,10 +9118,39 @@
         }
       ],
       "final": true,
-      "status": "pending"
+      "status": "lost"
     }
   ],
   "results": [
+    {
+      "date": "2026-11-30",
+      "home": "Goztep",
+      "away": "Trabzonspor",
+      "score": [
+        0,
+        1
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": false,
+        "away_win": true,
+        "over_0.5": true,
+        "over_1.5": false,
+        "over_2.5": false,
+        "over_3.5": false,
+        "under_2.5": true,
+        "under_3.5": true,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": false,
+        "away_1up": true,
+        "home_first": false,
+        "away_first": true,
+        "double_1x": false,
+        "double_x2": true,
+        "double_12": true
+      }
+    },
     {
       "date": "2026-11-29",
       "home": "Porto",
@@ -43026,7 +43055,7 @@
     {
       "date": "2026-11-30",
       "fixtures": 7,
-      "settled": 0
+      "settled": 1
     },
     {
       "date": "2026-11-29",
@@ -44796,8 +44825,8 @@
     "balance": 390,
     "staked": 24000,
     "returned": 9390,
-    "pending_stake": 6000,
-    "profit": -8610,
+    "pending_stake": 5000,
+    "profit": -9610,
     "tiers": {
       "trial": {
         "slips": 4,
@@ -44829,8 +44858,8 @@
       "big": {
         "slips": 4,
         "won": 0,
-        "lost": 3,
-        "pending": 1,
+        "lost": 4,
+        "pending": 0,
         "staked": 4000,
         "returned": 0.0,
         "profit": -4000
@@ -44962,7 +44991,7 @@
         "tier": "big",
         "stake": 1000,
         "odds": 8.14,
-        "status": "pending",
+        "status": "lost",
         "returned": 0
       }
     ]

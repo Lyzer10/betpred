@@ -5632,105 +5632,17 @@
   {
     "round": "2026-11-30",
     "tier": "safe",
-    "generated_at": "2026-11-30T10:02:41.795577Z",
-    "total_odds": 2.52,
-    "win_probability": 0.4612,
+    "generated_at": "2026-11-30T15:03:08.069100Z",
+    "total_odds": 2.51,
+    "win_probability": 0.4727,
     "odds_source": "betpawa",
-    "expected_value": 0.1625,
-    "kelly": 0.1069,
+    "expected_value": 0.186,
+    "kelly": 0.1233,
     "price_warning": false,
     "flexi": [
       {
         "min_correct": 2,
-        "probability": 0.8862
-      }
-    ],
-    "legs": [
-      {
-        "date": "2026-11-30",
-        "time": "19:45",
-        "kickoff_utc": "2026-11-30T19:45:00Z",
-        "league": {
-          "code": "SERIEA",
-          "name": "Serie A",
-          "country": "Italy"
-        },
-        "home": "Cagliari",
-        "away": "Milan",
-        "market": "away_1up",
-        "label": "Away 1Up",
-        "probability": 0.7319,
-        "estimated_odds": 1.36,
-        "betpawa_odds": 1.45,
-        "betpawa_price_id": "1592681794",
-        "fair_odds": 1.37,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-11-30",
-        "time": "20:15",
-        "kickoff_utc": "2026-11-30T20:15:00Z",
-        "league": {
-          "code": "PRIMEIRA",
-          "name": "Primeira Liga",
-          "country": "Portugal"
-        },
-        "home": "Casa Pia",
-        "away": "Sp Braga",
-        "market": "over_0.5",
-        "label": "Over 0.5 goals",
-        "probability": 0.9393,
-        "estimated_odds": 1.01,
-        "betpawa_odds": 1.06,
-        "betpawa_price_id": "1593291695",
-        "fair_odds": 1.06,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-11-30",
-        "time": "18:00",
-        "kickoff_utc": "2026-11-30T18:00:00Z",
-        "league": {
-          "code": "SUPERLIG",
-          "name": "Super Lig",
-          "country": "Turkey"
-        },
-        "home": "Besiktas",
-        "away": "Galatasaray",
-        "market": "over_2.5",
-        "label": "Over 2.5 goals",
-        "probability": 0.6709,
-        "estimated_odds": 1.47,
-        "betpawa_odds": 1.64,
-        "betpawa_price_id": "1604287216",
-        "fair_odds": 1.49,
-        "price_warning": false,
-        "won": null
-      }
-    ],
-    "final": false,
-    "status": "pending"
-  },
-  {
-    "round": "2026-11-30",
-    "tier": "medium",
-    "generated_at": "2026-11-30T10:02:41.795577Z",
-    "total_odds": 3.54,
-    "win_probability": 0.3379,
-    "odds_source": "betpawa",
-    "expected_value": 0.1971,
-    "kelly": 0.0775,
-    "price_warning": false,
-    "flexi": [
-      {
-        "min_correct": 3,
-        "probability": 0.7813
-      },
-      {
-        "min_correct": 2,
-        "probability": 0.9696
+        "probability": 0.9007
       }
     ],
     "legs": [
@@ -5749,7 +5661,7 @@
         "label": "Away win",
         "probability": 0.6184,
         "estimated_odds": 1.69,
-        "betpawa_odds": 1.83,
+        "betpawa_odds": 1.82,
         "betpawa_price_id": "1592681777",
         "fair_odds": 1.62,
         "price_warning": false,
@@ -5764,36 +5676,15 @@
           "name": "Primeira Liga",
           "country": "Portugal"
         },
-        "home": "Benfica",
-        "away": "Famalicao",
-        "market": "double_12",
-        "label": "Home or away",
-        "probability": 0.9195,
-        "estimated_odds": 1.08,
-        "betpawa_odds": 1.09,
-        "betpawa_price_id": "1593281066",
-        "fair_odds": 1.09,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-11-30",
-        "time": "20:15",
-        "kickoff_utc": "2026-11-30T20:15:00Z",
-        "league": {
-          "code": "PRIMEIRA",
-          "name": "Primeira Liga",
-          "country": "Portugal"
-        },
         "home": "Casa Pia",
         "away": "Sp Braga",
-        "market": "away_win",
-        "label": "Away win",
-        "probability": 0.6972,
-        "estimated_odds": 1.47,
-        "betpawa_odds": 1.48,
-        "betpawa_price_id": "1593281074",
-        "fair_odds": 1.43,
+        "market": "double_x2",
+        "label": "Away or draw",
+        "probability": 0.8968,
+        "estimated_odds": 1.09,
+        "betpawa_odds": 1.13,
+        "betpawa_price_id": "1593281088",
+        "fair_odds": 1.12,
         "price_warning": false,
         "won": null
       },
@@ -5812,7 +5703,7 @@
         "label": "Over 1.5 goals",
         "probability": 0.8524,
         "estimated_odds": 1.11,
-        "betpawa_odds": 1.2,
+        "betpawa_odds": 1.22,
         "betpawa_price_id": "1604286937",
         "fair_odds": 1.17,
         "price_warning": false,
@@ -5824,13 +5715,97 @@
   },
   {
     "round": "2026-11-30",
+    "tier": "medium",
+    "generated_at": "2026-11-30T15:03:08.069100Z",
+    "total_odds": 3.66,
+    "win_probability": 0.3423,
+    "odds_source": "betpawa",
+    "expected_value": 0.2513,
+    "kelly": 0.0947,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 2,
+        "probability": 0.7844
+      }
+    ],
+    "legs": [
+      {
+        "date": "2026-11-30",
+        "time": "19:45",
+        "kickoff_utc": "2026-11-30T19:45:00Z",
+        "league": {
+          "code": "SERIEA",
+          "name": "Serie A",
+          "country": "Italy"
+        },
+        "home": "Cagliari",
+        "away": "Milan",
+        "market": "away_1up",
+        "label": "Away 1Up",
+        "probability": 0.7319,
+        "estimated_odds": 1.36,
+        "betpawa_odds": 1.44,
+        "betpawa_price_id": "1592681794",
+        "fair_odds": 1.37,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-11-30",
+        "time": "20:15",
+        "kickoff_utc": "2026-11-30T20:15:00Z",
+        "league": {
+          "code": "PRIMEIRA",
+          "name": "Primeira Liga",
+          "country": "Portugal"
+        },
+        "home": "Casa Pia",
+        "away": "Sp Braga",
+        "market": "away_win",
+        "label": "Away win",
+        "probability": 0.6972,
+        "estimated_odds": 1.47,
+        "betpawa_odds": 1.52,
+        "betpawa_price_id": "1593281074",
+        "fair_odds": 1.43,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-11-30",
+        "time": "18:00",
+        "kickoff_utc": "2026-11-30T18:00:00Z",
+        "league": {
+          "code": "SUPERLIG",
+          "name": "Super Lig",
+          "country": "Turkey"
+        },
+        "home": "Besiktas",
+        "away": "Galatasaray",
+        "market": "over_2.5",
+        "label": "Over 2.5 goals",
+        "probability": 0.6709,
+        "estimated_odds": 1.47,
+        "betpawa_odds": 1.67,
+        "betpawa_price_id": "1604287216",
+        "fair_odds": 1.49,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "final": false,
+    "status": "pending"
+  },
+  {
+    "round": "2026-11-30",
     "tier": "big",
-    "generated_at": "2026-11-30T10:02:41.795577Z",
-    "total_odds": 8.04,
+    "generated_at": "2026-11-30T15:03:08.069100Z",
+    "total_odds": 8.07,
     "win_probability": 0.1466,
     "odds_source": "betpawa",
-    "expected_value": 0.1784,
-    "kelly": 0.0254,
+    "expected_value": 0.1833,
+    "kelly": 0.0259,
     "price_warning": false,
     "flexi": [
       {
@@ -5879,7 +5854,7 @@
         "label": "Away win",
         "probability": 0.5659,
         "estimated_odds": 1.83,
-        "betpawa_odds": 1.93,
+        "betpawa_odds": 1.88,
         "betpawa_price_id": "1592662559",
         "fair_odds": 1.77,
         "price_warning": false,
@@ -5921,7 +5896,7 @@
         "label": "Over 1.5 goals",
         "probability": 0.8217,
         "estimated_odds": 1.15,
-        "betpawa_odds": 1.2,
+        "betpawa_odds": 1.21,
         "betpawa_price_id": "1604286143",
         "fair_odds": 1.22,
         "price_warning": false,
@@ -5942,7 +5917,7 @@
         "label": "Home win",
         "probability": 0.4768,
         "estimated_odds": 2.03,
-        "betpawa_odds": 2.24,
+        "betpawa_odds": 2.29,
         "betpawa_price_id": "1604286735",
         "fair_odds": 2.1,
         "price_warning": false,

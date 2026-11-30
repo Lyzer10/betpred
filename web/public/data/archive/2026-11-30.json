@@ -986,7 +986,35 @@
      "fair_odds": 1.32,
      "betpawa_odds": 1.29
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     1,
+     1
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": true,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": true,
+     "double_x2": true,
+     "double_12": false
+    },
+    "source": "ESPN",
+    "event_id": "401888237"
+   }
   },
   {
    "league": {
@@ -2305,7 +2333,7 @@
      "betpawa_price_id": "1604286937",
      "fair_odds": 1.17,
      "price_warning": false,
-     "won": null
+     "won": true
     }
    ],
    "final": true,
@@ -2388,13 +2416,13 @@
      "betpawa_price_id": "1604287216",
      "fair_odds": 1.49,
      "price_warning": false,
-     "won": null
+     "won": false
     }
    ],
    "final": true,
    "locked": false,
    "booking_code": "TLY1AQD",
-   "status": "pending"
+   "status": "lost"
   },
   "big": {
    "total_odds": 8.14,
@@ -2517,7 +2545,7 @@
      "betpawa_price_id": "1604286735",
      "fair_odds": 2.1,
      "price_warning": false,
-     "won": null
+     "won": false
     }
    ],
    "final": true,
@@ -2605,13 +2633,17 @@
     "margin": null,
     "time": "18:00",
     "kickoff_utc": "2026-11-30T18:00:00Z",
-    "won": null,
-    "betpawa_price_id": "1604286995"
+    "won": false,
+    "betpawa_price_id": "1604286995",
+    "score": [
+     1,
+     1
+    ]
    }
   ],
   "final": true,
   "locked": false,
   "booking_code": "4TVK9B8",
-  "status": "pending"
+  "status": "lost"
  }
 }

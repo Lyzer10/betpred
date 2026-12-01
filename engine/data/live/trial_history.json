@@ -460,8 +460,12 @@
         "margin": null,
         "time": "20:15",
         "kickoff_utc": "2026-11-30T20:15:00Z",
-        "won": null,
-        "betpawa_price_id": "1593291349"
+        "won": true,
+        "betpawa_price_id": "1593291349",
+        "score": [
+          4,
+          0
+        ]
       },
       {
         "match_id": "PRIMEIRA|2026-11-30|Casa Pia|Sp Braga",
@@ -484,8 +488,12 @@
         "margin": null,
         "time": "20:15",
         "kickoff_utc": "2026-11-30T20:15:00Z",
-        "won": null,
-        "betpawa_price_id": "1593292028"
+        "won": true,
+        "betpawa_price_id": "1593292028",
+        "score": [
+          1,
+          1
+        ]
       },
       {
         "match_id": "SUPERLIG|2026-11-30|Besiktas|Galatasaray",
@@ -518,5 +526,93 @@
     ],
     "final": true,
     "status": "lost"
+  },
+  {
+    "round": "2026-12-02",
+    "tier": "trial",
+    "generated_at": "2026-12-01T04:02:57.739314Z",
+    "trial": true,
+    "stake_cap": 0.01,
+    "total_odds": 3.01,
+    "win_probability": 0.3303,
+    "expected_value": -0.0064,
+    "odds_source": "betpawa",
+    "margin": null,
+    "legs": [
+      {
+        "match_id": "EPL|2026-12-02|Liverpool|Sunderland",
+        "date": "2026-12-02",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Liverpool",
+        "away": "Sunderland",
+        "market": "sh_over_1.5",
+        "label": "2nd half over 1.5 goals",
+        "probability": 0.5246,
+        "raw_probability": 0.5165,
+        "betpawa_odds": 1.88,
+        "fair_odds": 1.91,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "19:30",
+        "kickoff_utc": "2026-12-02T19:30:00Z",
+        "won": null,
+        "betpawa_price_id": "1602843507"
+      },
+      {
+        "match_id": "LALIGA|2026-12-02|Sociedad|Real Madrid",
+        "date": "2026-12-02",
+        "league": {
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
+        },
+        "home": "Sociedad",
+        "away": "Real Madrid",
+        "market": "away_sh_over_0.5",
+        "label": "Away 2nd half over 0.5",
+        "probability": 0.7861,
+        "raw_probability": 0.7586,
+        "betpawa_odds": 1.28,
+        "fair_odds": 1.27,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "18:00",
+        "kickoff_utc": "2026-12-02T18:00:00Z",
+        "won": null,
+        "betpawa_price_id": "1603848562"
+      },
+      {
+        "match_id": "LALIGA|2026-12-02|Barcelona|Ath Madrid",
+        "date": "2026-12-02",
+        "league": {
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
+        },
+        "home": "Barcelona",
+        "away": "Ath Madrid",
+        "market": "home_sh_over_0.5",
+        "label": "Home 2nd half over 0.5",
+        "probability": 0.8009,
+        "raw_probability": 0.7762,
+        "betpawa_odds": 1.25,
+        "fair_odds": 1.25,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "20:30",
+        "kickoff_utc": "2026-12-02T20:30:00Z",
+        "won": null,
+        "betpawa_price_id": "1603850789"
+      }
+    ],
+    "final": false,
+    "status": "pending"
   }
 ]

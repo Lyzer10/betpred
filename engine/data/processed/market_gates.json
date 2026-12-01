@@ -25,7 +25,7 @@
    "under_3.5": "PASS",
    "home_win": "PASS",
    "away_win": "PASS",
-   "double_1x": "PASS",
+   "double_1x": "FAIL",
    "double_x2": "PASS",
    "double_12": "PASS"
   },
@@ -44,7 +44,7 @@
    "double_12": "PASS"
   },
   "BUNDES": {
-   "home_1up": "FAIL",
+   "home_1up": "PASS",
    "away_1up": "PASS",
    "over_0.5": "INSUFFICIENT",
    "over_1.5": "PASS",
@@ -53,7 +53,7 @@
    "under_3.5": "PASS",
    "home_win": "PASS",
    "away_win": "PASS",
-   "double_1x": "FAIL",
+   "double_1x": "PASS",
    "double_x2": "PASS",
    "double_12": "PASS"
   },
@@ -156,84 +156,84 @@
   {
    "league": "EPL",
    "market": "home_1up",
-   "n": 838,
+   "n": 870,
    "status": "PASS",
-   "C1_slope": 1.254,
+   "C1_slope": 1.215,
    "C1_ci": [
-    0.995,
-    1.514
+    0.963,
+    1.468
    ],
    "C1": true,
-   "C2_level": 0.0032,
+   "C2_level": -0.0003,
    "C2_ci": [
-    -0.0279,
-    0.0349
+    -0.0327,
+    0.032
    ],
    "C2": true,
-   "C3_min_z": -1.37,
+   "C3_min_z": -1.86,
    "C3": true,
-   "C4_lifted_legs": 137,
-   "C4_z": 0.33,
+   "C4_lifted_legs": 140,
+   "C4_z": 0.25,
    "C4": true,
-   "logloss_vs_book": -0.0004,
+   "logloss_vs_book": -0.0001,
    "logloss_vs_book_ci": [
-    -0.0042,
-    0.0031
+    -0.0041,
+    0.0033
    ],
-   "mean_p": 0.603,
-   "actual": 0.6062
+   "mean_p": 0.6026,
+   "actual": 0.6023
   },
   {
    "league": "EPL",
    "market": "away_1up",
-   "n": 846,
+   "n": 878,
    "status": "PASS",
-   "C1_slope": 1.095,
+   "C1_slope": 1.083,
    "C1_ci": [
-    0.84,
-    1.35
+    0.833,
+    1.333
    ],
    "C1": true,
-   "C2_level": 0.0044,
+   "C2_level": 0.0064,
    "C2_ci": [
-    -0.0291,
-    0.0359
+    -0.0268,
+    0.0368
    ],
    "C2": true,
-   "C3_min_z": -0.56,
+   "C3_min_z": -0.54,
    "C3": true,
    "C4_lifted_legs": 147,
    "C4_z": -0.28,
    "C4": true,
    "logloss_vs_book": -0.0008,
    "logloss_vs_book_ci": [
-    -0.0046,
-    0.0035
+    -0.0045,
+    0.0031
    ],
-   "mean_p": 0.5003,
-   "actual": 0.5047
+   "mean_p": 0.5005,
+   "actual": 0.5068
   },
   {
    "league": "EPL",
    "market": "over_0.5",
-   "n": 18,
+   "n": 50,
    "status": "INSUFFICIENT"
   },
   {
    "league": "EPL",
    "market": "over_1.5",
-   "n": 832,
+   "n": 864,
    "status": "PASS",
-   "C1_slope": 0.695,
+   "C1_slope": 0.723,
    "C1_ci": [
-    -0.007,
-    1.398
+    0.025,
+    1.42
    ],
    "C1": true,
-   "C2_level": -0.0045,
+   "C2_level": -0.005,
    "C2_ci": [
-    -0.0312,
-    0.0216
+    -0.0298,
+    0.0194
    ],
    "C2": true,
    "C3_min_z": -1.71,
@@ -241,671 +241,671 @@
    "C4_lifted_legs": 17,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.0003,
+   "logloss_vs_book": 0.0002,
    "logloss_vs_book_ci": [
     -0.0017,
-    0.0025
+    0.0021
    ],
    "mean_p": 0.8002,
-   "actual": 0.7957
+   "actual": 0.7951
   },
   {
    "league": "EPL",
    "market": "over_2.5",
-   "n": 847,
+   "n": 879,
    "status": "FAIL",
-   "C1_slope": 0.673,
+   "C1_slope": 0.682,
    "C1_ci": [
-    0.201,
-    1.145
+    0.213,
+    1.152
    ],
    "C1": true,
-   "C2_level": -0.0209,
+   "C2_level": -0.0212,
    "C2_ci": [
-    -0.0523,
-    0.0102
+    -0.0533,
+    0.0109
    ],
    "C2": true,
-   "C3_min_z": -1.77,
+   "C3_min_z": -1.8,
    "C3": true,
    "C4_lifted_legs": 85,
    "C4_z": -2.76,
    "C4": false,
-   "logloss_vs_book": 0.0015,
+   "logloss_vs_book": 0.0014,
    "logloss_vs_book_ci": [
-    -0.0013,
-    0.0044
+    -0.0015,
+    0.004
    ],
-   "mean_p": 0.5711,
-   "actual": 0.5502
+   "mean_p": 0.5707,
+   "actual": 0.5495
   },
   {
    "league": "EPL",
    "market": "under_2.5",
-   "n": 847,
+   "n": 879,
    "status": "PASS",
-   "C1_slope": 0.673,
+   "C1_slope": 0.682,
    "C1_ci": [
-    0.201,
-    1.145
+    0.213,
+    1.152
    ],
    "C1": true,
-   "C2_level": 0.0209,
+   "C2_level": 0.0212,
    "C2_ci": [
-    -0.0106,
-    0.0517
+    -0.0059,
+    0.0542
    ],
    "C2": true,
-   "C3_min_z": -1.97,
+   "C3_min_z": -1.59,
    "C3": true,
    "C4_lifted_legs": 30,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.0015,
+   "logloss_vs_book": 0.0014,
    "logloss_vs_book_ci": [
-    -0.0011,
-    0.0044
+    -0.0013,
+    0.0041
    ],
-   "mean_p": 0.4289,
-   "actual": 0.4498
+   "mean_p": 0.4293,
+   "actual": 0.4505
   },
   {
    "league": "EPL",
    "market": "under_3.5",
-   "n": 847,
+   "n": 879,
    "status": "PASS",
-   "C1_slope": 0.524,
+   "C1_slope": 0.522,
    "C1_ci": [
-    0.035,
-    1.014
+    0.037,
+    1.007
    ],
    "C1": true,
-   "C2_level": 0.0403,
+   "C2_level": 0.0352,
    "C2_ci": [
-    0.0085,
-    0.0715
+    0.0043,
+    0.0663
    ],
    "C2": true,
-   "C3_min_z": -1.96,
+   "C3_min_z": -1.26,
    "C3": true,
-   "C4_lifted_legs": 21,
+   "C4_lifted_legs": 22,
    "C4_z": null,
    "C4": true,
    "logloss_vs_book": 0.0012,
    "logloss_vs_book_ci": [
-    -0.0012,
+    -0.0011,
     0.0036
    ],
-   "mean_p": 0.6469,
-   "actual": 0.6871
+   "mean_p": 0.6474,
+   "actual": 0.6826
   },
   {
    "league": "EPL",
    "market": "home_win",
-   "n": 847,
+   "n": 879,
    "status": "PASS",
-   "C1_slope": 1.09,
+   "C1_slope": 1.07,
    "C1_ci": [
-    0.877,
-    1.303
+    0.862,
+    1.278
    ],
    "C1": true,
-   "C2_level": -0.0217,
+   "C2_level": -0.0203,
    "C2_ci": [
-    -0.0582,
-    0.0124
+    -0.0529,
+    0.0102
    ],
    "C2": true,
-   "C3_min_z": -1.64,
+   "C3_min_z": -1.48,
    "C3": true,
-   "C4_lifted_legs": 67,
-   "C4_z": -1.28,
+   "C4_lifted_legs": 69,
+   "C4_z": -1.18,
    "C4": true,
-   "logloss_vs_book": -0.0003,
+   "logloss_vs_book": -0.0004,
    "logloss_vs_book_ci": [
     -0.0039,
     0.0034
    ],
-   "mean_p": 0.4384,
-   "actual": 0.4168
+   "mean_p": 0.4379,
+   "actual": 0.4175
   },
   {
    "league": "EPL",
    "market": "away_win",
-   "n": 847,
+   "n": 879,
    "status": "PASS",
-   "C1_slope": 1.042,
+   "C1_slope": 1.024,
    "C1_ci": [
-    0.827,
-    1.257
+    0.814,
+    1.235
    ],
    "C1": true,
-   "C2_level": 0.0034,
+   "C2_level": 0.0028,
    "C2_ci": [
-    -0.0266,
-    0.0327
+    -0.0274,
+    0.0323
    ],
    "C2": true,
-   "C3_min_z": -1.02,
+   "C3_min_z": -1.12,
    "C3": true,
    "C4_lifted_legs": 87,
    "C4_z": 0.02,
    "C4": true,
-   "logloss_vs_book": -0.0027,
+   "logloss_vs_book": -0.0028,
    "logloss_vs_book_ci": [
-    -0.0069,
-    0.0012
+    -0.0066,
+    0.0009
    ],
-   "mean_p": 0.3189,
-   "actual": 0.3223
+   "mean_p": 0.3191,
+   "actual": 0.322
   },
   {
    "league": "EPL",
    "market": "double_1x",
-   "n": 788,
+   "n": 820,
    "status": "PASS",
-   "C1_slope": 1.026,
+   "C1_slope": 1.007,
    "C1_ci": [
-    0.793,
-    1.259
+    0.779,
+    1.234
    ],
    "C1": true,
-   "C2_level": -0.0047,
+   "C2_level": -0.004,
    "C2_ci": [
-    -0.0356,
-    0.0288
+    -0.036,
+    0.0269
    ],
    "C2": true,
-   "C3_min_z": -1.71,
+   "C3_min_z": -1.49,
    "C3": true,
-   "C4_lifted_legs": 89,
-   "C4_z": 0.86,
+   "C4_lifted_legs": 93,
+   "C4_z": 0.8,
    "C4": true,
-   "logloss_vs_book": -0.003,
+   "logloss_vs_book": -0.0031,
    "logloss_vs_book_ci": [
-    -0.0072,
-    0.0007
+    -0.0074,
+    0.0009
    ],
-   "mean_p": 0.6633,
-   "actual": 0.6586
+   "mean_p": 0.6638,
+   "actual": 0.6598
   },
   {
    "league": "EPL",
    "market": "double_x2",
-   "n": 838,
+   "n": 870,
    "status": "PASS",
-   "C1_slope": 1.075,
+   "C1_slope": 1.055,
    "C1_ci": [
-    0.86,
-    1.29
+    0.845,
+    1.265
    ],
    "C1": true,
-   "C2_level": 0.021,
+   "C2_level": 0.0197,
    "C2_ci": [
-    -0.0129,
-    0.0532
+    -0.0147,
+    0.0524
    ],
    "C2": true,
-   "C3_min_z": -0.21,
+   "C3_min_z": -0.65,
    "C3": true,
    "C4_lifted_legs": 110,
    "C4_z": -0.32,
    "C4": true,
-   "logloss_vs_book": -0.0002,
+   "logloss_vs_book": -0.0003,
    "logloss_vs_book_ci": [
-    -0.0037,
-    0.0035
+    -0.0039,
+    0.0033
    ],
-   "mean_p": 0.5577,
-   "actual": 0.5788
+   "mean_p": 0.5584,
+   "actual": 0.5782
   },
   {
    "league": "EPL",
    "market": "double_12",
-   "n": 840,
+   "n": 872,
    "status": "PASS",
-   "C1_slope": 0.782,
+   "C1_slope": 0.746,
    "C1_ci": [
-    0.013,
-    1.552
+    -0.012,
+    1.505
    ],
    "C1": true,
-   "C2_level": -0.0204,
+   "C2_level": -0.0196,
    "C2_ci": [
-    -0.0491,
-    0.0099
+    -0.048,
+    0.01
    ],
    "C2": true,
-   "C3_min_z": -2.06,
+   "C3_min_z": -2.59,
    "C3": true,
    "C4_lifted_legs": 1,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": -0.0013,
+   "logloss_vs_book": -0.0012,
    "logloss_vs_book_ci": [
-    -0.0032,
+    -0.0034,
     0.0006
    ],
-   "mean_p": 0.7573,
-   "actual": 0.7369
+   "mean_p": 0.757,
+   "actual": 0.7374
   },
   {
    "league": "LALIGA",
    "market": "home_1up",
-   "n": 846,
+   "n": 881,
    "status": "PASS",
-   "C1_slope": 1.014,
+   "C1_slope": 0.996,
    "C1_ci": [
-    0.79,
-    1.239
+    0.779,
+    1.212
    ],
    "C1": true,
-   "C2_level": 0.0085,
+   "C2_level": 0.0,
    "C2_ci": [
-    -0.0252,
-    0.0405
+    -0.0329,
+    0.0333
    ],
    "C2": true,
-   "C3_min_z": -0.88,
+   "C3_min_z": -0.89,
    "C3": true,
-   "C4_lifted_legs": 111,
-   "C4_z": 0.51,
+   "C4_lifted_legs": 118,
+   "C4_z": 0.03,
    "C4": true,
-   "logloss_vs_book": -0.0012,
+   "logloss_vs_book": -0.0007,
    "logloss_vs_book_ci": [
-    -0.0043,
-    0.0022
+    -0.004,
+    0.0027
    ],
-   "mean_p": 0.5861,
-   "actual": 0.5946
+   "mean_p": 0.5857,
+   "actual": 0.5857
   },
   {
    "league": "LALIGA",
    "market": "away_1up",
-   "n": 858,
+   "n": 893,
    "status": "PASS",
-   "C1_slope": 0.918,
+   "C1_slope": 0.923,
    "C1_ci": [
-    0.696,
-    1.14
+    0.706,
+    1.139
    ],
    "C1": true,
-   "C2_level": -0.0144,
+   "C2_level": -0.0059,
    "C2_ci": [
-    -0.0458,
-    0.0189
+    -0.0385,
+    0.0238
    ],
    "C2": true,
-   "C3_min_z": -1.87,
+   "C3_min_z": -1.74,
    "C3": true,
    "C4_lifted_legs": 47,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.001,
+   "logloss_vs_book": 0.0011,
    "logloss_vs_book_ci": [
     -0.0013,
     0.0035
    ],
-   "mean_p": 0.4584,
-   "actual": 0.4441
+   "mean_p": 0.4606,
+   "actual": 0.4546
   },
   {
    "league": "LALIGA",
    "market": "over_0.5",
-   "n": 160,
+   "n": 195,
    "status": "INSUFFICIENT"
   },
   {
    "league": "LALIGA",
    "market": "over_1.5",
-   "n": 836,
+   "n": 871,
    "status": "PASS",
-   "C1_slope": 1.546,
+   "C1_slope": 1.517,
    "C1_ci": [
-    0.963,
-    2.13
+    0.96,
+    2.074
    ],
    "C1": true,
-   "C2_level": 0.0349,
+   "C2_level": 0.0312,
    "C2_ci": [
-    0.0073,
-    0.064
+    0.0057,
+    0.0602
    ],
    "C2": true,
-   "C3_min_z": -1.8,
+   "C3_min_z": -1.33,
    "C3": true,
    "C4_lifted_legs": 23,
    "C4_z": null,
    "C4": true,
    "logloss_vs_book": 0.0045,
    "logloss_vs_book_ci": [
-    0.0007,
-    0.0079
+    0.0011,
+    0.0077
    ],
-   "mean_p": 0.7151,
-   "actual": 0.75
+   "mean_p": 0.7174,
+   "actual": 0.7486
   },
   {
    "league": "LALIGA",
    "market": "over_2.5",
-   "n": 859,
+   "n": 894,
    "status": "PASS",
-   "C1_slope": 0.903,
+   "C1_slope": 0.934,
    "C1_ci": [
-    0.637,
-    1.168
+    0.674,
+    1.193
    ],
    "C1": true,
-   "C2_level": 0.0145,
+   "C2_level": 0.0128,
    "C2_ci": [
-    -0.017,
-    0.0451
+    -0.015,
+    0.044
    ],
    "C2": true,
    "C3_min_z": -0.72,
    "C3": true,
-   "C4_lifted_legs": 67,
-   "C4_z": -0.45,
+   "C4_lifted_legs": 74,
+   "C4_z": -0.01,
    "C4": true,
-   "logloss_vs_book": 0.0009,
+   "logloss_vs_book": 0.0005,
    "logloss_vs_book_ci": [
-    -0.0023,
-    0.0039
+    -0.0027,
+    0.0037
    ],
-   "mean_p": 0.4872,
-   "actual": 0.5017
+   "mean_p": 0.4905,
+   "actual": 0.5034
   },
   {
    "league": "LALIGA",
    "market": "under_2.5",
-   "n": 859,
+   "n": 894,
    "status": "PASS",
-   "C1_slope": 0.903,
+   "C1_slope": 0.934,
    "C1_ci": [
-    0.637,
-    1.168
+    0.674,
+    1.193
    ],
    "C1": true,
-   "C2_level": -0.0145,
+   "C2_level": -0.0128,
    "C2_ci": [
-    -0.0437,
-    0.0161
+    -0.0431,
+    0.0195
    ],
    "C2": true,
-   "C3_min_z": -1.12,
+   "C3_min_z": -0.94,
    "C3": true,
    "C4_lifted_legs": 74,
    "C4_z": -0.31,
    "C4": true,
-   "logloss_vs_book": 0.0009,
+   "logloss_vs_book": 0.0005,
    "logloss_vs_book_ci": [
-    -0.0022,
-    0.004
+    -0.0028,
+    0.0037
    ],
-   "mean_p": 0.5128,
-   "actual": 0.4983
+   "mean_p": 0.5095,
+   "actual": 0.4966
   },
   {
    "league": "LALIGA",
    "market": "under_3.5",
-   "n": 858,
+   "n": 893,
    "status": "PASS",
-   "C1_slope": 0.965,
+   "C1_slope": 0.938,
    "C1_ci": [
-    0.693,
-    1.238
+    0.674,
+    1.202
    ],
    "C1": true,
-   "C2_level": 0.0041,
+   "C2_level": 0.0073,
    "C2_ci": [
-    -0.0246,
-    0.0284
+    -0.0191,
+    0.0338
    ],
    "C2": true,
-   "C3_min_z": -0.98,
+   "C3_min_z": -1.36,
    "C3": true,
    "C4_lifted_legs": 0,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.0002,
+   "logloss_vs_book": 0.0003,
    "logloss_vs_book_ci": [
-    -0.0021,
-    0.003
+    -0.0022,
+    0.0026
    ],
-   "mean_p": 0.7336,
-   "actual": 0.7378
+   "mean_p": 0.7307,
+   "actual": 0.738
   },
   {
    "league": "LALIGA",
    "market": "home_win",
-   "n": 858,
+   "n": 893,
    "status": "PASS",
-   "C1_slope": 1.041,
+   "C1_slope": 1.029,
    "C1_ci": [
-    0.854,
-    1.229
+    0.846,
+    1.211
    ],
    "C1": true,
-   "C2_level": 0.0113,
+   "C2_level": 0.0053,
    "C2_ci": [
-    -0.0174,
-    0.0409
+    -0.0236,
+    0.0336
    ],
    "C2": true,
-   "C3_min_z": -1.79,
+   "C3_min_z": -1.68,
    "C3": true,
-   "C4_lifted_legs": 249,
-   "C4_z": 0.43,
+   "C4_lifted_legs": 259,
+   "C4_z": 0.16,
    "C4": true,
-   "logloss_vs_book": -0.0037,
+   "logloss_vs_book": -0.0031,
    "logloss_vs_book_ci": [
-    -0.0084,
-    0.0012
+    -0.0076,
+    0.0017
    ],
-   "mean_p": 0.4538,
-   "actual": 0.465
+   "mean_p": 0.4527,
+   "actual": 0.458
   },
   {
    "league": "LALIGA",
    "market": "away_win",
-   "n": 859,
+   "n": 894,
    "status": "PASS",
-   "C1_slope": 0.93,
+   "C1_slope": 0.926,
    "C1_ci": [
-    0.742,
-    1.119
+    0.744,
+    1.108
    ],
    "C1": true,
-   "C2_level": -0.0008,
+   "C2_level": 0.0049,
    "C2_ci": [
-    -0.0298,
-    0.0272
+    -0.0218,
+    0.0321
    ],
    "C2": true,
-   "C3_min_z": -1.92,
+   "C3_min_z": -1.44,
    "C3": true,
-   "C4_lifted_legs": 78,
-   "C4_z": -1.21,
+   "C4_lifted_legs": 83,
+   "C4_z": -0.88,
    "C4": true,
-   "logloss_vs_book": -0.0004,
+   "logloss_vs_book": 0.0001,
    "logloss_vs_book_ci": [
-    -0.0054,
-    0.005
+    -0.0048,
+    0.0052
    ],
-   "mean_p": 0.2837,
-   "actual": 0.2829
+   "mean_p": 0.2859,
+   "actual": 0.2908
   },
   {
    "league": "LALIGA",
    "market": "double_1x",
-   "n": 776,
-   "status": "PASS",
-   "C1_slope": 0.924,
+   "n": 811,
+   "status": "FAIL",
+   "C1_slope": 0.914,
    "C1_ci": [
-    0.717,
-    1.131
+    0.715,
+    1.114
    ],
    "C1": true,
-   "C2_level": 0.0011,
+   "C2_level": -0.0053,
    "C2_ci": [
-    -0.0303,
-    0.0331
+    -0.0356,
+    0.0239
    ],
    "C2": true,
-   "C3_min_z": -1.21,
+   "C3_min_z": -1.76,
    "C3": true,
-   "C4_lifted_legs": 225,
-   "C4_z": -1.9,
-   "C4": true,
-   "logloss_vs_book": -0.0002,
+   "C4_lifted_legs": 235,
+   "C4_z": -2.12,
+   "C4": false,
+   "logloss_vs_book": 0.0004,
    "logloss_vs_book_ci": [
-    -0.0054,
-    0.0053
+    -0.005,
+    0.0062
    ],
-   "mean_p": 0.6922,
-   "actual": 0.6933
+   "mean_p": 0.6909,
+   "actual": 0.6856
   },
   {
    "league": "LALIGA",
    "market": "double_x2",
-   "n": 847,
+   "n": 882,
    "status": "PASS",
-   "C1_slope": 1.04,
+   "C1_slope": 1.027,
    "C1_ci": [
-    0.85,
-    1.23
+    0.843,
+    1.211
    ],
    "C1": true,
-   "C2_level": -0.0116,
+   "C2_level": -0.0056,
    "C2_ci": [
-    -0.0422,
-    0.0193
+    -0.0342,
+    0.0232
    ],
    "C2": true,
-   "C3_min_z": -1.82,
+   "C3_min_z": -1.67,
    "C3": true,
-   "C4_lifted_legs": 95,
-   "C4_z": -0.06,
+   "C4_lifted_legs": 101,
+   "C4_z": 0.1,
    "C4": true,
-   "logloss_vs_book": -0.0039,
+   "logloss_vs_book": -0.0032,
    "logloss_vs_book_ci": [
-    -0.0088,
-    0.001
+    -0.0079,
+    0.0014
    ],
-   "mean_p": 0.5406,
-   "actual": 0.5289
+   "mean_p": 0.5419,
+   "actual": 0.5363
   },
   {
    "league": "LALIGA",
    "market": "double_12",
-   "n": 850,
+   "n": 885,
    "status": "PASS",
-   "C1_slope": 1.462,
+   "C1_slope": 1.544,
    "C1_ci": [
-    0.935,
-    1.99
+    1.021,
+    2.067
    ],
    "C1": true,
-   "C2_level": 0.0095,
+   "C2_level": 0.0092,
    "C2_ci": [
-    -0.0214,
-    0.0369
+    -0.0193,
+    0.0359
    ],
    "C2": true,
-   "C3_min_z": -1.05,
+   "C3_min_z": -0.98,
    "C3": true,
-   "C4_lifted_legs": 25,
+   "C4_lifted_legs": 31,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": -0.0021,
+   "logloss_vs_book": -0.0027,
    "logloss_vs_book_ci": [
-    -0.004,
-    -0.0003
+    -0.0047,
+    -0.001
    ],
-   "mean_p": 0.7364,
-   "actual": 0.7459
+   "mean_p": 0.7377,
+   "actual": 0.7469
   },
   {
    "league": "SERIEA",
    "market": "home_1up",
-   "n": 846,
+   "n": 883,
    "status": "PASS",
-   "C1_slope": 1.08,
+   "C1_slope": 1.127,
    "C1_ci": [
-    0.87,
-    1.29
+    0.92,
+    1.335
    ],
    "C1": true,
-   "C2_level": -0.0324,
+   "C2_level": -0.03,
    "C2_ci": [
-    -0.0659,
-    0.001
+    -0.0615,
+    0.0031
    ],
    "C2": true,
-   "C3_min_z": -2.18,
+   "C3_min_z": -1.94,
    "C3": true,
    "C4_lifted_legs": 47,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": -0.0006,
+   "logloss_vs_book": -0.0012,
    "logloss_vs_book_ci": [
-    -0.0034,
-    0.0023
+    -0.0039,
+    0.0018
    ],
-   "mean_p": 0.5667,
-   "actual": 0.5343
+   "mean_p": 0.5679,
+   "actual": 0.5379
   },
   {
    "league": "SERIEA",
    "market": "away_1up",
-   "n": 848,
+   "n": 885,
    "status": "PASS",
-   "C1_slope": 0.914,
+   "C1_slope": 0.928,
    "C1_ci": [
-    0.719,
-    1.109
+    0.736,
+    1.119
    ],
    "C1": true,
-   "C2_level": 0.0095,
+   "C2_level": 0.0035,
    "C2_ci": [
-    -0.0259,
-    0.0446
+    -0.032,
+    0.0375
    ],
    "C2": true,
-   "C3_min_z": -0.85,
+   "C3_min_z": -1.65,
    "C3": true,
-   "C4_lifted_legs": 271,
-   "C4_z": -0.66,
+   "C4_lifted_legs": 288,
+   "C4_z": -0.71,
    "C4": true,
-   "logloss_vs_book": -0.0005,
+   "logloss_vs_book": -0.0004,
    "logloss_vs_book_ci": [
-    -0.0047,
-    0.0038
+    -0.0045,
+    0.0037
    ],
-   "mean_p": 0.4846,
-   "actual": 0.4941
+   "mean_p": 0.4858,
+   "actual": 0.4893
   },
   {
    "league": "SERIEA",
    "market": "over_0.5",
-   "n": 131,
+   "n": 168,
    "status": "INSUFFICIENT"
   },
   {
    "league": "SERIEA",
    "market": "over_1.5",
-   "n": 847,
+   "n": 884,
    "status": "PASS",
-   "C1_slope": 1.3,
+   "C1_slope": 1.22,
    "C1_ci": [
-    0.419,
-    2.18
+    0.393,
+    2.048
    ],
    "C1": true,
-   "C2_level": -0.0052,
+   "C2_level": -0.0049,
    "C2_ci": [
-    -0.0352,
-    0.0235
+    -0.0324,
+    0.024
    ],
    "C2": true,
    "C3_min_z": -2.07,
@@ -913,575 +913,911 @@
    "C4_lifted_legs": 86,
    "C4_z": 0.93,
    "C4": true,
-   "logloss_vs_book": 0.0011,
+   "logloss_vs_book": 0.0008,
    "logloss_vs_book_ci": [
     -0.002,
-    0.0041
+    0.0037
    ],
-   "mean_p": 0.7383,
-   "actual": 0.7332
+   "mean_p": 0.7402,
+   "actual": 0.7353
   },
   {
    "league": "SERIEA",
    "market": "over_2.5",
-   "n": 848,
+   "n": 885,
    "status": "PASS",
-   "C1_slope": 0.966,
+   "C1_slope": 0.963,
    "C1_ci": [
-    0.362,
-    1.571
+    0.394,
+    1.532
    ],
    "C1": true,
-   "C2_level": 0.0134,
+   "C2_level": 0.0136,
    "C2_ci": [
-    -0.0181,
-    0.0463
+    -0.0194,
+    0.0448
    ],
    "C2": true,
-   "C3_min_z": -1.44,
+   "C3_min_z": -1.38,
    "C3": true,
    "C4_lifted_legs": 0,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.0005,
+   "logloss_vs_book": 0.0004,
    "logloss_vs_book_ci": [
-    -0.0015,
-    0.0027
+    -0.0018,
+    0.0026
    ],
-   "mean_p": 0.4713,
-   "actual": 0.4847
+   "mean_p": 0.4745,
+   "actual": 0.4881
   },
   {
    "league": "SERIEA",
    "market": "under_2.5",
-   "n": 848,
+   "n": 885,
    "status": "PASS",
-   "C1_slope": 0.966,
+   "C1_slope": 0.963,
    "C1_ci": [
-    0.362,
-    1.571
+    0.394,
+    1.532
    ],
    "C1": true,
-   "C2_level": -0.0134,
+   "C2_level": -0.0136,
    "C2_ci": [
-    -0.048,
-    0.0221
+    -0.0468,
+    0.0206
    ],
    "C2": true,
-   "C3_min_z": -2.74,
+   "C3_min_z": -2.32,
    "C3": true,
-   "C4_lifted_legs": 24,
+   "C4_lifted_legs": 40,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.0005,
+   "logloss_vs_book": 0.0004,
    "logloss_vs_book_ci": [
-    -0.0015,
+    -0.0017,
     0.0026
    ],
-   "mean_p": 0.5287,
-   "actual": 0.5153
+   "mean_p": 0.5255,
+   "actual": 0.5119
   },
   {
    "league": "SERIEA",
    "market": "under_3.5",
-   "n": 848,
+   "n": 885,
    "status": "PASS",
-   "C1_slope": 1.405,
+   "C1_slope": 1.335,
    "C1_ci": [
-    0.81,
-    2.0
+    0.78,
+    1.89
    ],
    "C1": true,
-   "C2_level": -0.0028,
+   "C2_level": 0.0018,
    "C2_ci": [
-    -0.0324,
-    0.0247
+    -0.027,
+    0.0298
    ],
    "C2": true,
-   "C3_min_z": -2.41,
+   "C3_min_z": -1.59,
    "C3": true,
-   "C4_lifted_legs": 62,
-   "C4_z": -1.03,
+   "C4_lifted_legs": 81,
+   "C4_z": -0.86,
    "C4": true,
-   "logloss_vs_book": 0.0012,
+   "logloss_vs_book": 0.0006,
    "logloss_vs_book_ci": [
-    -0.0014,
-    0.004
+    -0.0018,
+    0.0035
    ],
-   "mean_p": 0.7504,
-   "actual": 0.7476
+   "mean_p": 0.7473,
+   "actual": 0.7492
   },
   {
    "league": "SERIEA",
    "market": "home_win",
-   "n": 848,
+   "n": 885,
    "status": "PASS",
-   "C1_slope": 1.047,
+   "C1_slope": 1.078,
    "C1_ci": [
-    0.865,
-    1.229
+    0.899,
+    1.258
    ],
    "C1": true,
-   "C2_level": 0.0012,
+   "C2_level": 0.0049,
    "C2_ci": [
-    -0.0263,
-    0.0296
+    -0.0257,
+    0.0329
    ],
    "C2": true,
-   "C3_min_z": -1.12,
+   "C3_min_z": -0.88,
    "C3": true,
    "C4_lifted_legs": 0,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": -0.0029,
+   "logloss_vs_book": -0.0031,
    "logloss_vs_book_ci": [
-    -0.0075,
-    0.0022
+    -0.0076,
+    0.0016
    ],
-   "mean_p": 0.3985,
-   "actual": 0.3998
+   "mean_p": 0.3996,
+   "actual": 0.4045
   },
   {
    "league": "SERIEA",
    "market": "away_win",
-   "n": 848,
+   "n": 885,
    "status": "PASS",
-   "C1_slope": 1.035,
+   "C1_slope": 1.045,
    "C1_ci": [
-    0.86,
-    1.211
+    0.873,
+    1.218
    ],
    "C1": true,
-   "C2_level": 0.0186,
+   "C2_level": 0.0163,
    "C2_ci": [
-    -0.0087,
-    0.0477
+    -0.0123,
+    0.0464
    ],
    "C2": true,
-   "C3_min_z": -0.32,
+   "C3_min_z": -0.48,
    "C3": true,
-   "C4_lifted_legs": 204,
-   "C4_z": 1.31,
+   "C4_lifted_legs": 216,
+   "C4_z": 1.28,
    "C4": true,
-   "logloss_vs_book": -0.0046,
+   "logloss_vs_book": -0.0049,
    "logloss_vs_book_ci": [
-    -0.0097,
-    0.0007
+    -0.0099,
+    -0.0002
    ],
-   "mean_p": 0.3199,
-   "actual": 0.3384
+   "mean_p": 0.3204,
+   "actual": 0.3367
   },
   {
    "league": "SERIEA",
    "market": "double_1x",
-   "n": 770,
+   "n": 807,
    "status": "PASS",
-   "C1_slope": 0.976,
+   "C1_slope": 0.991,
    "C1_ci": [
-    0.791,
-    1.161
+    0.81,
+    1.172
    ],
    "C1": true,
-   "C2_level": -0.0242,
+   "C2_level": -0.0215,
    "C2_ci": [
-    -0.0587,
+    -0.0522,
     0.0079
    ],
    "C2": true,
-   "C3_min_z": -2.58,
+   "C3_min_z": -2.47,
    "C3": true,
    "C4_lifted_legs": 187,
    "C4_z": -1.48,
    "C4": true,
-   "logloss_vs_book": -0.0033,
+   "logloss_vs_book": -0.0036,
    "logloss_vs_book_ci": [
-    -0.0087,
-    0.0028
+    -0.0094,
+    0.0024
    ],
-   "mean_p": 0.6554,
-   "actual": 0.6312
+   "mean_p": 0.6559,
+   "actual": 0.6344
   },
   {
    "league": "SERIEA",
    "market": "double_x2",
-   "n": 841,
+   "n": 878,
    "status": "PASS",
-   "C1_slope": 1.048,
+   "C1_slope": 1.08,
    "C1_ci": [
-    0.863,
-    1.233
+    0.898,
+    1.262
    ],
    "C1": true,
-   "C2_level": -0.0012,
+   "C2_level": -0.0049,
    "C2_ci": [
-    -0.0308,
-    0.0264
+    -0.0345,
+    0.023
    ],
    "C2": true,
-   "C3_min_z": -1.75,
+   "C3_min_z": -1.78,
    "C3": true,
-   "C4_lifted_legs": 435,
-   "C4_z": -0.32,
+   "C4_lifted_legs": 452,
+   "C4_z": -0.23,
    "C4": true,
-   "logloss_vs_book": -0.0025,
+   "logloss_vs_book": -0.0027,
    "logloss_vs_book_ci": [
-    -0.0071,
-    0.0025
+    -0.007,
+    0.0017
    ],
-   "mean_p": 0.5981,
-   "actual": 0.5969
+   "mean_p": 0.5971,
+   "actual": 0.5923
   },
   {
    "league": "SERIEA",
    "market": "double_12",
-   "n": 847,
+   "n": 884,
    "status": "PASS",
-   "C1_slope": 1.775,
+   "C1_slope": 1.859,
    "C1_ci": [
-    0.876,
-    2.674
+    0.983,
+    2.734
    ],
    "C1": true,
-   "C2_level": 0.0187,
+   "C2_level": 0.0205,
    "C2_ci": [
-    -0.0099,
-    0.0494
+    -0.0105,
+    0.0487
    ],
    "C2": true,
-   "C3_min_z": -1.89,
+   "C3_min_z": -1.2,
    "C3": true,
    "C4_lifted_legs": 0,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.0024,
+   "logloss_vs_book": 0.0026,
    "logloss_vs_book_ci": [
-    -0.0008,
-    0.0058
+    -0.0009,
+    0.0056
    ],
-   "mean_p": 0.7192,
-   "actual": 0.7379
+   "mean_p": 0.7204,
+   "actual": 0.741
   },
   {
    "league": "BUNDES",
    "market": "home_1up",
-   "n": 656,
-   "status": "FAIL",
-   "C1_slope": 0.994,
+   "n": 685,
+   "status": "PASS",
+   "C1_slope": 1.001,
    "C1_ci": [
-    0.739,
+    0.752,
     1.249
    ],
    "C1": true,
-   "C2_level": -0.0408,
+   "C2_level": -0.0377,
    "C2_ci": [
-    -0.0787,
-    -0.0026
+    -0.0724,
+    0.0023
    ],
-   "C2": false,
-   "C3_min_z": -2.04,
+   "C2": true,
+   "C3_min_z": -1.75,
    "C3": true,
    "C4_lifted_legs": 125,
    "C4_z": -1.85,
    "C4": true,
-   "logloss_vs_book": 0.0031,
+   "logloss_vs_book": 0.0029,
    "logloss_vs_book_ci": [
-    -0.0011,
-    0.0078
+    -0.001,
+    0.0077
    ],
-   "mean_p": 0.6094,
-   "actual": 0.5686
+   "mean_p": 0.61,
+   "actual": 0.5723
   },
   {
    "league": "BUNDES",
    "market": "away_1up",
-   "n": 671,
+   "n": 700,
    "status": "PASS",
-   "C1_slope": 0.911,
+   "C1_slope": 0.877,
    "C1_ci": [
-    0.668,
-    1.154
+    0.642,
+    1.112
    ],
    "C1": true,
-   "C2_level": 0.007,
+   "C2_level": 0.0026,
    "C2_ci": [
-    -0.0319,
-    0.044
+    -0.036,
+    0.0374
    ],
    "C2": true,
-   "C3_min_z": -2.05,
+   "C3_min_z": -1.96,
    "C3": true,
    "C4_lifted_legs": 1,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.0012,
+   "logloss_vs_book": 0.0013,
    "logloss_vs_book_ci": [
-    -0.002,
-    0.0044
+    -0.0017,
+    0.0046
    ],
-   "mean_p": 0.4877,
-   "actual": 0.4948
+   "mean_p": 0.4889,
+   "actual": 0.4914
   },
   {
    "league": "BUNDES",
    "market": "over_0.5",
-   "n": 13,
+   "n": 42,
    "status": "INSUFFICIENT"
   },
   {
    "league": "BUNDES",
    "market": "over_1.5",
-   "n": 612,
+   "n": 641,
    "status": "PASS",
-   "C1_slope": 0.984,
+   "C1_slope": 0.851,
    "C1_ci": [
-    0.28,
-    1.687
+    0.179,
+    1.522
    ],
    "C1": true,
-   "C2_level": -0.0196,
+   "C2_level": -0.0223,
    "C2_ci": [
-    -0.0488,
-    0.0079
+    -0.0532,
+    0.0073
    ],
    "C2": true,
-   "C3_min_z": -1.68,
+   "C3_min_z": -2.14,
    "C3": true,
    "C4_lifted_legs": 30,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.0028,
+   "logloss_vs_book": 0.0027,
    "logloss_vs_book_ci": [
-    -0.0005,
-    0.0065
+    -0.0006,
+    0.0062
    ],
-   "mean_p": 0.8317,
-   "actual": 0.8121
+   "mean_p": 0.8335,
+   "actual": 0.8112
   },
   {
    "league": "BUNDES",
    "market": "over_2.5",
-   "n": 675,
+   "n": 704,
    "status": "PASS",
-   "C1_slope": 1.45,
+   "C1_slope": 1.356,
    "C1_ci": [
-    0.926,
-    1.974
+    0.853,
+    1.859
    ],
    "C1": true,
-   "C2_level": 0.012,
+   "C2_level": 0.0119,
    "C2_ci": [
-    -0.0232,
-    0.0506
+    -0.0244,
+    0.0476
    ],
    "C2": true,
-   "C3_min_z": -1.33,
+   "C3_min_z": -0.89,
    "C3": true,
    "C4_lifted_legs": 27,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.0004,
+   "logloss_vs_book": 0.0003,
    "logloss_vs_book_ci": [
-    -0.0026,
-    0.0031
+    -0.0025,
+    0.003
    ],
-   "mean_p": 0.6161,
-   "actual": 0.6281
+   "mean_p": 0.6188,
+   "actual": 0.6307
   },
   {
    "league": "BUNDES",
    "market": "under_2.5",
-   "n": 675,
+   "n": 704,
    "status": "PASS",
-   "C1_slope": 1.45,
+   "C1_slope": 1.356,
    "C1_ci": [
-    0.926,
-    1.974
+    0.853,
+    1.859
    ],
    "C1": true,
-   "C2_level": -0.012,
+   "C2_level": -0.0119,
    "C2_ci": [
-    -0.0476,
-    0.0251
+    -0.0482,
+    0.0227
    ],
    "C2": true,
-   "C3_min_z": -1.64,
+   "C3_min_z": -0.88,
    "C3": true,
    "C4_lifted_legs": 0,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.0004,
+   "logloss_vs_book": 0.0003,
    "logloss_vs_book_ci": [
     -0.0025,
-    0.0031
+    0.003
    ],
-   "mean_p": 0.3839,
-   "actual": 0.3719
+   "mean_p": 0.3812,
+   "actual": 0.3693
   },
   {
    "league": "BUNDES",
    "market": "under_3.5",
-   "n": 675,
+   "n": 704,
    "status": "PASS",
-   "C1_slope": 1.519,
+   "C1_slope": 1.386,
    "C1_ci": [
-    1.034,
-    2.004
+    0.924,
+    1.848
    ],
    "C1": true,
-   "C2_level": -0.0262,
+   "C2_level": -0.0248,
    "C2_ci": [
-    -0.0638,
-    0.0082
+    -0.0577,
+    0.0102
    ],
    "C2": true,
-   "C3_min_z": -1.69,
+   "C3_min_z": -1.45,
    "C3": true,
    "C4_lifted_legs": 0,
    "C4_z": null,
    "C4": true,
    "logloss_vs_book": -0.0027,
    "logloss_vs_book_ci": [
-    -0.0069,
-    0.0017
+    -0.007,
+    0.002
    ],
-   "mean_p": 0.5876,
-   "actual": 0.5615
+   "mean_p": 0.5845,
+   "actual": 0.5597
   },
   {
    "league": "BUNDES",
    "market": "home_win",
-   "n": 673,
+   "n": 702,
    "status": "PASS",
-   "C1_slope": 1.25,
+   "C1_slope": 1.251,
    "C1_ci": [
-    0.997,
-    1.504
+    1.003,
+    1.498
    ],
    "C1": true,
-   "C2_level": -0.0285,
+   "C2_level": -0.0258,
    "C2_ci": [
-    -0.0647,
-    0.008
+    -0.0652,
+    0.0108
    ],
    "C2": true,
-   "C3_min_z": -2.22,
+   "C3_min_z": -2.19,
+   "C3": true,
+   "C4_lifted_legs": 0,
+   "C4_z": null,
+   "C4": true,
+   "logloss_vs_book": 0.0009,
+   "logloss_vs_book_ci": [
+    -0.0005,
+    0.0026
+   ],
+   "mean_p": 0.446,
+   "actual": 0.4202
+  },
+  {
+   "league": "BUNDES",
+   "market": "away_win",
+   "n": 704,
+   "status": "PASS",
+   "C1_slope": 0.998,
+   "C1_ci": [
+    0.774,
+    1.221
+   ],
+   "C1": true,
+   "C2_level": 0.0272,
+   "C2_ci": [
+    -0.0072,
+    0.0636
+   ],
+   "C2": true,
+   "C3_min_z": -0.97,
+   "C3": true,
+   "C4_lifted_legs": 0,
+   "C4_z": null,
+   "C4": true,
+   "logloss_vs_book": 0.003,
+   "logloss_vs_book_ci": [
+    -0.0006,
+    0.0065
+   ],
+   "mean_p": 0.3052,
+   "actual": 0.3324
+  },
+  {
+   "league": "BUNDES",
+   "market": "double_1x",
+   "n": 653,
+   "status": "PASS",
+   "C1_slope": 0.998,
+   "C1_ci": [
+    0.753,
+    1.244
+   ],
+   "C1": true,
+   "C2_level": -0.029,
+   "C2_ci": [
+    -0.0673,
+    0.0059
+   ],
+   "C2": true,
+   "C3_min_z": -1.65,
+   "C3": true,
+   "C4_lifted_legs": 60,
+   "C4_z": -1.7,
+   "C4": true,
+   "logloss_vs_book": 0.0032,
+   "logloss_vs_book_ci": [
+    -0.0002,
+    0.0066
+   ],
+   "mean_p": 0.6753,
+   "actual": 0.6462
+  },
+  {
+   "league": "BUNDES",
+   "market": "double_x2",
+   "n": 689,
+   "status": "PASS",
+   "C1_slope": 1.174,
+   "C1_ci": [
+    0.935,
+    1.413
+   ],
+   "C1": true,
+   "C2_level": 0.0226,
+   "C2_ci": [
+    -0.0155,
+    0.0546
+   ],
+   "C2": true,
+   "C3_min_z": -0.39,
+   "C3": true,
+   "C4_lifted_legs": 4,
+   "C4_z": null,
+   "C4": true,
+   "logloss_vs_book": -0.0003,
+   "logloss_vs_book_ci": [
+    -0.0026,
+    0.002
+   ],
+   "mean_p": 0.5463,
+   "actual": 0.5689
+  },
+  {
+   "league": "BUNDES",
+   "market": "double_12",
+   "n": 683,
+   "status": "PASS",
+   "C1_slope": 0.625,
+   "C1_ci": [
+    -0.248,
+    1.499
+   ],
+   "C1": true,
+   "C2_level": 0.0022,
+   "C2_ci": [
+    -0.0263,
+    0.0329
+   ],
+   "C2": true,
+   "C3_min_z": -1.0,
+   "C3": true,
+   "C4_lifted_legs": 0,
+   "C4_z": null,
+   "C4": true,
+   "logloss_vs_book": -0.0004,
+   "logloss_vs_book_ci": [
+    -0.0034,
+    0.0026
+   ],
+   "mean_p": 0.7474,
+   "actual": 0.7496
+  },
+  {
+   "league": "LIGUE1",
+   "market": "home_1up",
+   "n": 712,
+   "status": "PASS",
+   "C1_slope": 0.967,
+   "C1_ci": [
+    0.742,
+    1.193
+   ],
+   "C1": true,
+   "C2_level": -0.0226,
+   "C2_ci": [
+    -0.0651,
+    0.0171
+   ],
+   "C2": true,
+   "C3_min_z": -1.52,
+   "C3": true,
+   "C4_lifted_legs": 37,
+   "C4_z": null,
+   "C4": true,
+   "logloss_vs_book": -0.0025,
+   "logloss_vs_book_ci": [
+    -0.0072,
+    0.0024
+   ],
+   "mean_p": 0.5746,
+   "actual": 0.552
+  },
+  {
+   "league": "LIGUE1",
+   "market": "away_1up",
+   "n": 717,
+   "status": "FAIL",
+   "C1_slope": 0.971,
+   "C1_ci": [
+    0.709,
+    1.234
+   ],
+   "C1": true,
+   "C2_level": -0.0492,
+   "C2_ci": [
+    -0.0895,
+    -0.0083
+   ],
+   "C2": false,
+   "C3_min_z": -2.19,
+   "C3": true,
+   "C4_lifted_legs": 265,
+   "C4_z": -1.24,
+   "C4": true,
+   "logloss_vs_book": 0.0046,
+   "logloss_vs_book_ci": [
+    0.0001,
+    0.0096
+   ],
+   "mean_p": 0.5164,
+   "actual": 0.4672
+  },
+  {
+   "league": "LIGUE1",
+   "market": "over_0.5",
+   "n": 44,
+   "status": "INSUFFICIENT"
+  },
+  {
+   "league": "LIGUE1",
+   "market": "over_1.5",
+   "n": 706,
+   "status": "PASS",
+   "C1_slope": 0.77,
+   "C1_ci": [
+    0.215,
+    1.326
+   ],
+   "C1": true,
+   "C2_level": -0.0044,
+   "C2_ci": [
+    -0.0429,
+    0.0308
+   ],
+   "C2": true,
+   "C3_min_z": -1.08,
    "C3": true,
    "C4_lifted_legs": 0,
    "C4_z": null,
    "C4": true,
    "logloss_vs_book": 0.001,
    "logloss_vs_book_ci": [
-    -0.0004,
-    0.0025
+    -0.0006,
+    0.0028
    ],
-   "mean_p": 0.446,
-   "actual": 0.4175
+   "mean_p": 0.782,
+   "actual": 0.7776
   },
   {
-   "league": "BUNDES",
-   "market": "away_win",
-   "n": 675,
+   "league": "LIGUE1",
+   "market": "over_2.5",
+   "n": 718,
    "status": "PASS",
-   "C1_slope": 0.987,
+   "C1_slope": 1.584,
    "C1_ci": [
-    0.759,
-    1.215
+    0.95,
+    2.217
    ],
    "C1": true,
-   "C2_level": 0.0321,
+   "C2_level": -0.009,
    "C2_ci": [
-    -0.0011,
-    0.0668
+    -0.048,
+    0.0299
    ],
    "C2": true,
-   "C3_min_z": -0.89,
+   "C3_min_z": -1.7,
+   "C3": true,
+   "C4_lifted_legs": 17,
+   "C4_z": null,
+   "C4": true,
+   "logloss_vs_book": 0.0023,
+   "logloss_vs_book_ci": [
+    0.0001,
+    0.0045
+   ],
+   "mean_p": 0.5522,
+   "actual": 0.5432
+  },
+  {
+   "league": "LIGUE1",
+   "market": "under_2.5",
+   "n": 718,
+   "status": "PASS",
+   "C1_slope": 1.584,
+   "C1_ci": [
+    0.95,
+    2.217
+   ],
+   "C1": true,
+   "C2_level": 0.009,
+   "C2_ci": [
+    -0.0285,
+    0.0454
+   ],
+   "C2": true,
+   "C3_min_z": -1.56,
+   "C3": true,
+   "C4_lifted_legs": 10,
+   "C4_z": null,
+   "C4": true,
+   "logloss_vs_book": 0.0023,
+   "logloss_vs_book_ci": [
+    0.0,
+    0.0046
+   ],
+   "mean_p": 0.4478,
+   "actual": 0.4568
+  },
+  {
+   "league": "LIGUE1",
+   "market": "under_3.5",
+   "n": 718,
+   "status": "PASS",
+   "C1_slope": 0.898,
+   "C1_ci": [
+    0.433,
+    1.362
+   ],
+   "C1": true,
+   "C2_level": -0.0158,
+   "C2_ci": [
+    -0.0484,
+    0.0179
+   ],
+   "C2": true,
+   "C3_min_z": -2.19,
    "C3": true,
    "C4_lifted_legs": 0,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.0035,
+   "logloss_vs_book": 0.0008,
    "logloss_vs_book_ci": [
-    -0.0004,
-    0.0073
+    0.0003,
+    0.0013
    ],
-   "mean_p": 0.3042,
-   "actual": 0.3363
+   "mean_p": 0.6718,
+   "actual": 0.656
   },
   {
-   "league": "BUNDES",
-   "market": "double_1x",
-   "n": 624,
-   "status": "FAIL",
-   "C1_slope": 0.982,
+   "league": "LIGUE1",
+   "market": "home_win",
+   "n": 718,
+   "status": "PASS",
+   "C1_slope": 0.934,
    "C1_ci": [
-    0.731,
-    1.234
+    0.735,
+    1.133
+   ],
+   "C1": true,
+   "C2_level": 0.0336,
+   "C2_ci": [
+    -0.0015,
+    0.0666
+   ],
+   "C2": true,
+   "C3_min_z": -0.68,
+   "C3": true,
+   "C4_lifted_legs": 7,
+   "C4_z": null,
+   "C4": true,
+   "logloss_vs_book": 0.002,
+   "logloss_vs_book_ci": [
+    -0.0015,
+    0.0053
+   ],
+   "mean_p": 0.4288,
+   "actual": 0.4624
+  },
+  {
+   "league": "LIGUE1",
+   "market": "away_win",
+   "n": 718,
+   "status": "PASS",
+   "C1_slope": 1.041,
+   "C1_ci": [
+    0.815,
+    1.266
+   ],
+   "C1": true,
+   "C2_level": -0.0136,
+   "C2_ci": [
+    -0.0475,
+    0.0207
+   ],
+   "C2": true,
+   "C3_min_z": -1.14,
+   "C3": true,
+   "C4_lifted_legs": 19,
+   "C4_z": null,
+   "C4": true,
+   "logloss_vs_book": 0.0006,
+   "logloss_vs_book_ci": [
+    -0.0015,
+    0.0028
+   ],
+   "mean_p": 0.3283,
+   "actual": 0.3148
+  },
+  {
+   "league": "LIGUE1",
+   "market": "double_1x",
+   "n": 678,
+   "status": "PASS",
+   "C1_slope": 1.082,
+   "C1_ci": [
+    0.837,
+    1.326
+   ],
+   "C1": true,
+   "C2_level": 0.0159,
+   "C2_ci": [
+    -0.0198,
+    0.0481
+   ],
+   "C2": true,
+   "C3_min_z": -1.79,
+   "C3": true,
+   "C4_lifted_legs": 0,
+   "C4_z": null,
+   "C4": true,
+   "logloss_vs_book": 0.0005,
+   "logloss_vs_book_ci": [
+    -0.0017,
+    0.0027
+   ],
+   "mean_p": 0.6567,
+   "actual": 0.6726
+  },
+  {
+   "league": "LIGUE1",
+   "market": "double_x2",
+   "n": 708,
+   "status": "PASS",
+   "C1_slope": 0.924,
+   "C1_ci": [
+    0.719,
+    1.128
    ],
    "C1": true,
    "C2_level": -0.0344,
    "C2_ci": [
-    -0.0745,
-    -0.0001
-   ],
-   "C2": false,
-   "C3_min_z": -2.02,
-   "C3": true,
-   "C4_lifted_legs": 60,
-   "C4_z": -1.7,
-   "C4": true,
-   "logloss_vs_book": 0.0037,
-   "logloss_vs_book_ci": [
-    0.0003,
-    0.0071
-   ],
-   "mean_p": 0.6754,
-   "actual": 0.641
-  },
-  {
-   "league": "BUNDES",
-   "market": "double_x2",
-   "n": 660,
-   "status": "PASS",
-   "C1_slope": 1.172,
-   "C1_ci": [
-    0.927,
-    1.417
-   ],
-   "C1": true,
-   "C2_level": 0.0253,
-   "C2_ci": [
-    -0.013,
-    0.0632
+    -0.0705,
+    0.0002
    ],
    "C2": true,
-   "C3_min_z": -0.34,
+   "C3_min_z": -1.89,
    "C3": true,
-   "C4_lifted_legs": 4,
+   "C4_lifted_legs": 44,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": -0.0002,
+   "logloss_vs_book": 0.0021,
    "logloss_vs_book_ci": [
-    -0.0022,
-    0.0018
+    -0.001,
+    0.0051
    ],
-   "mean_p": 0.5459,
-   "actual": 0.5712
+   "mean_p": 0.5655,
+   "actual": 0.5311
   },
   {
-   "league": "BUNDES",
+   "league": "LIGUE1",
    "market": "double_12",
-   "n": 654,
+   "n": 711,
    "status": "PASS",
-   "C1_slope": 0.826,
+   "C1_slope": 1.251,
    "C1_ci": [
-    -0.099,
-    1.752
+    0.369,
+    2.133
    ],
    "C1": true,
-   "C2_level": 0.0043,
+   "C2_level": 0.0204,
    "C2_ci": [
-    -0.0267,
-    0.0365
+    -0.0107,
+    0.0512
    ],
    "C2": true,
    "C3_min_z": -0.95,
@@ -1489,349 +1825,13 @@
    "C4_lifted_legs": 0,
    "C4_z": null,
    "C4": true,
-   "logloss_vs_book": 0.0001,
-   "logloss_vs_book_ci": [
-    -0.0028,
-    0.003
-   ],
-   "mean_p": 0.7465,
-   "actual": 0.7508
-  },
-  {
-   "league": "LIGUE1",
-   "market": "home_1up",
-   "n": 680,
-   "status": "PASS",
-   "C1_slope": 0.974,
-   "C1_ci": [
-    0.743,
-    1.205
-   ],
-   "C1": true,
-   "C2_level": -0.0233,
-   "C2_ci": [
-    -0.0663,
-    0.019
-   ],
-   "C2": true,
-   "C3_min_z": -1.85,
-   "C3": true,
-   "C4_lifted_legs": 37,
-   "C4_z": null,
-   "C4": true,
-   "logloss_vs_book": -0.0026,
-   "logloss_vs_book_ci": [
-    -0.0077,
-    0.0023
-   ],
-   "mean_p": 0.5748,
-   "actual": 0.5515
-  },
-  {
-   "league": "LIGUE1",
-   "market": "away_1up",
-   "n": 685,
-   "status": "FAIL",
-   "C1_slope": 0.947,
-   "C1_ci": [
-    0.681,
-    1.213
-   ],
-   "C1": true,
-   "C2_level": -0.0552,
-   "C2_ci": [
-    -0.0956,
-    -0.0158
-   ],
-   "C2": false,
-   "C3_min_z": -2.47,
-   "C3": true,
-   "C4_lifted_legs": 265,
-   "C4_z": -1.24,
-   "C4": true,
-   "logloss_vs_book": 0.005,
-   "logloss_vs_book_ci": [
-    0.0001,
-    0.0103
-   ],
-   "mean_p": 0.5165,
-   "actual": 0.4613
-  },
-  {
-   "league": "LIGUE1",
-   "market": "over_0.5",
-   "n": 12,
-   "status": "INSUFFICIENT"
-  },
-  {
-   "league": "LIGUE1",
-   "market": "over_1.5",
-   "n": 674,
-   "status": "PASS",
-   "C1_slope": 0.789,
-   "C1_ci": [
-    0.222,
-    1.355
-   ],
-   "C1": true,
-   "C2_level": -0.0066,
-   "C2_ci": [
-    -0.043,
-    0.0267
-   ],
-   "C2": true,
-   "C3_min_z": -0.94,
-   "C3": true,
-   "C4_lifted_legs": 0,
-   "C4_z": null,
-   "C4": true,
-   "logloss_vs_book": 0.001,
-   "logloss_vs_book_ci": [
-    -0.0007,
-    0.0028
-   ],
-   "mean_p": 0.781,
-   "actual": 0.7745
-  },
-  {
-   "league": "LIGUE1",
-   "market": "over_2.5",
-   "n": 686,
-   "status": "PASS",
-   "C1_slope": 1.697,
-   "C1_ci": [
-    1.04,
-    2.353
-   ],
-   "C1": true,
-   "C2_level": -0.0047,
-   "C2_ci": [
-    -0.0432,
-    0.0358
-   ],
-   "C2": true,
-   "C3_min_z": -1.63,
-   "C3": true,
-   "C4_lifted_legs": 17,
-   "C4_z": null,
-   "C4": true,
-   "logloss_vs_book": 0.0024,
-   "logloss_vs_book_ci": [
-    -0.0,
-    0.0046
-   ],
-   "mean_p": 0.5513,
-   "actual": 0.5466
-  },
-  {
-   "league": "LIGUE1",
-   "market": "under_2.5",
-   "n": 686,
-   "status": "PASS",
-   "C1_slope": 1.697,
-   "C1_ci": [
-    1.04,
-    2.353
-   ],
-   "C1": true,
-   "C2_level": 0.0047,
-   "C2_ci": [
-    -0.0315,
-    0.0441
-   ],
-   "C2": true,
-   "C3_min_z": -1.86,
-   "C3": true,
-   "C4_lifted_legs": 10,
-   "C4_z": null,
-   "C4": true,
-   "logloss_vs_book": 0.0024,
-   "logloss_vs_book_ci": [
-    0.0001,
-    0.0045
-   ],
-   "mean_p": 0.4487,
-   "actual": 0.4534
-  },
-  {
-   "league": "LIGUE1",
-   "market": "under_3.5",
-   "n": 686,
-   "status": "PASS",
-   "C1_slope": 0.922,
-   "C1_ci": [
-    0.448,
-    1.397
-   ],
-   "C1": true,
-   "C2_level": -0.0154,
-   "C2_ci": [
-    -0.0495,
-    0.0198
-   ],
-   "C2": true,
-   "C3_min_z": -2.5,
-   "C3": true,
-   "C4_lifted_legs": 0,
-   "C4_z": null,
-   "C4": true,
-   "logloss_vs_book": 0.0009,
-   "logloss_vs_book_ci": [
-    0.0004,
-    0.0014
-   ],
-   "mean_p": 0.6728,
-   "actual": 0.6574
-  },
-  {
-   "league": "LIGUE1",
-   "market": "home_win",
-   "n": 686,
-   "status": "PASS",
-   "C1_slope": 0.925,
-   "C1_ci": [
-    0.723,
-    1.128
-   ],
-   "C1": true,
-   "C2_level": 0.0347,
-   "C2_ci": [
-    -0.0007,
-    0.0707
-   ],
-   "C2": true,
-   "C3_min_z": -1.04,
-   "C3": true,
-   "C4_lifted_legs": 7,
-   "C4_z": null,
-   "C4": true,
-   "logloss_vs_book": 0.0022,
-   "logloss_vs_book_ci": [
-    -0.0013,
-    0.0057
-   ],
-   "mean_p": 0.4288,
-   "actual": 0.4636
-  },
-  {
-   "league": "LIGUE1",
-   "market": "away_win",
-   "n": 686,
-   "status": "PASS",
-   "C1_slope": 1.032,
-   "C1_ci": [
-    0.801,
-    1.262
-   ],
-   "C1": true,
-   "C2_level": -0.0191,
-   "C2_ci": [
-    -0.0492,
-    0.0147
-   ],
-   "C2": true,
-   "C3_min_z": -1.33,
-   "C3": true,
-   "C4_lifted_legs": 19,
-   "C4_z": null,
-   "C4": true,
    "logloss_vs_book": 0.0008,
    "logloss_vs_book_ci": [
-    -0.0013,
-    0.003
-   ],
-   "mean_p": 0.3281,
-   "actual": 0.309
-  },
-  {
-   "league": "LIGUE1",
-   "market": "double_1x",
-   "n": 646,
-   "status": "PASS",
-   "C1_slope": 1.076,
-   "C1_ci": [
-    0.826,
-    1.326
-   ],
-   "C1": true,
-   "C2_level": 0.0218,
-   "C2_ci": [
-    -0.0142,
-    0.0549
-   ],
-   "C2": true,
-   "C3_min_z": -1.56,
-   "C3": true,
-   "C4_lifted_legs": 0,
-   "C4_z": null,
-   "C4": true,
-   "logloss_vs_book": 0.0007,
-   "logloss_vs_book_ci": [
-    -0.0015,
-    0.0031
-   ],
-   "mean_p": 0.6562,
-   "actual": 0.678
-  },
-  {
-   "league": "LIGUE1",
-   "market": "double_x2",
-   "n": 676,
-   "status": "PASS",
-   "C1_slope": 0.913,
-   "C1_ci": [
-    0.705,
-    1.122
-   ],
-   "C1": true,
-   "C2_level": -0.0356,
-   "C2_ci": [
-    -0.0727,
-    0.001
-   ],
-   "C2": true,
-   "C3_min_z": -1.94,
-   "C3": true,
-   "C4_lifted_legs": 44,
-   "C4_z": null,
-   "C4": true,
-   "logloss_vs_book": 0.0023,
-   "logloss_vs_book_ci": [
-    -0.0009,
-    0.0056
-   ],
-   "mean_p": 0.5652,
-   "actual": 0.5296
-  },
-  {
-   "league": "LIGUE1",
-   "market": "double_12",
-   "n": 679,
-   "status": "PASS",
-   "C1_slope": 1.315,
-   "C1_ci": [
-    0.408,
-    2.222
-   ],
-   "C1": true,
-   "C2_level": 0.016,
-   "C2_ci": [
-    -0.0164,
-    0.0492
-   ],
-   "C2": true,
-   "C3_min_z": -0.64,
-   "C3": true,
-   "C4_lifted_legs": 0,
-   "C4_z": null,
-   "C4": true,
-   "logloss_vs_book": 0.0009,
-   "logloss_vs_book_ci": [
     -0.0003,
-    0.002
+    0.0019
    ],
-   "mean_p": 0.7543,
-   "actual": 0.7703
+   "mean_p": 0.7546,
+   "actual": 0.775
   }
  ]
 }

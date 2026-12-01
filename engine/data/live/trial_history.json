@@ -530,12 +530,12 @@
   {
     "round": "2026-12-02",
     "tier": "trial",
-    "generated_at": "2026-12-01T04:02:57.739314Z",
+    "generated_at": "2026-12-01T10:02:50.075884Z",
     "trial": true,
     "stake_cap": 0.01,
-    "total_odds": 3.01,
-    "win_probability": 0.3303,
-    "expected_value": -0.0064,
+    "total_odds": 3.03,
+    "win_probability": 0.3252,
+    "expected_value": -0.014,
     "odds_source": "betpawa",
     "margin": null,
     "legs": [
@@ -564,6 +564,30 @@
         "betpawa_price_id": "1602843507"
       },
       {
+        "match_id": "EPL|2026-12-02|Newcastle|Manchester United",
+        "date": "2026-12-02",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Newcastle",
+        "away": "Manchester United",
+        "market": "fh_over_0.5",
+        "label": "1st half over 0.5 goals",
+        "probability": 0.7873,
+        "raw_probability": 0.7713,
+        "betpawa_odds": 1.27,
+        "fair_odds": 1.27,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "20:15",
+        "kickoff_utc": "2026-12-02T20:15:00Z",
+        "won": null,
+        "betpawa_price_id": "1602811321"
+      },
+      {
         "match_id": "LALIGA|2026-12-02|Sociedad|Real Madrid",
         "date": "2026-12-02",
         "league": {
@@ -575,9 +599,9 @@
         "away": "Real Madrid",
         "market": "away_sh_over_0.5",
         "label": "Away 2nd half over 0.5",
-        "probability": 0.7861,
-        "raw_probability": 0.7586,
-        "betpawa_odds": 1.28,
+        "probability": 0.7873,
+        "raw_probability": 0.7598,
+        "betpawa_odds": 1.27,
         "fair_odds": 1.27,
         "trial": true,
         "stake_cap": 0.01,
@@ -586,30 +610,6 @@
         "kickoff_utc": "2026-12-02T18:00:00Z",
         "won": null,
         "betpawa_price_id": "1603848562"
-      },
-      {
-        "match_id": "LALIGA|2026-12-02|Barcelona|Ath Madrid",
-        "date": "2026-12-02",
-        "league": {
-          "code": "LALIGA",
-          "name": "La Liga",
-          "country": "Spain"
-        },
-        "home": "Barcelona",
-        "away": "Ath Madrid",
-        "market": "home_sh_over_0.5",
-        "label": "Home 2nd half over 0.5",
-        "probability": 0.8009,
-        "raw_probability": 0.7762,
-        "betpawa_odds": 1.25,
-        "fair_odds": 1.25,
-        "trial": true,
-        "stake_cap": 0.01,
-        "margin": null,
-        "time": "20:30",
-        "kickoff_utc": "2026-12-02T20:30:00Z",
-        "won": null,
-        "betpawa_price_id": "1603850789"
       }
     ],
     "final": false,

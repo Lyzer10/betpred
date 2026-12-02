@@ -246,7 +246,291 @@
      "fair_odds": 1.37,
      "betpawa_odds": 1.33
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     2,
+     0
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": false,
+     "btts_no": true,
+     "home_1up": true,
+     "away_1up": false,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401879221"
+   },
+   "lineups": {
+    "home_lineup": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Carl Rushworth",
+       "number": "19",
+       "position": "G",
+       "formation_place": 1
+      },
+      {
+       "name": "Ethan Pinnock",
+       "number": "2",
+       "position": "CD-L",
+       "formation_place": 6
+      },
+      {
+       "name": "Bobby Thomas",
+       "number": "4",
+       "position": "CD-R",
+       "formation_place": 5
+      },
+      {
+       "name": "Stephen Mfuni",
+       "number": "12",
+       "position": "LB",
+       "formation_place": 3
+      },
+      {
+       "name": "Milan van Ewijk",
+       "number": "27",
+       "position": "RB",
+       "formation_place": 2
+      },
+      {
+       "name": "Jack Rudoni",
+       "number": "5",
+       "position": "AM",
+       "formation_place": 10
+      },
+      {
+       "name": "Matt Grimes",
+       "number": "6",
+       "position": "LM",
+       "formation_place": 4
+      },
+      {
+       "name": "Victor Torp",
+       "number": "29",
+       "position": "RM",
+       "formation_place": 8
+      },
+      {
+       "name": "Brandon Thomas-Asante",
+       "number": "23",
+       "position": "F",
+       "formation_place": 9
+      },
+      {
+       "name": "Yann Gboho",
+       "number": "34",
+       "position": "AM-L",
+       "formation_place": 11
+      },
+      {
+       "name": "Tatsuhiro Sakamoto",
+       "number": "7",
+       "position": "AM-R",
+       "formation_place": 7
+      }
+     ],
+     "subs": [
+      {
+       "name": "Daniel Bentley",
+       "number": "25",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Frank Onyeka",
+       "number": "16",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Ephron Mason-Clark",
+       "number": "10",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Ellis Simms",
+       "number": "9",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Joel Latibeaudiere",
+       "number": "22",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Sidiki Cherif",
+       "number": "49",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Jay Da Silva",
+       "number": "3",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Kaine Kesler Hayden",
+       "number": "20",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Gustavo Hamer",
+       "number": "38",
+       "position": "SUB",
+       "formation_place": 0
+      }
+     ]
+    },
+    "away_lineup": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Christian Walton",
+       "number": "28",
+       "position": "G",
+       "formation_place": 1
+      },
+      {
+       "name": "Issa Diop",
+       "number": "6",
+       "position": "CD-L",
+       "formation_place": 6
+      },
+      {
+       "name": "Dara O'Shea",
+       "number": "26",
+       "position": "CD-R",
+       "formation_place": 5
+      },
+      {
+       "name": "Leif Davis",
+       "number": "3",
+       "position": "LB",
+       "formation_place": 3
+      },
+      {
+       "name": "Abdoul Ouattara",
+       "number": "42",
+       "position": "RB",
+       "formation_place": 2
+      },
+      {
+       "name": "Julio Enciso",
+       "number": "10",
+       "position": "AM",
+       "formation_place": 10
+      },
+      {
+       "name": "Exequiel Palacios",
+       "number": "25",
+       "position": "LM",
+       "formation_place": 4
+      },
+      {
+       "name": "Sasa Lukic",
+       "number": "23",
+       "position": "RM",
+       "formation_place": 8
+      },
+      {
+       "name": "Emersonn",
+       "number": "19",
+       "position": "F",
+       "formation_place": 9
+      },
+      {
+       "name": "Jaden Philogene",
+       "number": "11",
+       "position": "AM-L",
+       "formation_place": 11
+      },
+      {
+       "name": "Fatawu Issahaku",
+       "number": "7",
+       "position": "AM-R",
+       "formation_place": 7
+      }
+     ],
+     "subs": [
+      {
+       "name": "Jacob Greaves",
+       "number": "24",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Daizen Maeda",
+       "number": "38",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Jack Clarke",
+       "number": "47",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Chuba Akpom",
+       "number": "29",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Florentino",
+       "number": "12",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Kjell Scherpen",
+       "number": "37",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Marcelino N\u00fa\u00f1ez",
+       "number": "32",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Zian Flemming",
+       "number": "9",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Azor Matusiwa",
+       "number": "5",
+       "position": "SUB",
+       "formation_place": 0
+      }
+     ]
+    }
+   }
   }
  ],
  "slips": {}

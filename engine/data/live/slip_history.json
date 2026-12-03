@@ -5967,7 +5967,7 @@
         "betpawa_price_id": "1602829018",
         "fair_odds": 1.33,
         "price_warning": false,
-        "won": null
+        "won": true
       },
       {
         "date": "2026-12-02",
@@ -5988,7 +5988,7 @@
         "betpawa_price_id": "1602841871",
         "fair_odds": 1.22,
         "price_warning": false,
-        "won": null
+        "won": true
       },
       {
         "date": "2026-12-02",
@@ -6009,7 +6009,7 @@
         "betpawa_price_id": "1602828491",
         "fair_odds": 1.06,
         "price_warning": false,
-        "won": null
+        "won": false
       },
       {
         "date": "2026-12-02",
@@ -6030,11 +6030,11 @@
         "betpawa_price_id": "1603846386",
         "fair_odds": 1.35,
         "price_warning": false,
-        "won": null
+        "won": true
       }
     ],
     "final": true,
-    "status": "pending"
+    "status": "lost"
   },
   {
     "round": "2026-12-02",
@@ -6076,7 +6076,7 @@
         "betpawa_price_id": "1602827174",
         "fair_odds": 1.33,
         "price_warning": false,
-        "won": null
+        "won": true
       },
       {
         "date": "2026-12-02",
@@ -6097,7 +6097,7 @@
         "betpawa_price_id": "1602842448",
         "fair_odds": 1.26,
         "price_warning": false,
-        "won": null
+        "won": true
       },
       {
         "date": "2026-12-02",
@@ -6118,7 +6118,7 @@
         "betpawa_price_id": "1602811114",
         "fair_odds": 1.19,
         "price_warning": false,
-        "won": null
+        "won": true
       },
       {
         "date": "2026-12-02",
@@ -6160,11 +6160,11 @@
         "betpawa_price_id": "1603846404",
         "fair_odds": 1.18,
         "price_warning": false,
-        "won": null
+        "won": true
       }
     ],
     "final": true,
-    "status": "pending"
+    "status": "won"
   },
   {
     "round": "2026-12-02",
@@ -6206,7 +6206,7 @@
         "betpawa_price_id": "1602844010",
         "fair_odds": 1.18,
         "price_warning": false,
-        "won": null
+        "won": true
       },
       {
         "date": "2026-12-02",
@@ -6227,7 +6227,7 @@
         "betpawa_price_id": "1602827222",
         "fair_odds": 3.87,
         "price_warning": false,
-        "won": null
+        "won": false
       },
       {
         "date": "2026-12-02",
@@ -6248,7 +6248,7 @@
         "betpawa_price_id": "1602843449",
         "fair_odds": 1.22,
         "price_warning": false,
-        "won": null
+        "won": true
       },
       {
         "date": "2026-12-02",
@@ -6269,10 +6269,379 @@
         "betpawa_price_id": "1603850872",
         "fair_odds": 1.28,
         "price_warning": false,
-        "won": null
+        "won": true
       }
     ],
     "final": true,
+    "status": "lost"
+  },
+  {
+    "round": "2026-12-04",
+    "tier": "safe",
+    "generated_at": "2026-12-03T04:02:52.565343Z",
+    "total_odds": 2.5,
+    "win_probability": 0.4561,
+    "odds_source": "betpawa",
+    "expected_value": 0.1404,
+    "kelly": 0.0935,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 3,
+        "probability": 0.8782
+      },
+      {
+        "min_correct": 2,
+        "probability": 0.9889
+      }
+    ],
+    "legs": [
+      {
+        "date": "2026-12-04",
+        "time": "19:45",
+        "kickoff_utc": "2026-12-04T19:45:00Z",
+        "league": {
+          "code": "SERIEA",
+          "name": "Serie A",
+          "country": "Italy"
+        },
+        "home": "Bologna",
+        "away": "Roma",
+        "market": "away_win",
+        "label": "Away win",
+        "probability": 0.6384,
+        "estimated_odds": 1.64,
+        "betpawa_odds": 1.72,
+        "betpawa_price_id": "1603589685",
+        "fair_odds": 1.57,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-04",
+        "time": "19:30",
+        "kickoff_utc": "2026-12-04T19:30:00Z",
+        "league": {
+          "code": "BUNDES",
+          "name": "Bundesliga",
+          "country": "Germany"
+        },
+        "home": "Bayern Munich",
+        "away": "Paderborn",
+        "market": "home_win",
+        "label": "Home win",
+        "probability": 0.8412,
+        "estimated_odds": 1.13,
+        "betpawa_odds": 1.18,
+        "betpawa_price_id": "1603856591",
+        "fair_odds": 1.19,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-04",
+        "time": "20:15",
+        "kickoff_utc": "2026-12-04T20:15:00Z",
+        "league": {
+          "code": "PRIMEIRA",
+          "name": "Primeira Liga",
+          "country": "Portugal"
+        },
+        "home": "Sp Lisbon",
+        "away": "Maritimo",
+        "market": "double_12",
+        "label": "Home or away",
+        "probability": 0.9347,
+        "estimated_odds": 1.06,
+        "betpawa_odds": 1.1,
+        "betpawa_price_id": "1607647194",
+        "fair_odds": 1.07,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-04",
+        "time": "17:00",
+        "kickoff_utc": "2026-12-04T17:00:00Z",
+        "league": {
+          "code": "SUPERLIG",
+          "name": "Super Lig",
+          "country": "Turkey"
+        },
+        "home": "Galatasaray",
+        "away": "Rizespor",
+        "market": "double_1x",
+        "label": "Home or draw",
+        "probability": 0.9086,
+        "estimated_odds": 1.08,
+        "betpawa_odds": 1.12,
+        "betpawa_price_id": "1607533196",
+        "fair_odds": 1.1,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "final": false,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-04",
+    "tier": "medium",
+    "generated_at": "2026-12-03T04:02:52.565343Z",
+    "total_odds": 3.57,
+    "win_probability": 0.3127,
+    "odds_source": "betpawa",
+    "expected_value": 0.1166,
+    "kelly": 0.0454,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 3,
+        "probability": 0.7809
+      },
+      {
+        "min_correct": 2,
+        "probability": 0.9718
+      }
+    ],
+    "legs": [
+      {
+        "date": "2026-12-04",
+        "time": "20:00",
+        "kickoff_utc": "2026-12-04T20:00:00Z",
+        "league": {
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
+        },
+        "home": "Alaves",
+        "away": "Espanol",
+        "market": "home_win",
+        "label": "Home win",
+        "probability": 0.5148,
+        "estimated_odds": 1.91,
+        "betpawa_odds": 2.01,
+        "betpawa_price_id": "1603846417",
+        "fair_odds": 1.94,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-04",
+        "time": "19:45",
+        "kickoff_utc": "2026-12-04T19:45:00Z",
+        "league": {
+          "code": "SERIEA",
+          "name": "Serie A",
+          "country": "Italy"
+        },
+        "home": "Bologna",
+        "away": "Roma",
+        "market": "away_1up",
+        "label": "Away 1Up",
+        "probability": 0.755,
+        "estimated_odds": 1.32,
+        "betpawa_odds": 1.38,
+        "betpawa_price_id": "1603765160",
+        "fair_odds": 1.32,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-04",
+        "time": "19:30",
+        "kickoff_utc": "2026-12-04T19:30:00Z",
+        "league": {
+          "code": "BUNDES",
+          "name": "Bundesliga",
+          "country": "Germany"
+        },
+        "home": "Bayern Munich",
+        "away": "Paderborn",
+        "market": "home_1up",
+        "label": "Home 1Up",
+        "probability": 0.9216,
+        "estimated_odds": 1.04,
+        "betpawa_odds": 1.11,
+        "betpawa_price_id": "1603856609",
+        "fair_odds": 1.09,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-04",
+        "time": "17:00",
+        "kickoff_utc": "2026-12-04T17:00:00Z",
+        "league": {
+          "code": "SUPERLIG",
+          "name": "Super Lig",
+          "country": "Turkey"
+        },
+        "home": "Galatasaray",
+        "away": "Rizespor",
+        "market": "double_12",
+        "label": "Home or away",
+        "probability": 0.8729,
+        "estimated_odds": 1.12,
+        "betpawa_odds": 1.16,
+        "betpawa_price_id": "1607533198",
+        "fair_odds": 1.15,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "final": false,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-04",
+    "tier": "big",
+    "generated_at": "2026-12-03T04:02:52.565343Z",
+    "total_odds": 8.05,
+    "win_probability": 0.1292,
+    "odds_source": "betpawa",
+    "expected_value": 0.0399,
+    "kelly": 0.0057,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 5,
+        "probability": 0.4484
+      },
+      {
+        "min_correct": 4,
+        "probability": 0.7714
+      }
+    ],
+    "legs": [
+      {
+        "date": "2026-12-04",
+        "time": "20:00",
+        "kickoff_utc": "2026-12-04T20:00:00Z",
+        "league": {
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
+        },
+        "home": "Alaves",
+        "away": "Espanol",
+        "market": "home_1up",
+        "label": "Home 1Up",
+        "probability": 0.6453,
+        "estimated_odds": 1.49,
+        "betpawa_odds": 1.53,
+        "betpawa_price_id": "1603846435",
+        "fair_odds": 1.55,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-04",
+        "time": "19:45",
+        "kickoff_utc": "2026-12-04T19:45:00Z",
+        "league": {
+          "code": "SERIEA",
+          "name": "Serie A",
+          "country": "Italy"
+        },
+        "home": "Bologna",
+        "away": "Roma",
+        "market": "double_x2",
+        "label": "Away or draw",
+        "probability": 0.8401,
+        "estimated_odds": 1.17,
+        "betpawa_odds": 1.21,
+        "betpawa_price_id": "1603601862",
+        "fair_odds": 1.19,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-04",
+        "time": "19:45",
+        "kickoff_utc": "2026-12-04T19:45:00Z",
+        "league": {
+          "code": "LIGUE1",
+          "name": "Ligue 1",
+          "country": "France"
+        },
+        "home": "Toulouse",
+        "away": "Paris SG",
+        "market": "away_win",
+        "label": "Away win",
+        "probability": 0.6705,
+        "estimated_odds": 1.44,
+        "betpawa_odds": 1.51,
+        "betpawa_price_id": "1603632800",
+        "fair_odds": 1.49,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-04",
+        "time": "19:00",
+        "kickoff_utc": "2026-12-04T19:00:00Z",
+        "league": {
+          "code": "EREDIV",
+          "name": "Eredivisie",
+          "country": "Netherlands"
+        },
+        "home": "Telstar",
+        "away": "Groningen",
+        "market": "double_x2",
+        "label": "Away or draw",
+        "probability": 0.6977,
+        "estimated_odds": 1.37,
+        "betpawa_odds": 1.39,
+        "betpawa_price_id": "1603856584",
+        "fair_odds": 1.43,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-04",
+        "time": "20:15",
+        "kickoff_utc": "2026-12-04T20:15:00Z",
+        "league": {
+          "code": "PRIMEIRA",
+          "name": "Primeira Liga",
+          "country": "Portugal"
+        },
+        "home": "Sp Lisbon",
+        "away": "Maritimo",
+        "market": "over_2.5",
+        "label": "Over 2.5 goals",
+        "probability": 0.6765,
+        "estimated_odds": 1.44,
+        "betpawa_odds": 1.48,
+        "betpawa_price_id": "1609388941",
+        "fair_odds": 1.48,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-04",
+        "time": "17:00",
+        "kickoff_utc": "2026-12-04T17:00:00Z",
+        "league": {
+          "code": "SUPERLIG",
+          "name": "Super Lig",
+          "country": "Turkey"
+        },
+        "home": "Galatasaray",
+        "away": "Rizespor",
+        "market": "home_win",
+        "label": "Home win",
+        "probability": 0.7529,
+        "estimated_odds": 1.33,
+        "betpawa_odds": 1.4,
+        "betpawa_price_id": "1607533181",
+        "fair_odds": 1.33,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "final": false,
     "status": "pending"
   }
 ]

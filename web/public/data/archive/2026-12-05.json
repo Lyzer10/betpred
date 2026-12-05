@@ -2580,7 +2580,35 @@
      "fair_odds": 1.27,
      "betpawa_odds": 1.2
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     2,
+     0
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": false,
+     "btts_no": true,
+     "home_1up": true,
+     "away_1up": false,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401874975"
+   }
   },
   {
    "league": {
@@ -11678,7 +11706,7 @@
      "betpawa_price_id": "1603589918",
      "fair_odds": 1.32,
      "price_warning": false,
-     "won": null
+     "won": false
     },
     {
      "date": "2026-12-05",
@@ -11725,7 +11753,7 @@
    ],
    "final": true,
    "locked": true,
-   "status": "pending"
+   "status": "lost"
   },
   "medium": {
    "total_odds": 3.51,
@@ -11806,7 +11834,7 @@
      "betpawa_price_id": "1603767480",
      "fair_odds": 1.2,
      "price_warning": false,
-     "won": null
+     "won": false
     },
     {
      "date": "2026-12-05",
@@ -11853,7 +11881,7 @@
    ],
    "final": true,
    "locked": true,
-   "status": "pending"
+   "status": "lost"
   },
   "big": {
    "total_odds": 8.03,
@@ -11934,7 +11962,7 @@
      "betpawa_price_id": "1603589928",
      "fair_odds": 1.11,
      "price_warning": false,
-     "won": null
+     "won": false
     },
     {
      "date": "2026-12-05",
@@ -12078,8 +12106,12 @@
     "margin": null,
     "time": "14:00",
     "kickoff_utc": "2026-12-05T14:00:00Z",
-    "won": null,
-    "betpawa_price_id": "1603767474"
+    "won": false,
+    "betpawa_price_id": "1603767474",
+    "score": [
+     2,
+     0
+    ]
    },
    {
     "match_id": "SERIEA|2026-12-05|Napoli|Lecce",
@@ -12156,6 +12188,6 @@
   ],
   "final": true,
   "locked": true,
-  "status": "pending"
+  "status": "lost"
  }
 }

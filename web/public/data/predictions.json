@@ -17266,7 +17266,7 @@
               "betpawa_price_id": "1609753729",
               "fair_odds": 1.14,
               "price_warning": false,
-              "won": null
+              "won": true
             },
             {
               "date": "2026-12-05",
@@ -17394,7 +17394,7 @@
               "betpawa_price_id": "1603856721",
               "fair_odds": 1.07,
               "price_warning": false,
-              "won": null
+              "won": false
             },
             {
               "date": "2026-12-05",
@@ -17415,7 +17415,7 @@
               "betpawa_price_id": "1609753744",
               "fair_odds": 1.07,
               "price_warning": false,
-              "won": null
+              "won": true
             }
           ],
           "final": true,
@@ -17564,7 +17564,7 @@
               "betpawa_price_id": "1603884229",
               "fair_odds": 1.1,
               "price_warning": false,
-              "won": null
+              "won": false
             },
             {
               "date": "2026-12-05",
@@ -17725,8 +17725,12 @@
             "margin": null,
             "time": "15:30",
             "kickoff_utc": "2026-12-05T15:30:00Z",
-            "won": null,
-            "betpawa_price_id": "1603884512"
+            "won": false,
+            "betpawa_price_id": "1603884512",
+            "score": [
+              1,
+              0
+            ]
           }
         ],
         "final": true,
@@ -25835,7 +25839,7 @@
           "betpawa_price_id": "1609753729",
           "fair_odds": 1.14,
           "price_warning": false,
-          "won": null
+          "won": true
         },
         {
           "date": "2026-12-05",
@@ -25965,7 +25969,7 @@
           "betpawa_price_id": "1603856721",
           "fair_odds": 1.07,
           "price_warning": false,
-          "won": null
+          "won": false
         },
         {
           "date": "2026-12-05",
@@ -25986,7 +25990,7 @@
           "betpawa_price_id": "1609753744",
           "fair_odds": 1.07,
           "price_warning": false,
-          "won": null
+          "won": true
         }
       ],
       "final": true,
@@ -26137,7 +26141,7 @@
           "betpawa_price_id": "1603884229",
           "fair_odds": 1.1,
           "price_warning": false,
-          "won": null
+          "won": false
         },
         {
           "date": "2026-12-05",
@@ -27299,6 +27303,64 @@
         "away_first": false,
         "double_1x": true,
         "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "home": "Willem II",
+      "away": "Feyenoord",
+      "score": [
+        1,
+        0
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": false,
+        "over_2.5": false,
+        "over_3.5": false,
+        "under_2.5": true,
+        "under_3.5": true,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "home": "Nacional",
+      "away": "Benfica",
+      "score": [
+        0,
+        4
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": false,
+        "away_win": true,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": false,
+        "away_1up": true,
+        "home_first": false,
+        "away_first": true,
+        "double_1x": false,
+        "double_x2": true,
         "double_12": true
       }
     },
@@ -61878,7 +61940,7 @@
     {
       "date": "2026-12-05",
       "fixtures": 35,
-      "settled": 14
+      "settled": 16
     },
     {
       "date": "2026-12-04",

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-05T10:03:40.094683Z",
+ "generated_at": "2026-12-05T15:02:47.153597Z",
  "fixtures": [
   {
    "league": {
@@ -35,7 +35,7 @@
      ]
     },
     "away": {
-     "position": 10,
+     "position": 11,
      "teams": 18,
      "played": 9,
      "won": 3,
@@ -135,15 +135,15 @@
    "top_scorelines": [
     {
      "score": "1-1",
-     "probability": 0.12565861556269772
+     "probability": 0.12565861554866467
     },
     {
      "score": "2-1",
-     "probability": 0.08425905220482652
+     "probability": 0.08425905220215138
     },
     {
      "score": "1-2",
-     "probability": 0.08258267327833785
+     "probability": 0.08258267328594138
     }
    ],
    "has_market_odds": true,
@@ -409,15 +409,15 @@
    "top_scorelines": [
     {
      "score": "1-1",
-     "probability": 0.123435834243042
+     "probability": 0.1234358342266297
     },
     {
      "score": "2-1",
-     "probability": 0.091322679151222
+     "probability": 0.09132267914927279
     },
     {
      "score": "1-0",
-     "probability": 0.08631771826277419
+     "probability": 0.08631771822650375
     }
    ],
    "has_market_odds": true,
@@ -719,15 +719,15 @@
    "top_scorelines": [
     {
      "score": "1-1",
-     "probability": 0.11106605758312381
+     "probability": 0.11106605758126324
     },
     {
      "score": "2-1",
-     "probability": 0.0992044673712534
+     "probability": 0.09920446737142467
     },
     {
      "score": "1-0",
-     "probability": 0.0976203653861746
+     "probability": 0.09762036538225799
     }
    ],
    "has_market_odds": true,
@@ -1029,15 +1029,15 @@
    "top_scorelines": [
     {
      "score": "2-0",
-     "probability": 0.12252482823974269
+     "probability": 0.12252482823248226
     },
     {
      "score": "1-0",
-     "probability": 0.11904127433380081
+     "probability": 0.11904127432758708
     },
     {
      "score": "1-1",
-     "probability": 0.0980868491627737
+     "probability": 0.09808684916514125
     }
    ],
    "has_market_odds": true,
@@ -1094,7 +1094,7 @@
      "model_probability": 0.5433,
      "market_probability": 0.5346,
      "fair_odds": 1.84,
-     "betpawa_odds": 1.8
+     "betpawa_odds": 1.79
     },
     {
      "market": "over_3.5",
@@ -1103,7 +1103,7 @@
      "model_probability": 0.3059,
      "market_probability": 0.3115,
      "fair_odds": 3.27,
-     "betpawa_odds": 2.98
+     "betpawa_odds": 2.96
     },
     {
      "market": "under_2.5",
@@ -1112,7 +1112,7 @@
      "model_probability": 0.4567,
      "market_probability": 0.4654,
      "fair_odds": 2.19,
-     "betpawa_odds": 2.03
+     "betpawa_odds": 2.04
     },
     {
      "market": "under_3.5",
@@ -1130,7 +1130,7 @@
      "model_probability": 0.5119,
      "market_probability": 0.477,
      "fair_odds": 1.95,
-     "betpawa_odds": 2.05
+     "betpawa_odds": 2.04
     },
     {
      "market": "btts_no",
@@ -1303,15 +1303,15 @@
    "top_scorelines": [
     {
      "score": "1-1",
-     "probability": 0.12898210498701262
+     "probability": 0.1289821049848074
     },
     {
      "score": "1-0",
-     "probability": 0.11602955835910542
+     "probability": 0.11602955834919824
     },
     {
      "score": "2-0",
-     "probability": 0.09316812804926408
+     "probability": 0.09316812804475397
     }
    ],
    "has_market_odds": true,
@@ -1649,20 +1649,20 @@
    "status": "pending"
   },
   "big": {
-   "total_odds": 8.04,
-   "win_probability": 0.1111,
+   "total_odds": 8.1,
+   "win_probability": 0.111,
    "odds_source": "betpawa",
-   "expected_value": -0.1071,
+   "expected_value": -0.1009,
    "kelly": 0.0,
    "price_warning": false,
    "flexi": [
     {
-     "min_correct": 3,
-     "probability": 0.4804
+     "min_correct": 4,
+     "probability": 0.4824
     },
     {
-     "min_correct": 2,
-     "probability": 0.8508
+     "min_correct": 3,
+     "probability": 0.8531
     }
    ],
    "legs": [
@@ -1677,13 +1677,13 @@
      },
      "home": "Sevilla",
      "away": "Malaga",
-     "market": "over_2.5",
-     "label": "Over 2.5 goals",
-     "probability": 0.5433,
-     "estimated_odds": 1.75,
-     "betpawa_odds": 1.8,
-     "betpawa_price_id": "1603882199",
-     "fair_odds": 1.84,
+     "market": "double_12",
+     "label": "Home or away",
+     "probability": 0.815,
+     "estimated_odds": 1.18,
+     "betpawa_odds": 1.2,
+     "betpawa_price_id": "1603848205",
+     "fair_odds": 1.23,
      "price_warning": false,
      "won": null
     },
@@ -1698,13 +1698,13 @@
      },
      "home": "Venezia",
      "away": "Sassuolo",
-     "market": "double_1x",
-     "label": "Home or draw",
-     "probability": 0.7053,
-     "estimated_odds": 1.33,
-     "betpawa_odds": 1.36,
-     "betpawa_price_id": "1603616601",
-     "fair_odds": 1.42,
+     "market": "away_1up",
+     "label": "Away 1Up",
+     "probability": 0.5075,
+     "estimated_odds": 1.92,
+     "betpawa_odds": 1.92,
+     "betpawa_price_id": "1603843757",
+     "fair_odds": 1.97,
      "price_warning": false,
      "won": null
     },
@@ -1726,6 +1726,27 @@
      "betpawa_odds": 1.19,
      "betpawa_price_id": "1603872281",
      "fair_odds": 1.21,
+     "price_warning": false,
+     "won": null
+    },
+    {
+     "date": "2026-12-07",
+     "time": "20:15",
+     "kickoff_utc": "2026-12-07T20:15:00Z",
+     "league": {
+      "code": "PRIMEIRA",
+      "name": "Primeira Liga",
+      "country": "Portugal"
+     },
+     "home": "Alverca",
+     "away": "Moreirense",
+     "market": "over_0.5",
+     "label": "Over 0.5 goals",
+     "probability": 0.9264,
+     "estimated_odds": 1.02,
+     "betpawa_odds": 1.07,
+     "betpawa_price_id": "1609760794",
+     "fair_odds": 1.08,
      "price_warning": false,
      "won": null
     },
@@ -1753,7 +1774,7 @@
    ],
    "locked": false,
    "final": false,
-   "booking_code": "XNFSSJJ",
+   "booking_code": "VCLQY3V",
    "status": "pending"
   }
  },

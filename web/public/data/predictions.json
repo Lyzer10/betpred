@@ -7060,8 +7060,12 @@
             "margin": null,
             "time": "13:30",
             "kickoff_utc": "2026-12-06T13:30:00Z",
-            "won": null,
-            "betpawa_price_id": "1603887296"
+            "won": true,
+            "betpawa_price_id": "1603887296",
+            "score": [
+              4,
+              0
+            ]
           },
           {
             "match_id": "PRIMEIRA|2026-12-06|Estoril|Guimaraes",
@@ -15401,6 +15405,35 @@
         "over_3.5": false,
         "under_2.5": true,
         "under_3.5": true,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "home": "Ajax",
+      "away": "Utrecht",
+      "score": [
+        4,
+        0
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
         "btts_yes": false,
         "btts_no": true,
         "home_1up": true,
@@ -50708,7 +50741,7 @@
     {
       "date": "2026-12-06",
       "fixtures": 28,
-      "settled": 6
+      "settled": 7
     },
     {
       "date": "2026-12-05",

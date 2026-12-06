@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T10:16:46.196647Z",
+ "generated_at": "2026-12-06T10:46:20.240692Z",
  "matches": [
   {
    "league": "EREDIV",
@@ -296,7 +296,7 @@
    "home": "Erzurumspor",
    "away": "Kocaelispor",
    "home_lineup": {
-    "formation": "4-4-2",
+    "formation": "4-3-3",
     "starters": [
      {
       "name": "Matija Orbanic",
@@ -305,52 +305,46 @@
       "formation_place": 1
      },
      {
+      "name": "Yakup Kırtay",
+      "number": "3",
+      "position": "CD-L",
+      "formation_place": 6
+     },
+     {
       "name": "Amar Gerxhaliu",
       "number": "4",
-      "position": "D",
+      "position": "CD-R",
       "formation_place": 5
      },
      {
       "name": "Guram Giorbelidze",
       "number": "15",
-      "position": "D",
+      "position": "LB",
       "formation_place": 3
      },
      {
       "name": "Orhan Ovacikli",
       "number": "53",
-      "position": "D",
+      "position": "RB",
       "formation_place": 2
-     },
-     {
-      "name": "Yakup Kırtay",
-      "number": "3",
-      "position": "D",
-      "formation_place": 6
      },
      {
       "name": "Elisha Owusu",
       "number": "42",
-      "position": "M",
+      "position": "CM",
+      "formation_place": 4
+     },
+     {
+      "name": "Martín Rodríguez",
+      "number": "65",
+      "position": "LM",
       "formation_place": 8
      },
      {
       "name": "Brandon Baiye",
       "number": "6",
-      "position": "M",
-      "formation_place": 4
-     },
-     {
-      "name": "Gyrano Kerk",
-      "number": "9",
-      "position": "M",
+      "position": "RM",
       "formation_place": 7
-     },
-     {
-      "name": "Martín Rodríguez",
-      "number": "65",
-      "position": "M",
-      "formation_place": 11
      },
      {
       "name": "Eren Tozlu",
@@ -359,9 +353,15 @@
       "formation_place": 9
      },
      {
+      "name": "Gyrano Kerk",
+      "number": "9",
+      "position": "LF",
+      "formation_place": 11
+     },
+     {
       "name": "Miguel Cardoso",
       "number": "20",
-      "position": "F",
+      "position": "RF",
       "formation_place": 10
      }
     ],
@@ -429,7 +429,7 @@
     ]
    },
    "away_lineup": {
-    "formation": "4-3-3",
+    "formation": "3-4-3",
     "starters": [
      {
       "name": "Serhat Öztasdelen",
@@ -440,62 +440,62 @@
      {
       "name": "Matej Maglica",
       "number": "6",
-      "position": "D",
+      "position": "CD",
       "formation_place": 5
-     },
-     {
-      "name": "Anfernee Dijksteel",
-      "number": "2",
-      "position": "D",
-      "formation_place": 2
-     },
-     {
-      "name": "Rigoberto Rivas",
-      "number": "99",
-      "position": "D",
-      "formation_place": 3
      },
      {
       "name": "Emir Ortakaya",
       "number": "5",
-      "position": "D",
+      "position": "CD-L",
+      "formation_place": 4
+     },
+     {
+      "name": "Anfernee Dijksteel",
+      "number": "2",
+      "position": "CD-R",
       "formation_place": 6
      },
      {
       "name": "Tayfur Bingöl",
       "number": "75",
-      "position": "M",
-      "formation_place": 4
+      "position": "CM-L",
+      "formation_place": 8
      },
      {
       "name": "Berkan Kutlu",
       "number": "10",
-      "position": "M",
-      "formation_place": 8
+      "position": "CM-R",
+      "formation_place": 7
+     },
+     {
+      "name": "Rigoberto Rivas",
+      "number": "99",
+      "position": "LM",
+      "formation_place": 3
      },
      {
       "name": "Ugur Kaan Yildiz",
       "number": "22",
-      "position": "M",
-      "formation_place": 7
-     },
-     {
-      "name": "Makana Baku",
-      "number": "32",
-      "position": "F",
-      "formation_place": 11
-     },
-     {
-      "name": "Gonçalo Santos Sousa",
-      "number": "11",
-      "position": "F",
-      "formation_place": 10
+      "position": "RM",
+      "formation_place": 2
      },
      {
       "name": "Florian Ayé",
       "number": "97",
       "position": "F",
       "formation_place": 9
+     },
+     {
+      "name": "Makana Baku",
+      "number": "32",
+      "position": "CF-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Gonçalo Santos Sousa",
+      "number": "11",
+      "position": "CF-R",
+      "formation_place": 10
      }
     ],
     "subs": [
@@ -565,15 +565,6 @@
   }
  ],
  "events": [
-  {
-   "league": "EPL",
-   "home": "Manchester United",
-   "away": "Coventry",
-   "kickoff_utc": "2026-12-05T16:35:00Z",
-   "slug": "eng.1",
-   "espn_date": "20261205",
-   "event_id": "401879210"
-  },
   {
    "league": "EPL",
    "home": "Nottingham Forest",

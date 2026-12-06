@@ -7149,7 +7149,7 @@
         "betpawa_price_id": "1609074855",
         "fair_odds": 1.06,
         "price_warning": false,
-        "won": null
+        "won": true
       }
     ],
     "final": true,
@@ -7258,7 +7258,7 @@
         "betpawa_price_id": "1609077398",
         "fair_odds": 1.1,
         "price_warning": false,
-        "won": null
+        "won": true
       }
     ],
     "final": true,
@@ -7409,21 +7409,21 @@
         "betpawa_price_id": "1609077386",
         "fair_odds": 1.43,
         "price_warning": false,
-        "won": null
+        "won": false
       }
     ],
     "final": true,
-    "status": "pending"
+    "status": "lost"
   },
   {
     "round": "2026-12-07",
     "tier": "safe",
-    "generated_at": "2026-12-06T10:03:03.831246Z",
-    "total_odds": 2.57,
+    "generated_at": "2026-12-06T15:02:44.384709Z",
+    "total_odds": 2.55,
     "win_probability": 0.4048,
     "odds_source": "betpawa",
-    "expected_value": 0.0405,
-    "kelly": 0.0258,
+    "expected_value": 0.0321,
+    "kelly": 0.0207,
     "price_warning": false,
     "flexi": [
       {
@@ -7489,7 +7489,7 @@
         "label": "Home or draw",
         "probability": 0.7864,
         "estimated_odds": 1.23,
-        "betpawa_odds": 1.25,
+        "betpawa_odds": 1.24,
         "betpawa_price_id": "1609760502",
         "fair_odds": 1.27,
         "price_warning": false,
@@ -7502,7 +7502,7 @@
   {
     "round": "2026-12-07",
     "tier": "medium",
-    "generated_at": "2026-12-06T10:03:03.831246Z",
+    "generated_at": "2026-12-06T15:02:44.384709Z",
     "total_odds": 3.63,
     "win_probability": 0.2758,
     "odds_source": "betpawa",
@@ -7586,11 +7586,11 @@
   {
     "round": "2026-12-07",
     "tier": "big",
-    "generated_at": "2026-12-06T10:03:03.831246Z",
-    "total_odds": 8.0,
+    "generated_at": "2026-12-06T15:02:44.384709Z",
+    "total_odds": 8.08,
     "win_probability": 0.1152,
     "odds_source": "betpawa",
-    "expected_value": -0.0781,
+    "expected_value": -0.0698,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
@@ -7640,7 +7640,7 @@
         "label": "Away win",
         "probability": 0.295,
         "estimated_odds": 3.15,
-        "betpawa_odds": 3.32,
+        "betpawa_odds": 3.35,
         "betpawa_price_id": "1603616596",
         "fair_odds": 3.39,
         "price_warning": false,

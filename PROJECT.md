@@ -1195,6 +1195,11 @@ backfill. ESPN is a settlement fallback only; no prediction strategy change or n
       both pass take the larger gain in B; otherwise KEEP C.
     - Reported, not deciding: slips rebuilt daily with C, N1, N2 (predicted vs won, return, legs per slip).
     - Synthetic checks first: test C must favour X when Betpawa is right and C when our number is right.
+    - Result of task 31 (2026-12-07, `reports/fresh_price_study.md`): **KEEP C** by the locked rule. A passed (+0.00169,
+      CI +0.00105 to +0.00232, 114,051 legs). B positive (N1 +0.00183, N2 +0.00125). C just missed: N1 +0.00510 (CI
+      -0.00029 to +0.01056), N2 +0.00533 (-0.00317 to +0.01347), 852 legs. Value legs: we said 65.8%, won 62.9%,
+      fair 62.1%. Reported: slips rebuilt with C cost -6.6% / -9.9% / -13.2% (Safe/Medium/Big) at Betpawa's fair
+      price, with N2 -3.6% / -5.0% / -6.9%, because N2 needs fewer and cheaper legs.
 32. **Other bet types at real Betpawa prices** (PRE-REGISTERED 2026-12-07, before results; `python -m src.real_price_markets`).
     The locked rule is unchanged: >= 300 settled priced legs and one-sided level check (actual - predicted, 95% CI upper
     bound >= 0) = ELIGIBLE. Legs as counted by `research_status` (live + research leagues, last price before kick-off).
@@ -1202,6 +1207,18 @@ backfill. ESPN is a settlement fallback only; no prediction strategy change or n
     Extra condition to enter main slips (can only keep markets out): median cost `consensus p x Betpawa odds - 1`
     is no worse than the median over today's slip markets measured the same way. DNB also needs refund slip maths.
     Actual return per unit of backing every leg is reported with a whole-day CI (2,000, seed 20261207).
+
+33. **Slip selection by fresh fair price, on history** (PRE-REGISTERED 2026-12-07 AFTER seeing task 31's result, before
+    any result of this one; `python -m src.fresh_selection_study`). It cannot overturn task 31 by itself: a pass is
+    evidence for an OWNER DECISION, never an automatic switch.
+    - Data: five main leagues, 2019/20+, average (early) and closing odds. Price offered = (1 + c) / closing fair
+      probability, c = each bet type's mean Betpawa cost in task 31 (no match results used). Legs >= 1.05, live gates, live
+      `build_slips`. C picks with the early probability, N with the closing one. Same days, same prices.
+    - T1: on the legs C puts in slips, closing probability has lower log loss than early, CI > 0.
+    - T2: N's slips win as often as N says: actual - predicted, CI upper bound >= 0.
+    - T3: matched (day, tier) actual return N - C, point estimate > 0 (CI shown; expected to be wide).
+    - Supports N only if T1, T2 and T3 all hold. CIs: 2,000 whole-day resamples, seed 20261207.
+    - Limit: closing odds stand in for Betpawa's fresh price, and C is the raw early price without our calibration.
 
 ## 7. Studies already done (do not redo without a new reason)
 Operational note (4 November): the results fallback is not a modelling study. It fills verified

@@ -1578,12 +1578,12 @@
               "betpawa_price_id": "1603852769",
               "fair_odds": 1.07,
               "price_warning": false,
-              "won": null
+              "won": true
             }
           ],
           "method": "fresh",
           "final": true,
-          "status": "pending",
+          "status": "won",
           "locked": false,
           "booking_code": "3QBXYUZ"
         },
@@ -1620,7 +1620,7 @@
               "betpawa_price_id": "1603881916",
               "fair_odds": 1.28,
               "price_warning": false,
-              "won": null
+              "won": true
             },
             {
               "date": "2026-12-07",
@@ -1731,13 +1731,17 @@
             "margin": null,
             "time": "20:15",
             "kickoff_utc": "2026-12-07T20:15:00Z",
-            "won": null,
-            "betpawa_price_id": "1609760851"
+            "won": true,
+            "betpawa_price_id": "1609760851",
+            "score": [
+              4,
+              2
+            ]
           }
         ],
         "method": "fresh",
         "final": true,
-        "status": "pending",
+        "status": "won",
         "locked": false,
         "booking_code": "1ZCKI9T"
       }
@@ -9216,12 +9220,12 @@
           "betpawa_price_id": "1603852769",
           "fair_odds": 1.07,
           "price_warning": false,
-          "won": null
+          "won": true
         }
       ],
       "method": "fresh",
       "final": true,
-      "status": "pending"
+      "status": "won"
     },
     {
       "round": "2026-12-07",
@@ -9259,7 +9263,7 @@
           "betpawa_price_id": "1603881916",
           "fair_odds": 1.28,
           "price_warning": false,
-          "won": null
+          "won": true
         },
         {
           "date": "2026-12-07",
@@ -9363,6 +9367,93 @@
         "away_1up": true,
         "home_first": false,
         "away_first": true,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "score": [
+        3,
+        1
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": true,
+        "home_first": false,
+        "away_first": true,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "home": "Sevilla",
+      "away": "Malaga",
+      "score": [
+        6,
+        1
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "home": "Alverca",
+      "away": "Moreirense",
+      "score": [
+        4,
+        2
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
         "double_1x": true,
         "double_x2": false,
         "double_12": true
@@ -45065,7 +45156,7 @@
     {
       "date": "2026-12-07",
       "fixtures": 5,
-      "settled": 2
+      "settled": 5
     },
     {
       "date": "2026-12-06",
@@ -46900,10 +46991,10 @@
       "big": 1000
     },
     "bookmaker": "betpawa",
-    "balance": -10810,
+    "balance": -1365,
     "staked": 53000,
-    "returned": 27190,
-    "pending_stake": 3500,
+    "returned": 36635,
+    "pending_stake": 0,
     "methods": {
       "old": {
         "slips": 32,
@@ -46912,31 +47003,31 @@
         "profit": -20810
       },
       "new": {
-        "slips": 1,
-        "won": 0,
-        "staked": 1500,
-        "profit": -1500
+        "slips": 3,
+        "won": 2,
+        "staked": 5000,
+        "profit": 4445
       }
     },
-    "profit": -22310,
+    "profit": -16365,
     "tiers": {
       "trial": {
         "slips": 9,
-        "won": 1,
+        "won": 2,
         "lost": 7,
-        "pending": 1,
+        "pending": 0,
         "staked": 9000,
-        "returned": 3040.0,
-        "profit": -5960
+        "returned": 6110.0,
+        "profit": -2890
       },
       "safe": {
         "slips": 9,
-        "won": 3,
+        "won": 4,
         "lost": 5,
-        "pending": 1,
+        "pending": 0,
         "staked": 22500,
-        "returned": 18900.0,
-        "profit": -3600
+        "returned": 25275.0,
+        "profit": 2775
       },
       "medium": {
         "slips": 9,
@@ -47219,16 +47310,16 @@
         "tier": "trial",
         "stake": 1000,
         "odds": 3.07,
-        "status": "pending",
-        "returned": 0
+        "status": "won",
+        "returned": 3070
       },
       {
         "round": "2026-12-07",
         "tier": "safe",
         "stake": 2500,
         "odds": 2.55,
-        "status": "pending",
-        "returned": 0
+        "status": "won",
+        "returned": 6375
       },
       {
         "round": "2026-12-07",

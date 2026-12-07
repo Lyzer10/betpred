@@ -1662,12 +1662,12 @@
               "betpawa_price_id": "1609777443",
               "fair_odds": 2.71,
               "price_warning": false,
-              "won": null
+              "won": false
             }
           ],
           "method": "fresh",
           "final": true,
-          "status": "pending",
+          "status": "lost",
           "locked": false,
           "booking_code": "5F2U2HI"
         }
@@ -9297,15 +9297,44 @@
           "betpawa_price_id": "1609777443",
           "fair_odds": 2.71,
           "price_warning": false,
-          "won": null
+          "won": false
         }
       ],
       "method": "fresh",
       "final": true,
-      "status": "pending"
+      "status": "lost"
     }
   ],
   "results": [
+    {
+      "date": "2026-12-07",
+      "home": "Kasimpasa",
+      "away": "Goztep",
+      "score": [
+        1,
+        1
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": true,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": false,
+        "over_3.5": false,
+        "under_2.5": true,
+        "under_3.5": true,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": true,
+        "double_12": false
+      }
+    },
     {
       "date": "2026-12-06",
       "home": "Famalicao",
@@ -45003,7 +45032,7 @@
     {
       "date": "2026-12-07",
       "fixtures": 5,
-      "settled": 0
+      "settled": 1
     },
     {
       "date": "2026-12-06",
@@ -46841,7 +46870,7 @@
     "balance": -10810,
     "staked": 53000,
     "returned": 27190,
-    "pending_stake": 5000,
+    "pending_stake": 3500,
     "methods": {
       "old": {
         "slips": 32,
@@ -46850,13 +46879,13 @@
         "profit": -20810
       },
       "new": {
-        "slips": 0,
+        "slips": 1,
         "won": 0,
-        "staked": 0,
-        "profit": 0
+        "staked": 1500,
+        "profit": -1500
       }
     },
-    "profit": -20810,
+    "profit": -22310,
     "tiers": {
       "trial": {
         "slips": 9,
@@ -46879,8 +46908,8 @@
       "medium": {
         "slips": 9,
         "won": 1,
-        "lost": 7,
-        "pending": 1,
+        "lost": 8,
+        "pending": 0,
         "staked": 13500,
         "returned": 5250.0,
         "profit": -8250
@@ -47173,7 +47202,7 @@
         "tier": "medium",
         "stake": 1500,
         "odds": 3.52,
-        "status": "pending",
+        "status": "lost",
         "returned": 0
       }
     ]

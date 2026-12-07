@@ -42,9 +42,15 @@ def simulated_account(history: list[dict], trial_history: list[dict], now: pd.Ti
     staked = sum(r["staked"] for r in tiers.values())
     returned = sum(r["returned"] for r in tiers.values())
     pending = sum(s["stake"] for s in slips if s["status"] == "pending")
+    # The new method (owner 2026-12-07) on its own, to compare with the slips before it; settled slips only.
+    settled = [(e.get("method") == "fresh", s) for e, s in zip(entries, slips) if s["status"] != "pending"]
+    part = lambda new: [s for is_new, s in settled if is_new == new]
+    methods = {name: {"slips": len(group), "won": sum(s["status"] == "won" for s in group), "staked": sum(s["stake"] for s in group),
+                    "profit": sum(s["returned"] - s["stake"] for s in group)} for name, group in (("old", part(False)), ("new", part(True)))}
     for row in tiers.values():
         row["profit"] = round(row["returned"] - row["staked"])
     return {"start": START, "end": END, "start_balance": START_BALANCE, "stakes": STAKES, "bookmaker": "betpawa",
             "balance": round(balance), "staked": staked, "returned": round(returned), "pending_stake": pending,
+            "methods": methods,
             # profit counts settled slips only; pending stakes are still out
             "profit": round(returned - (staked - pending)), "tiers": tiers, "slips": slips}

@@ -24,7 +24,7 @@ import requests
 
 from .accumulators import (
     bookmaker_implied,
-    LEG_MARKETS, LEGS_PATH, RETAIL_MARGIN, SLIP_MARKETS, SLIPS_PATH, TIERS, best_slip, betting_round, blend,
+    LEG_MARKETS, LEGS_PATH, RETAIL_MARGIN, SLIP_MARKETS, TIERS, best_slip, betting_round, blend,
     bookmaker_fair_probabilities, fit_model_weight,
 )
 from .backtest import _promoted_initialization
@@ -42,7 +42,7 @@ from .goal_timing import (
 )
 from .leagues import get_league, paths
 from .market_gates import GATES_PATH
-from .prices import clv_report, log_prices, log_research_prices
+from .prices import clv_report, load_prices, log_prices, log_research_prices
 from .market_live import LIVE_LEAGUES, calibrate, league_rho, load_calibrators
 from .team_names import canonical_team
 from .new_league_config import NEW_LEAGUES
@@ -442,6 +442,26 @@ def attach_betpawa(legs: pd.DataFrame, betpawa: pd.DataFrame) -> pd.DataFrame:
     return legs
 
 
+def use_fresh_prices(legs: pd.DataFrame) -> pd.DataFrame:
+    """Tasks 31/33, owner decision 2026-12-07: chances come from Betpawa's own current 1X2 and over/under 2.5 prices
+    with the margin removed, so a chance and its price are from the same moment. A match without all five prices
+    keeps the older method for its match page (`mode` unchanged) and stays out of slips."""
+    legs = legs.copy()
+    for _, group in legs.groupby("fixture"):
+        prices = group.set_index("market").betpawa_odds.reindex(list(FALLBACK_MARKETS))
+        if not (prices > 1).all():
+            continue
+        fair, (home, away), matrix = bookmaker_implied(*prices.astype(float), league_rho(group.league.iloc[0]))
+        order = np.argsort(matrix.ravel())[-3:][::-1]
+        legs.loc[group.index, "probability"] = group.market.map(fair).astype(float)
+        legs.loc[group.index, ["lambda_home", "lambda_away"]] = [home, away]
+        legs.loc[group.index, "top_scorelines"] = json.dumps(
+            [{"score": f"{i // 11}-{i % 11}", "probability": float(matrix.ravel()[i])} for i in order])
+        legs.loc[group.index, "mode"] = "fresh"
+    legs["edge"] = legs.probability * legs.betpawa_odds - 1
+    return legs
+
+
 def kelly_fraction(probability: float, odds: float) -> float:
     """Full-Kelly stake fraction; the app stakes a quarter of it, capped."""
     return max((probability * odds - 1) / (odds - 1), 0.0) if odds > 1 else 0.0
@@ -485,7 +505,10 @@ def failed_gates() -> set[tuple[str, str]]:
             if status in ("FAIL", "NOT_VALIDATED")}
 
 
-def build_slips(legs: pd.DataFrame, blocked: set[tuple[str, str]] | None = None) -> dict:
+LIVE_TIERS = tuple(tier for tier in TIERS if tier.name != "big")   # owner 2026-12-07: Big costs the most, dropped
+
+
+def build_slips(legs: pd.DataFrame, blocked: set[tuple[str, str]] | None = None, tiers=TIERS) -> dict:
     """Tier slips from one day's matches, using only the user's slip markets with a price.
 
     League x market pairs in `blocked` (default: the failed gates) stay on match pages but never enter a slip.
@@ -499,7 +522,7 @@ def build_slips(legs: pd.DataFrame, blocked: set[tuple[str, str]] | None = None)
     # Owner rule (task 24): a later slip may reuse a match but never the same pick (match + market).
     key = pd.Series(pool.index if "match_id" not in pool else pool.match_id, index=pool.index).astype(str) + "|" + pool.market
     used: set[str] = set()
-    for tier in TIERS:
+    for tier in tiers:
         open_pool = pool[~key.isin(used)]
         picks = best_slip(open_pool, tier) if not open_pool.empty else None
         if picks is None:
@@ -795,12 +818,9 @@ def live_record() -> dict:
 
 
 def backtest_summary() -> dict:
-    slips = pd.read_parquet(SLIPS_PATH)
-    accuracy = slips[slips["mode"] == "accuracy"]
-    return {tier: {"slips": int(len(group)), "win_rate": round(float(group.won.mean()), 4),
-                   "predicted_win_rate": round(float(group.predicted_win.mean()), 4),
-                   "average_odds": round(float(group.total_odds.mean()), 2)}
-            for tier, group in accuracy.groupby("tier")}
+    """The live method on past seasons at estimated Betpawa prices (reports/fresh_selection_study.md, method N)."""
+    return {"safe": {"slips": 1184, "win_rate": 0.389, "predicted_win_rate": 0.376, "average_odds": 2.53},
+            "medium": {"slips": 1044, "win_rate": 0.271, "predicted_win_rate": 0.264, "average_odds": 3.53}}
 
 
 TRIAL_TIMEOUT_SECONDS = 20.0
@@ -943,7 +963,7 @@ def main() -> None:
     except Exception as error:
         print(f"Research leagues unavailable ({error})")
     if legs is not None:
-        legs = attach_betpawa(legs, betpawa)
+        legs = use_fresh_prices(attach_betpawa(legs, betpawa))
         legs["day"] = local_day(legs.kickoff_utc)
         log_prices(legs, now)
     # Settle first, so the per bet type monitor sees the newest results before slips are built.
@@ -954,7 +974,8 @@ def main() -> None:
     blocked = failed_gates() | paused
     days = []
     for day, day_legs in (legs.groupby("day", sort=True) if legs is not None else []):
-        slips = build_slips(day_legs, blocked)
+        fresh_legs = day_legs[day_legs["mode"] == "fresh"]
+        slips = {tier: slip | {"method": "fresh"} for tier, slip in build_slips(fresh_legs, blocked, LIVE_TIERS).items()}
         history = update_history(day, slips, all_matches, now, final=args.final and day == today)
         shown = displayed_slips(day, slips, history, now)
         try:   # Betpawa booking codes: optional, a failure only means no code is shown. Also in the
@@ -968,7 +989,7 @@ def main() -> None:
                      "final": any(slip["final"] for slip in shown.values()),
                      "value_picks": value_picks(day_legs),
                      "slips": shown}
-        trial_shown = _run_day_trial_safely(day, day_legs, betpawa, shown, current_season, now,
+        trial_shown = _run_day_trial_safely(day, fresh_legs.assign(bookmaker_probability=fresh_legs.probability), betpawa, shown, current_season, now,
                                             final=args.final and day == today)
         if trial_shown is not None:
             try:   # same verified Betpawa booking code as the main slips; a failure only means no code
@@ -1050,6 +1071,12 @@ def main() -> None:
         output["simulation"] = simulated_account(history, trial_history if isinstance(trial_history, list) else [], now)
     except Exception as error:
         print(f"Simulated account unavailable ({error})")
+    try:   # paper tracking only (task 35); a failure never blocks publishing
+        from . import value_watch
+        output["value_watch"] = value_watch.update(LIVE_DIR / "value_watch.json", legs, _fixtures_csv() if legs is not None else None,
+                                                   load_prices(), settled_predictions(), now)
+    except Exception as error:
+        print(f"Value watch unavailable ({error})")
     print(f"Model health: {output['health']['status']}")
     WEB_DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     WEB_DATA_PATH.write_text(json.dumps(output, indent=2), encoding="utf-8")

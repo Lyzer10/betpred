@@ -329,9 +329,23 @@ function SimulatedAccount({ sim }: { sim: Simulation }) {
           {sim.pending_stake > 0 && <> · {tsh(sim.pending_stake)} in play</>}
         </div>
         <div className="mt-1 text-[11px] text-ink-3">
-          Every final slip until {fmtDay(sim.end)}: {SIM_TIERS.map((t) => `${simName(t)} ${tsh(sim.stakes[t])}`).join(" · ")}
+          Every final slip until {fmtDay(sim.end)}: {SIM_TIERS.map((t) => `${simName(t)} ${tsh(sim.stakes[t])}`).join(" · ")} (Big stopped 7 Dec)
         </div>
       </div>
+      {sim.methods && (
+        <div data-sim-methods className="grid grid-cols-2 gap-3 border-t border-border/60 px-5 py-3">
+          {(["old", "new"] as const).map((k) => {
+            const m = sim.methods![k];
+            return (
+              <div key={k} className="text-xs">
+                <div className="text-[11px] font-medium text-ink-3">{k === "old" ? "Old method" : "New method"}</div>
+                <div className={`mt-0.5 font-bold ${m.profit > 0 ? "text-good-ink" : m.profit < 0 ? "text-critical-ink" : "text-ink-3"}`}>{m.slips ? signed(m.profit) : "No results yet"}</div>
+                {m.slips > 0 && <div className="text-ink-2">{m.won}/{m.slips} won · {m.profit >= 0 ? "+" : "−"}{Math.abs(Math.round((m.profit / m.staked) * 100))}% of stakes</div>}
+              </div>
+            );
+          })}
+        </div>
+      )}
       <ul className="border-t border-border/60">
         {SIM_TIERS.map((t) => {
           const r = sim.tiers[t];

@@ -149,9 +149,14 @@ npm run build; npx vite preview --port 4173; npm run check:e2e   # browser check
 ```
 
 ## 5. Current status (2026-12-07)
-- **Waiting for the owner's decision:** switch slip selection and shown chances to method N2 (Betpawa's fresh fair
-  price). Task 31 missed its locked rule narrowly (KEEP C), task 33 supports N2. Not live. The five bet types that
-  passed task 32 also wait for that decision (more markets under C would give the same flaw more to pick from).
+- **LIVE, owner decision 2026-12-07 (supersedes the two methods in section 4 for slips):** `predict.use_fresh_prices`.
+  Chances = Betpawa's current 1X2 and over/under 2.5 without the margin (method N2). Matches without all five prices keep
+  the older method on their match page and stay out of slips. Task 31 had missed its locked rule narrowly; task 33
+  supports N2. **Big is dropped** (`LIVE_TIERS`). New slips carry `method: "fresh"`; `simulation.methods` splits old/new.
+- **Trial v2:** only the five bet types that passed task 32 (`CALIBRATED_V2`, `RAW_PAIRS_V2`), on fresh prices. They are
+  not in Safe/Medium until the Trial shows they survive selection. Pause rule unchanged.
+- **Value watch (task 35, paper only):** `src/value_watch.py`, `data/live/value_watch.json`, Record screen. Betpawa price vs
+  Betfair Exchange (already in fixtures.csv). Judge at 300 settled bets. Expect about 5 a week.
 - Simulation 27 Nov - 6 Dec: 5 of 32 slips won, staked 48,000, returned 27,190, balance TSh -5,810. Health: warning
   (calibration z -2.9), all stakes halved.
 - Task 29 (big favourites study): done, KEEP current method. Task 30 (health per slip tier): live.
@@ -1246,6 +1251,11 @@ backfill. ESPN is a settlement fallback only; no prediction strategy change or n
     - If H (Pinnacle) return CI > 0 OR L's CLV CI > 0: track it as a separate simulated Value list (no slips). Real use
       only after >= 300 settled live bets with return CI > 0. Otherwise drop it.
     - CIs: 2,000 whole-day resamples, seed 20261207.
+    - Results of 34 and 35 (2026-12-07, `reports/value_rules_study.md`). **34: DO NOT USE.** 3,767 bets promised +19.4%, returned
+      -9.2% (CI -14.3% to -4.4%); bigger claimed edges did worse (10%+: -15.4%). **35: TRACK on paper.** H: 127 bets, +12.8%
+      (-14.6% to +39.5%), not proven. L: 40 bets, return -2.5% (-36.9% to +33.0%), CLV +2.89% (+0.60% to +4.69%), so the CLV
+      condition is met. Data check after the result: some exchange prices are broken; keeping book sums 0.98-1.05
+      leaves 32 bets, CLV +4.0% (+1.4% to +5.8%), return -10.6%. The tracker uses that check.
 
 ## 7. Studies already done (do not redo without a new reason)
 Operational note (4 November): the results fallback is not a modelling study. It fills verified
@@ -1253,8 +1263,10 @@ outcomes for already published picks without changing any study decision below.
 
 | Idea | Result | Decision |
 |---|---|---|
-| Fresh Betpawa price as the probability (tasks 31, 33, 2026-12-07) | Live test missed narrowly (852 value legs, CI -0.0003 to +0.0106); history supports it (3,108 slips) | KEEP C by rule; owner decision pending |
-| Other bet types at real Betpawa prices (task 32, 2026-12-07) | 5 of 30 pass at a fair price; 2 fail; 3 wait; 20 too expensive | Not live; waits for the method decision |
+| Dixon-Coles + 4% edge filter (task 34, 2026-12-07) | 3,767 bets: promised +19.4%, returned -9.2% | rejected; larger edges lose more |
+| Betpawa vs Betfair Exchange price (task 35, 2026-12-07) | 40 live bets: CLV +2.9%, return not measurable yet | paper tracking to 300 bets |
+| Fresh Betpawa price as the probability (tasks 31, 33, 2026-12-07) | Live test missed narrowly (852 value legs, CI -0.0003 to +0.0106); history supports it (3,108 slips) | KEEP C by rule; made LIVE by owner decision 2026-12-07 |
+| Other bet types at real Betpawa prices (task 32, 2026-12-07) | 5 of 30 pass at a fair price; 2 fail; 3 wait; 20 too expensive | Trial v2 only |
 | Big favourites (`F >= 0.70`) calibration & priority (task 29, 2026-11-23) | Primary (`2024/25+`, 5 leagues) / Replication (`2019/20-2023/24`, 9 leagues): `win` `+1.47%` (`[-2.53%,+5.22%]`, `n=501`) / `-0.41%` (`[-2.29%,+1.49%]`, `n=2,096`); `1up` `-2.30%` (`[-6.15%,+1.70%]`, `n=448`) / `+0.02%` (`[-2.01%,+2.08%]`, `n=1,033`); `win_or_draw` `+0.85%` (`[-4.30%,+5.58%]`, `n=152`) / `-0.09%` (`[-1.25%,+1.06%]`, `n=1,997`). All 3 failed Step 1 (Steps 2-3 not run) | KEEP current method (`src/favourites_study.py`); no favourite-longshot miscalibration |
 | Team over 1.5 / over 2.5 goals tendencies (task 26, 2026-11-23) | 16,455 matches (5 leagues, 2017/18+): `over_1.5` gain `-0.00002` (CI `-0.00033`..`+0.00031`), live `-0.00061`, persistence `r=0.004`; `over_2.5` gain `-0.00018` (CI `-0.00039`..`+0.00001`), live `-0.00011`, persistence `r=0.085` | DO NOT USE (`src/team_goals_tendency_study.py`); social-media claims are in-sample |
 | Slip leg quality: p >= 0.70 floor, tighter leg caps, distinct legs (task 25, 2026-11-23) | 31,571 legs / 402 days (5 leagues, 2024/25+): `L` (`p>=0.70`) FAIL (`-0.0860`, CI `-0.3148`..`+0.1406`, all-loss `64.1%` vs `52.3%`, loses 32-42% of tier-days); `F` (caps 3/4/6) formally PASS (`+0.0026`, CI `-0.0000`..`+0.0080`) but only 5/955 Safe slips (0 Medium/Big) differed under uniform 7% margin; `D` FAIL on return (`-0.0257`, CI `-0.1474`..`+0.0922`), lower all-loss `45.2%` | Research only (`src/leg_quality_study.py`); reject `L`; `F` untested on Medium/Big in uniform-margin backtest; no live change |
@@ -1320,6 +1332,11 @@ outcomes for already published picks without changing any study decision below.
 - Leftover folder `Desktop\FOOTBALL-main` is an old temporary worktree, safe to delete.
 
 ## Change log
+- 2026-12-07: LIVE (owner decision): fresh Betpawa method, Big dropped, Trial v2, value watch, old/new split in the
+  simulation, backtest figures from task 33. The owner's supplied guide was reviewed: its 2UP formula (win by 2+) does not
+  match Betpawa (2 ahead at any time OR a win), and a 4% edge cannot exist when the chance comes from Betpawa's own
+  price. Live-period gates and monitors now receive fresh-method chances from this date. 244 passed, 4 skipped; e2e and
+  live parity ALL PASSED.
 - 2026-12-07: Tasks 31-33 run (see section 5; no slip or model change). FIX late results: settlement never ran on `skip`
   wake-ups, so evening results waited for the next kick-off window or the 07:00 run; the 24 and 27 Nov entries saying
   "every 15-minute run" were wrong. `run_mode.decide` now returns `prices` (which settles) when a match on an undecided

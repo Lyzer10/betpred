@@ -89,7 +89,16 @@ MARKET_TO_COMPLETE_SET: dict[str, str] = {
 EXCLUDED_DNB_MARKETS = frozenset(("dnb_home", "dnb_away"))
 EXCLUDED_2UP_MARKETS = frozenset(("home_2up", "away_2up"))
 
+# Trial v2 (owner 2026-12-07, task 32): only the five bet types that passed at real Betpawa prices. The half markets
+# keep their stored calibrators; 2UP and home over 0.5 use the score matrix directly, as they were tested.
+CALIBRATED_V2 = frozenset(("fh_over_0.5", "sh_over_0.5"))
+RAW_PAIRS_V2 = ({(code, market) for code in ("EPL", "LALIGA", "SERIEA", "BUNDES", "LIGUE1") for market in ("home_2up", "away_2up", "home_over_0.5")}
+                - {("EPL", "home_2up"), ("SERIEA", "home_over_0.5")})      # failed their league backtests
+
 TRIAL_MARKET_LABELS: dict[str, str] = {
+    "home_2up": "Home win (2UP)",
+    "away_2up": "Away win (2UP)",
+    "home_over_0.5": "Home over 0.5 goals",
     "fh_over_0.5": "1st half over 0.5 goals",
     "fh_over_1.5": "1st half over 1.5 goals",
     "sh_over_0.5": "2nd half over 0.5 goals",
@@ -705,7 +714,7 @@ def build_trial_slip(
 ) -> dict[str, Any] | None:
     """Build the daily Trial slip (3.0-5.0 odds, 2-4 legs, 1 leg/match) with accumulators.best_slip.
 
-    Keeps ONLY legs in `eligible_pairs` (excluding 2UP and DNB) with real Betpawa odds >= 1.05,
+    Keeps ONLY legs in `eligible_pairs` (excluding DNB) with real Betpawa odds >= 1.05,
     excludes any leg whose match + market already appears on Safe/Medium/Big, and stamps
     `"trial": True` and `"stake_cap": 0.01` on the slip and every leg.
     """
@@ -730,7 +739,6 @@ def build_trial_slip(
         away = str(row.away)
         in_eligible = (
             (lg, mkt) in eligible_pairs
-            and mkt not in EXCLUDED_2UP_MARKETS
             and mkt not in EXCLUDED_DNB_MARKETS
         )
         in_main = (
@@ -861,7 +869,7 @@ def score_day_trial_legs(
             continue
         eligible_mkts = sorted(
             mkt for (lg, mkt) in eligible_pairs
-            if lg == code and mkt in league_bundle["markets"]
+            if lg == code and (mkt in league_bundle["markets"] or (lg, mkt) in RAW_PAIRS_V2)
         )
         if not eligible_mkts:
             continue
@@ -872,6 +880,8 @@ def score_day_trial_legs(
         raw_probs = fair_probs_to_trial_raw(fair_map, league_bundle)
         if raw_probs is None:
             continue
+        matrix = bookmaker_implied(*(1.0 / fair_map[k] for k in FAIR_KEYS), float(league_bundle["rho"]))[2]
+        raw_probs |= raw_up_probabilities_from_matrix(matrix) | {"home_over_0.5": float(1 - matrix[0].sum())}
         home = str(group["home_team"].iloc[0])
         away = str(group["away_team"].iloc[0])
         date_iso = pd.Timestamp(group["date"].iloc[0]).date().isoformat()
@@ -893,7 +903,7 @@ def score_day_trial_legs(
             if matched_odds is None or matched_odds < MIN_ODDS:
                 continue
             raw_p = float(raw_probs[mkt])
-            cal_p = predict_calibrated(raw_p, league_bundle["markets"][mkt])
+            cal_p = raw_p if (code, mkt) in RAW_PAIRS_V2 else predict_calibrated(raw_p, league_bundle["markets"][mkt])
             rows.append({
                 "match_id": mid,
                 "league": code,
@@ -1173,7 +1183,7 @@ def run_day_trial(
         print(f"Trial slip skipped (no valid cached calibrators for {current_season} at {cal_path.name})")
         return None
 
-    eligible_pairs = load_eligible_list(rep_dir)["eligible_set"]
+    eligible_pairs = {pair for pair in load_eligible_list(rep_dir)["eligible_set"] if pair[1] in CALIBRATED_V2} | RAW_PAIRS_V2
     trial_pool = score_day_trial_legs(day_legs, betpawa, cached, eligible_pairs)
     candidate = build_day_trial(
         trial_pool,
@@ -1181,6 +1191,8 @@ def run_day_trial(
         eligible_pairs=eligible_pairs,
         market_margins=cached.get("market_margins"),
     )
+    if candidate is not None:
+        candidate["method"] = "fresh"
     history = update_trial_history(
         day, candidate, now, final=final, history_path=hist_path, results_path=res_path
     )

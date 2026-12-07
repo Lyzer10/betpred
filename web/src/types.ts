@@ -66,7 +66,7 @@ export interface LeagueTableRow {
 export interface Fixture {
   id: number;
   league?: League;
-  mode?: "blended" | "market";   // market: calibrated bookmaker consensus (no model edge in that league)
+  mode?: "fresh" | "blended" | "market";   // fresh: Betpawa's current odds without its margin (since 7 Dec 2026); market: calibrated bookmaker consensus (no model edge in that league)
   date: string;
   time: string;
   kickoff_utc: string;
@@ -209,6 +209,7 @@ export interface Predictions {
   clv?: ClvReport;
   realised?: Record<TierName, RealisedTier>;
   simulation?: Simulation;
+  value_watch?: ValueWatch;
 }
 
 /** Owner 2026-11-27: every final slip "taken" on a simulated Betpawa account at fixed stakes. */
@@ -217,7 +218,14 @@ export interface Simulation {
   start: string; end: string; start_balance: number; stakes: Record<SimTier, number>; bookmaker: "betpawa";
   balance: number; staked: number; returned: number; pending_stake: number; profit: number;
   tiers: Record<SimTier, { slips: number; won: number; lost: number; pending: number; staked: number; returned: number; profit: number }>;
+  methods?: Record<"old" | "new", { slips: number; won: number; staked: number; profit: number }>;   // settled slips
   slips: { round: string; tier: SimTier; stake: number; odds: number; status: "won" | "lost" | "pending"; returned: number }[];
+}
+
+/** Task 35: Betpawa prices above Betfair Exchange's fair price. Tracked on paper only. */
+export interface ValueWatch {
+  target: number; found: number; settled: number; won: number; roi: number | null; clv: number | null;
+  open: { home: string; away: string; kickoff_utc: string; market: MarketKey; fair_probability: number; odds: number }[];
 }
 
 export interface LineupPlayer { name: string; number: string | null; position: string | null; formation_place: number | null }

@@ -1,7 +1,7 @@
 import { odds, pct } from "../lib";
 import type { HistoryEntry, Predictions, TierName } from "../types";
 import { Card, Empty, SectionTitle, Stat, StatusPill, TIERS } from "../ui";
-import { BetTypeChecks, PriceTracking, RealResults } from "../components/RecordChecks";
+import { BetTypeChecks, PriceTracking, RealResults, ValueWatchCard } from "../components/RecordChecks";
 
 function HistoryRow({ entry }: { entry: HistoryEntry }) {
   return (
@@ -64,6 +64,7 @@ export function Record({ data }: { data: Predictions }) {
           </Card>
         </>
       )}
+      <ValueWatchCard watch={data.value_watch} />
       <PriceTracking clv={data.clv} />
       <BetTypeChecks pairs={health?.pairs} />
       <RealResults realised={data.realised} />
@@ -91,7 +92,7 @@ export function Record({ data }: { data: Predictions }) {
       {history.length ? <Card className="overflow-hidden">{history.map((e) => <HistoryRow key={`${e.round}-${e.tier}`} entry={e} />)}</Card>
         : <Empty>No live slips yet.</Empty>}
 
-      <SectionTitle aside="2024/25 to today">Backtest</SectionTitle>
+      <SectionTitle aside="since 2019/20">Backtest</SectionTitle>
       <Card className="px-5 py-4">
         <table className="w-full text-sm">
           <thead>
@@ -118,7 +119,7 @@ export function Record({ data }: { data: Predictions }) {
             })}
           </tbody>
         </table>
-        <p className="mt-3 text-[11px] leading-relaxed text-ink-3">Replayed with pre-kick-off data only.</p>
+        <p className="mt-3 text-[11px] leading-relaxed text-ink-3">New method on past seasons, at estimated Betpawa prices.</p>
       </Card>
     </div>
   );

@@ -26,6 +26,9 @@ def test_only_taken_slips_in_the_window_count_with_fixed_stakes():
     assert sim["staked"] == 6000 and sim["returned"] == 6500 and sim["pending_stake"] == 1000
     assert sim["profit"] == 6500 - 5000                    # settled slips only
     assert sim["balance"] == 15000 - 6000 + 6500           # pending stake is out of the account
+    assert sim["methods"]["old"] == {"slips": 3, "won": 1, "staked": 5000, "profit": 1500} and sim["methods"]["new"]["slips"] == 0
+    new = simulated_account([history[1] | {"method": "fresh"}], trial, NOW)["methods"]
+    assert new["new"] == {"slips": 1, "won": 1, "staked": 2500, "profit": 4000} and new["old"]["profit"] == -1000
     assert sim["tiers"]["safe"] == {"slips": 1, "won": 1, "lost": 0, "pending": 0, "staked": 2500,
                                     "returned": 6500, "profit": 4000}
 

@@ -1,6 +1,6 @@
 import { useState } from "react";
-import { pct } from "../lib";
-import type { ClvReport, ClvSummary, MarketKey, PairCheck, PairStatus, RealisedTier, TierName } from "../types";
+import { odds, pct } from "../lib";
+import type { ClvReport, ClvSummary, MarketKey, PairCheck, PairStatus, RealisedTier, TierName, ValueWatch } from "../types";
 import { Card, Empty, SectionTitle, TIERS } from "../ui";
 
 const LEAGUE_NAMES: Record<string, string> = {
@@ -13,6 +13,27 @@ const MARKET_NAMES: Partial<Record<MarketKey, string>> = {
 };
 const CLV_JUDGE_LEGS = 200;
 const signedPct = (x: number) => `${x >= 0 ? "+" : "−"}${pct(Math.abs(x), 1)}`;
+
+/** Betpawa prices above the exchange's fair price: the search for a real edge, on paper only. */
+export function ValueWatchCard({ watch }: { watch?: ValueWatch }) {
+  if (!watch) return null;
+  return (
+    <>
+      <SectionTitle aside={`${watch.settled}/${watch.target}`}>Value watch</SectionTitle>
+      <Card className="px-5 py-4" data-value-watch>
+        <div className="text-base font-bold">{watch.roi == null ? "Collecting bets" : `${watch.won}/${watch.settled} won · ${signedPct(watch.roi)} return`}</div>
+        {watch.clv != null && <div className="mt-1 text-xs text-ink-2">Average price change in our favour: <b>{signedPct(watch.clv)}</b></div>}
+        {watch.open.map((b) => (
+          <div key={`${b.home}-${b.market}`} className="mt-2 flex justify-between gap-3 text-xs">
+            <span className="min-w-0 truncate text-ink">{b.home} v {b.away} · {MARKET_NAMES[b.market]}</span>
+            <span className="shrink-0 text-ink-2">{odds(b.odds)} · fair {odds(1 / b.fair_probability)}</span>
+          </div>
+        ))}
+        <p className="mt-2 text-[11px] text-ink-3">Betpawa pays more than Betfair Exchange's fair price. Not proven: do not bet these until {watch.target} have finished.</p>
+      </Card>
+    </>
+  );
+}
 
 /** Are Betpawa's prices moving towards our picks after we publish them? */
 export function PriceTracking({ clv }: { clv?: ClvReport }) {

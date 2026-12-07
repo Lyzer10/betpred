@@ -60,6 +60,14 @@ expectState("55' 0-1", "away_sh_over_0.5", second, "won");
 expectState("55' 0-1", "dc1up_x2", second, "won");
 expectState("55' 0-1", "first_goal_home", second, "lost");
 expectState("55' 0-1", "fh_over_0.5", second, "lost");
+const twoUp = inPlay("STATUS_SECOND_HALF", 2, 3300, [["1", "5'", 300], ["1", "9'", 540], ["2", "55'", 3300]]);   // 2-0, then 2-1
+expectState("2-0 then 2-1", "home_2up", twoUp, "won");
+expectState("2-0 then 2-1", "away_2up", twoUp, "live");
+expectState("55' 0-1", "away_2up", second, "live");
+expectState("FT 0-1", "away_2up", { ...second, state: "post" }, "won");
+expectState("FT 0-1", "home_2up", { ...second, state: "post" }, "lost");
+expectState("FT 0-1", "home_over_0.5", { ...second, state: "post" }, "lost");
+expectState("2-0 then 2-1", "home_over_0.5", twoUp, "won");
 failures.forEach((f) => console.log(`FAIL  ${f}`));
 console.log(failures.length ? `\n${failures.length} FAILED` : "ALL PASSED");
 process.exit(failures.length ? 1 : 0);

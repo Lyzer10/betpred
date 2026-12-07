@@ -193,6 +193,7 @@ def test_pipeline_publishes_cleanly_when_there_are_no_fixtures(tmp_path, monkeyp
     monkeypatch.setattr(predict, "slip_leg_monitor", lambda *args: [])
     monkeypatch.setattr(predict, "realised_slips", lambda *args: {})
     output_path = tmp_path / "predictions.json"
+    monkeypatch.setattr(predict, "LIVE_DIR", tmp_path)
     monkeypatch.setattr(predict, "WEB_DATA_PATH", output_path)
 
     predict.main()

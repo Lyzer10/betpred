@@ -68,8 +68,8 @@ Secrets (values are NOT here and are never needed in a chat):
    short, wait (never decide below the threshold).
 4. Sat 5 Dec: new markets and Draw No Bet real-price test (300 legs).
 
-5. DONE 7 Dec: team overs, DNB, new markets (task 32) and closing-odds test (tasks 31, 33). Owner decision pending:
-   switch to method N2 (Betpawa's fresh fair price) with the five passing bet types. See PROJECT.md section 5.
+5. DONE 7 Dec: team overs, DNB, new markets (task 32) and closing-odds test (tasks 31, 33). The fresh
+   Betpawa method is LIVE since 7 Dec (owner decision), Big dropped. See PROJECT.md section 5.
 
 ### Small open items
 - Serie B (I2): "Ascoli Calcio 1898" and "L.R. Vicenza" are missing from `engine/src/research_aliases.json`,

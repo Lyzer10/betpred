@@ -303,7 +303,7 @@ def test_daily_run_never_refits_and_respects_pause(tmp_path, monkeypatch):
         dict(league="EPL", home_team="Arsenal", away_team="Chelsea",
              kickoff_utc=pd.Timestamp("2026-11-24 15:00"), market="fh_over_0.5", betpawa_odds=1.80),
         dict(league="LALIGA", home_team="Barcelona", away_team="Sevilla",
-             kickoff_utc=pd.Timestamp("2026-11-24 17:30"), market="dc1up_1x", betpawa_odds=2.00),
+             kickoff_utc=pd.Timestamp("2026-11-24 17:30"), market="fh_over_0.5", betpawa_odds=2.00),
     ])
     cache_path = tmp_path / "trial_calibrators.json"
     cache_path.write_text(json.dumps({
@@ -311,7 +311,7 @@ def test_daily_run_never_refits_and_respects_pause(tmp_path, monkeypatch):
         "market_margins": {},
         "leagues": {
             "EPL": {"rho": -0.04, "shares": {"fh": 0.44, "10min": 0.08}, "markets": {"fh_over_0.5": {"coef": 1.0, "intercept": 0.0}}},
-            "LALIGA": {"rho": -0.04, "shares": {"fh": 0.44, "10min": 0.08}, "markets": {"dc1up_1x": {"coef": 1.0, "intercept": 0.0}}},
+            "LALIGA": {"rho": -0.04, "shares": {"fh": 0.44, "10min": 0.08}, "markets": {"fh_over_0.5": {"coef": 1.0, "intercept": 0.0}}},
         },
     }), encoding="utf-8")
     hist_path = tmp_path / "trial_history.json"
@@ -514,7 +514,7 @@ def test_predict_no_refresh_trial_on_vs_off_byte_identical_and_error_isolation(t
             dict(home_team="Barcelona", away_team="Getafe", kickoff_utc=pd.Timestamp("2026-11-24 17:30"),
                  market="over_1.5", betpawa_odds=1.25, betpawa_price_id=None),
             dict(home_team="Barcelona", away_team="Getafe", kickoff_utc=pd.Timestamp("2026-11-24 17:30"),
-                 market="dc1up_1x", betpawa_odds=1.95, betpawa_price_id=None),
+                 market="fh_over_0.5", betpawa_odds=1.95, betpawa_price_id=None),
         ]),
         "SERIEA": pd.DataFrame([
             dict(home_team="Inter", away_team="Torino", kickoff_utc=pd.Timestamp("2026-11-24 19:45"),
@@ -526,6 +526,11 @@ def test_predict_no_refresh_trial_on_vs_off_byte_identical_and_error_isolation(t
         ]),
     }
 
+    for code, frame in bp_by_league.items():      # all five prices the fresh method needs
+        first = frame.iloc[0]
+        bp_by_league[code] = pd.concat([frame, pd.DataFrame([dict(first) | {"market": m, "betpawa_odds": o} for m, o in
+                                        (("draw", 4.6), ("away_win", 7.5), ("over_2.5", 1.7), ("under_2.5", 2.15))])], ignore_index=True)
+
     # Lightweight cached calibrators in tmp_path so test runs without needing network or slow refit.
     cache_path = tmp_path / "trial_calibrators.json"
     cache_path.write_text(json.dumps({
@@ -533,7 +538,7 @@ def test_predict_no_refresh_trial_on_vs_off_byte_identical_and_error_isolation(t
         "market_margins": {},
         "leagues": {
             "EPL": {"rho": -0.04, "shares": {"fh": 0.44, "10min": 0.08}, "markets": {"fh_over_0.5": {"coef": 1.0, "intercept": 0.0}}},
-            "LALIGA": {"rho": -0.04, "shares": {"fh": 0.44, "10min": 0.08}, "markets": {"dc1up_1x": {"coef": 1.0, "intercept": 0.0}}},
+            "LALIGA": {"rho": -0.04, "shares": {"fh": 0.44, "10min": 0.08}, "markets": {"fh_over_0.5": {"coef": 1.0, "intercept": 0.0}}},
             "SERIEA": {"rho": -0.04, "shares": {"fh": 0.44, "10min": 0.08}, "markets": {"sh_over_0.5": {"coef": 1.0, "intercept": 0.0}}},
         },
     }), encoding="utf-8")
@@ -597,6 +602,14 @@ def test_predict_no_refresh_trial_on_vs_off_byte_identical_and_error_isolation(t
     assert "trial_slip" in pred_on["days"][0] and pred_on["days"][0]["trial_slip"]["trial"] is True
     assert "trial_slip" not in arch_off
     assert "trial_slip" in arch_on and arch_on["trial_slip"]["trial"] is True
+
+    # Fresh method: Betpawa's own margin-free price is the chance shown; no Big slip.
+    inter = next(f for f in pred_off["fixtures"] if f["home"] == "Inter")
+    book = [1 / 1.45, 1 / 4.6, 1 / 7.5]
+    assert inter["mode"] == "fresh" and abs(inter["markets"][0]["probability"] - book[0] / sum(book)) < 1e-3
+    assert "big" not in pred_off["days"][0]["slips"]
+    assert all(slip["method"] == "fresh" for slip in pred_off["days"][0]["slips"].values())
+    assert pred_off["value_watch"]["found"] == 0
 
     # Strip ONLY the new trial_slip key and verify byte-for-byte identity of predictions.json and archive!
     pred_on_stripped = json.loads(raw_on)

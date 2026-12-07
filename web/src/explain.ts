@@ -58,7 +58,9 @@ export function explainPick(market: MarketKey, fixture: Fixture): string[] {
   }
 
   const pick = m[market];
-  if (fixture.mode === "market") {
+  if (fixture.mode === "fresh") {
+    lines.push("Chance from Betpawa's own current odds, with its cut removed.");
+  } else if (fixture.mode === "market") {
     lines.push(`Bookmakers' consensus, adjusted with this league's past results: our model has no edge over the market in ${fixture.league?.name ?? "this league"}.`);
   } else if (pick?.market_probability != null) {
     const gap = pick.model_probability - pick.market_probability;
@@ -68,7 +70,7 @@ export function explainPick(market: MarketKey, fixture: Fixture): string[] {
   }
   if (pick?.betpawa_odds != null) {
     const value = pick.probability * pick.betpawa_odds - 1;
-    lines.push(`Betpawa ${odds(pick.betpawa_odds)} vs fair ${odds(pick.fair_odds)}: ${value >= 0.03 ? `pays ${pct(value)} more than it should` : value > -0.03 ? "about a fair price" : "priced below fair"}.`);
+    lines.push(`Betpawa ${odds(pick.betpawa_odds)} vs fair ${odds(pick.fair_odds)}: ${value >= 0.03 ? `pays ${pct(value)} more than it should` : value > -0.03 ? "close to fair, after Betpawa's cut" : "below fair: Betpawa's cut is bigger here"}.`);
   }
   return lines;
 }

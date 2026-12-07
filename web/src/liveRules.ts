@@ -94,6 +94,12 @@ function trialLegLive(market: string, match: LiveMatch, done: boolean): LegLive 
       return halfOver && !(own1 > opp1) ? "lost" : decided(done, own2 > opp2);
     case "home_score_both_halves": case "away_score_both_halves":
       return halfOver && own1 === 0 ? "lost" : reached(own1 > 0 && own2 > 0, done);
+    case "home_over_0.5": return reached(h > 0, done);
+    case "home_2up": case "away_2up": {      // pays at two goals ahead, or on a normal win
+      let lead = 0;
+      const up = match.goals.some((g) => (lead += g === side ? 1 : -1) >= 2);
+      return up ? "won" : decided(done, side === "home" ? h > a : a > h);
+    }
     case "dc1up_1x": return homeLed ? "won" : decided(done, h >= a);
     case "dc1up_x2": return awayLed ? "won" : decided(done, a >= h);
     case "dc1up_12": return homeLed || awayLed ? "won" : decided(done, h !== a);

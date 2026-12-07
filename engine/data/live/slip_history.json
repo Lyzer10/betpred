@@ -7417,199 +7417,6 @@
   },
   {
     "round": "2026-12-07",
-    "tier": "safe",
-    "generated_at": "2026-12-07T10:03:27.014927Z",
-    "total_odds": 2.51,
-    "win_probability": 0.425,
-    "odds_source": "betpawa",
-    "expected_value": 0.0654,
-    "kelly": 0.0434,
-    "price_warning": false,
-    "flexi": [
-      {
-        "min_correct": 2,
-        "probability": 0.8498
-      }
-    ],
-    "legs": [
-      {
-        "date": "2026-12-07",
-        "time": "20:00",
-        "kickoff_utc": "2026-12-07T20:00:00Z",
-        "league": {
-          "code": "LALIGA",
-          "name": "La Liga",
-          "country": "Spain"
-        },
-        "home": "Sevilla",
-        "away": "Malaga",
-        "market": "home_win",
-        "label": "Home win",
-        "probability": 0.7178,
-        "estimated_odds": 1.42,
-        "betpawa_odds": 1.48,
-        "betpawa_price_id": "1603848188",
-        "fair_odds": 1.39,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-07",
-        "time": "19:45",
-        "kickoff_utc": "2026-12-07T19:45:00Z",
-        "league": {
-          "code": "SERIEA",
-          "name": "Serie A",
-          "country": "Italy"
-        },
-        "home": "Fiorentina",
-        "away": "Cagliari",
-        "market": "double_1x",
-        "label": "Home or draw",
-        "probability": 0.8291,
-        "estimated_odds": 1.16,
-        "betpawa_odds": 1.21,
-        "betpawa_price_id": "1603872281",
-        "fair_odds": 1.21,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-07",
-        "time": "20:15",
-        "kickoff_utc": "2026-12-07T20:15:00Z",
-        "league": {
-          "code": "PRIMEIRA",
-          "name": "Primeira Liga",
-          "country": "Portugal"
-        },
-        "home": "Alverca",
-        "away": "Moreirense",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.714,
-        "estimated_odds": 1.29,
-        "betpawa_odds": 1.4,
-        "betpawa_price_id": "1609760784",
-        "fair_odds": 1.4,
-        "price_warning": false,
-        "won": null
-      }
-    ],
-    "final": false,
-    "status": "pending"
-  },
-  {
-    "round": "2026-12-07",
-    "tier": "medium",
-    "generated_at": "2026-12-07T10:03:27.014927Z",
-    "total_odds": 3.5,
-    "win_probability": 0.2931,
-    "odds_source": "betpawa",
-    "expected_value": 0.0263,
-    "kelly": 0.0105,
-    "price_warning": false,
-    "flexi": [
-      {
-        "min_correct": 3,
-        "probability": 0.7824
-      },
-      {
-        "min_correct": 2,
-        "probability": 0.9785
-      }
-    ],
-    "legs": [
-      {
-        "date": "2026-12-07",
-        "time": "17:30",
-        "kickoff_utc": "2026-12-07T17:30:00Z",
-        "league": {
-          "code": "SERIEA",
-          "name": "Serie A",
-          "country": "Italy"
-        },
-        "home": "Venezia",
-        "away": "Sassuolo",
-        "market": "over_0.5",
-        "label": "Over 0.5 goals",
-        "probability": 0.9342,
-        "estimated_odds": 1.0,
-        "betpawa_odds": 1.06,
-        "betpawa_price_id": "1603843860",
-        "fair_odds": 1.07,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-07",
-        "time": "19:45",
-        "kickoff_utc": "2026-12-07T19:45:00Z",
-        "league": {
-          "code": "SERIEA",
-          "name": "Serie A",
-          "country": "Italy"
-        },
-        "home": "Fiorentina",
-        "away": "Cagliari",
-        "market": "home_1up",
-        "label": "Home 1Up",
-        "probability": 0.7171,
-        "estimated_odds": 1.33,
-        "betpawa_odds": 1.41,
-        "betpawa_price_id": "1603872284",
-        "fair_odds": 1.39,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-07",
-        "time": "20:15",
-        "kickoff_utc": "2026-12-07T20:15:00Z",
-        "league": {
-          "code": "PRIMEIRA",
-          "name": "Primeira Liga",
-          "country": "Portugal"
-        },
-        "home": "Alverca",
-        "away": "Moreirense",
-        "market": "over_2.5",
-        "label": "Over 2.5 goals",
-        "probability": 0.4689,
-        "estimated_odds": 2.02,
-        "betpawa_odds": 2.21,
-        "betpawa_price_id": "1609761067",
-        "fair_odds": 2.13,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-07",
-        "time": "17:00",
-        "kickoff_utc": "2026-12-07T17:00:00Z",
-        "league": {
-          "code": "SUPERLIG",
-          "name": "Super Lig",
-          "country": "Turkey"
-        },
-        "home": "Kasimpasa",
-        "away": "Goztep",
-        "market": "over_0.5",
-        "label": "Over 0.5 goals",
-        "probability": 0.9331,
-        "estimated_odds": 1.0,
-        "betpawa_odds": 1.06,
-        "betpawa_price_id": "1609778334",
-        "fair_odds": 1.07,
-        "price_warning": false,
-        "won": null
-      }
-    ],
-    "final": false,
-    "status": "pending"
-  },
-  {
-    "round": "2026-12-07",
     "tier": "big",
     "generated_at": "2026-12-07T10:03:27.014927Z",
     "total_odds": 8.31,
@@ -7714,6 +7521,150 @@
         "won": null
       }
     ],
+    "final": false,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-07",
+    "tier": "safe",
+    "generated_at": "2026-12-07T10:25:56.547644Z",
+    "total_odds": 2.51,
+    "win_probability": 0.3832,
+    "odds_source": "betpawa",
+    "expected_value": -0.0373,
+    "kelly": 0.0,
+    "price_warning": false,
+    "flexi": [],
+    "legs": [
+      {
+        "date": "2026-12-07",
+        "time": "17:30",
+        "kickoff_utc": "2026-12-07T17:30:00Z",
+        "league": {
+          "code": "SERIEA",
+          "name": "Serie A",
+          "country": "Italy"
+        },
+        "home": "Venezia",
+        "away": "Sassuolo",
+        "market": "home_win",
+        "label": "Home win",
+        "probability": 0.4138,
+        "estimated_odds": 2.17,
+        "betpawa_odds": 2.37,
+        "betpawa_price_id": "1603616594",
+        "fair_odds": 2.42,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-07",
+        "time": "17:00",
+        "kickoff_utc": "2026-12-07T17:00:00Z",
+        "league": {
+          "code": "SUPERLIG",
+          "name": "Super Lig",
+          "country": "Turkey"
+        },
+        "home": "Kasimpasa",
+        "away": "Goztep",
+        "market": "over_0.5",
+        "label": "Over 0.5 goals",
+        "probability": 0.926,
+        "estimated_odds": 1.0,
+        "betpawa_odds": 1.06,
+        "betpawa_price_id": "1609778334",
+        "fair_odds": 1.08,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "method": "fresh",
+    "final": false,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-07",
+    "tier": "medium",
+    "generated_at": "2026-12-07T10:25:56.547644Z",
+    "total_odds": 3.53,
+    "win_probability": 0.2674,
+    "odds_source": "betpawa",
+    "expected_value": -0.0567,
+    "kelly": 0.0,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 2,
+        "probability": 0.8149
+      }
+    ],
+    "legs": [
+      {
+        "date": "2026-12-07",
+        "time": "20:00",
+        "kickoff_utc": "2026-12-07T20:00:00Z",
+        "league": {
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
+        },
+        "home": "Sevilla",
+        "away": "Malaga",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.7721,
+        "estimated_odds": 1.21,
+        "betpawa_odds": 1.27,
+        "betpawa_price_id": "1603881916",
+        "fair_odds": 1.3,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-07",
+        "time": "17:30",
+        "kickoff_utc": "2026-12-07T17:30:00Z",
+        "league": {
+          "code": "SERIEA",
+          "name": "Serie A",
+          "country": "Italy"
+        },
+        "home": "Venezia",
+        "away": "Sassuolo",
+        "market": "over_0.5",
+        "label": "Over 0.5 goals",
+        "probability": 0.9252,
+        "estimated_odds": 1.0,
+        "betpawa_odds": 1.06,
+        "betpawa_price_id": "1603843860",
+        "fair_odds": 1.08,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-07",
+        "time": "17:00",
+        "kickoff_utc": "2026-12-07T17:00:00Z",
+        "league": {
+          "code": "SUPERLIG",
+          "name": "Super Lig",
+          "country": "Turkey"
+        },
+        "home": "Kasimpasa",
+        "away": "Goztep",
+        "market": "home_win",
+        "label": "Home win",
+        "probability": 0.3744,
+        "estimated_odds": 2.53,
+        "betpawa_odds": 2.62,
+        "betpawa_price_id": "1609777441",
+        "fair_odds": 2.67,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "method": "fresh",
     "final": false,
     "status": "pending"
   }

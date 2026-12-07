@@ -612,7 +612,35 @@
      "fair_odds": 1.4,
      "betpawa_odds": 1.34
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     2,
+     1
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": false,
+     "under_2.5": false,
+     "under_3.5": true,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401875011"
+   }
   },
   {
    "league": {
@@ -1538,7 +1566,7 @@
      "betpawa_price_id": "1603616594",
      "fair_odds": 2.48,
      "price_warning": false,
-     "won": null
+     "won": true
     },
     {
      "date": "2026-12-07",
@@ -1622,7 +1650,7 @@
      "betpawa_price_id": "1603843860",
      "fair_odds": 1.08,
      "price_warning": false,
-     "won": null
+     "won": true
     },
     {
      "date": "2026-12-07",
@@ -1684,8 +1712,12 @@
     "margin": null,
     "time": "17:30",
     "kickoff_utc": "2026-12-07T17:30:00Z",
-    "won": null,
-    "betpawa_price_id": "1603843750"
+    "won": true,
+    "betpawa_price_id": "1603843750",
+    "score": [
+     2,
+     1
+    ]
    },
    {
     "match_id": "PRIMEIRA|2026-12-07|Alverca|Moreirense",

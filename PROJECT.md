@@ -1177,6 +1177,32 @@ backfill. ESPN is a settlement fallback only; no prediction strategy change or n
     pre-registered pause rule (task 27); its row is shown only and never changes main stakes. Losing money
     alone never raises an alarm (expected with bookmaker margins); only winning clearly less than predicted.
 
+31. **Fresh Betpawa price instead of the older average price** (PRE-REGISTERED 2026-12-07, before any result of
+    this task; owner: "reshuffle our method"; this is also the postponed closing-odds test, 267 of 200 CLV legs;
+    `python -m src.fresh_price_study`). Suspected flaw: our chances come from football-data's older average odds but
+    slips are picked against today's Betpawa odds, so the search prefers legs whose price moved against us.
+    Already known when writing this (disclosed): simulation 5 of 32 slips won, health calibration z -2.9,
+    626 live value bets returned -6.5%.
+    - C (live) = published probability. N2 = Betpawa's own 1X2 + over/under 2.5 from the same run, margin removed, read
+      through `bookmaker_implied`, nothing else. N1 = the live method with those prices as input (market leagues:
+      same stored calibrators; EPL: the 0.75 market part of the logit blend is replaced).
+    - Markets: the 10 live slip markets. Live data: every settled archived match with all five Betpawa prices; a leg
+      needs its own Betpawa price >= 1.05 and a known outcome. Nothing is fitted on live data.
+    - Test A (history, five main leagues, 2019/20+): closing odds vs average odds, log loss gain per leg, CI > 0.
+    - Test B (live, all legs): log loss gain C - X, point estimate > 0.
+    - Test C (live, legs where the live method sees value, p_C x odds > 1): log loss gain C - X, CI > 0.
+    - CIs: 2,000 whole-day bootstrap resamples, seed 20261207. Adopt X only if A, B and C all hold; if N1 and N2
+      both pass take the larger gain in B; otherwise KEEP C.
+    - Reported, not deciding: slips rebuilt daily with C, N1, N2 (predicted vs won, return, legs per slip).
+    - Synthetic checks first: test C must favour X when Betpawa is right and C when our number is right.
+32. **Other bet types at real Betpawa prices** (PRE-REGISTERED 2026-12-07, before results; `python -m src.real_price_markets`).
+    The locked rule is unchanged: >= 300 settled priced legs and one-sided level check (actual - predicted, 95% CI upper
+    bound >= 0) = ELIGIBLE. Legs as counted by `research_status` (live + research leagues, last price before kick-off).
+    Probability: consensus score matrix, with the stored Trial / task-10 calibrator where one exists, else raw.
+    Extra condition to enter main slips (can only keep markets out): median cost `consensus p x Betpawa odds - 1`
+    is no worse than the median over today's slip markets measured the same way. DNB also needs refund slip maths.
+    Actual return per unit of backing every leg is reported with a whole-day CI (2,000, seed 20261207).
+
 ## 7. Studies already done (do not redo without a new reason)
 Operational note (4 November): the results fallback is not a modelling study. It fills verified
 outcomes for already published picks without changing any study decision below.

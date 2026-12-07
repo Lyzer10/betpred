@@ -1233,6 +1233,20 @@ backfill. ESPN is a settlement fallback only; no prediction strategy change or n
       (CI +0.0018 to +0.0057); T2 +0.4 points (-1.2 to +2.1); T3 +3.2 points (-5.4 to +12.0, so the return gain itself is not
       proven). C said 41.3 / 29.7 / 14.0% and won 36.7 / 24.6 / 10.7%; N said 37.6 / 26.4 / 11.3% and won 38.9 / 27.1 / 10.2%.
 
+34. **Dixon-Coles model + 4% edge rule** (PRE-REGISTERED 2026-12-07, before results; from the guide the owner supplied;
+    `python -m src.value_rules_study`). Five main leagues, 2024/25+, 10 slip markets, p = our walk-forward Dixon-Coles
+    `model_probability`, price = (1 + task-31 cost) / fair average price. Bet every leg with p - 1/odds >= 0.04.
+    USE only if the return per unit has a 95% CI above 0. Other thresholds are shown only.
+35. **Sharp price filter** (PRE-REGISTERED 2026-12-07, before results; same module). Bet when sharp fair p x soft
+    odds - 1 >= 0.02 and p >= 0.25; sharp fair = margin removed proportionally; home, away and over 2.5.
+    - H (history, nine leagues): Bet365 vs Pinnacle at the same collection time, 2019/20-2025/26; also vs Betfair
+      Exchange, 2024/25+ (football-data columns PSH.., BFEH..).
+    - L (live, 2026/27): first logged Betpawa price of each match vs the Betfair Exchange pre-match price. Metrics:
+      return, and CLV = first / last Betpawa price before kick-off - 1.
+    - If H (Pinnacle) return CI > 0 OR L's CLV CI > 0: track it as a separate simulated Value list (no slips). Real use
+      only after >= 300 settled live bets with return CI > 0. Otherwise drop it.
+    - CIs: 2,000 whole-day resamples, seed 20261207.
+
 ## 7. Studies already done (do not redo without a new reason)
 Operational note (4 November): the results fallback is not a modelling study. It fills verified
 outcomes for already published picks without changing any study decision below.

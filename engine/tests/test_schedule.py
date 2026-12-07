@@ -48,6 +48,17 @@ def test_regular_full_runs_and_price_snapshots():
     assert run_mode.decide(_published(generated="2026-10-25T15:05:00Z", final=True), _at("18:00")) == "skip"
 
 
+def test_finished_slip_match_without_result_triggers_settlement():
+    published = _published(generated="2026-10-25T15:05:00Z", final=True)
+    slip = {"status": "pending", "legs": [{"kickoff_utc": "2026-10-25T16:00:00Z", "won": None}]}
+    for key in ("history", "trial_history"):
+        assert run_mode.decide(published | {key: [slip]}, _at("17:45")) == "skip"      # still playing
+        assert run_mode.decide(published | {key: [slip]}, _at("18:00")) == "prices"
+        assert run_mode.decide(published | {key: [slip | {"status": "lost"}]}, _at("18:00")) == "skip"
+    old = {"status": "pending", "legs": [{"kickoff_utc": "2026-10-25T05:00:00Z", "won": None}]}
+    assert run_mode.decide(published | {"history": [old]}, _at("18:00")) == "skip"     # e.g. postponed
+
+
 def test_notification_lists_only_final_slips():
     title, body = notify.message(_published(final=True), _at("10:40"))
     assert title == "Today's bets are final · first match 14:30"

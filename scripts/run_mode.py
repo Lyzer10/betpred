@@ -7,7 +7,8 @@ hours late) and at fixed backup times. Each wake-up picks one mode:
   full   - a fixed run time (07:00, 13:00, 18:00 Tanzania) has passed since the last full run, or
            football-data has posted upcoming matches (with odds) that we have not published yet
            (e.g. a late midweek round); at most once an hour for that reason.
-  prices - a published match kicks off within PRICE_BEFORE minutes: log Betpawa prices only.
+  prices - a published match kicks off within PRICE_BEFORE minutes, or a slip match has finished without a
+           result: log Betpawa prices and settle results only.
   skip   - nothing to do.
 Writes `mode=<mode>` to $GITHUB_OUTPUT when set; always prints the decision.
 """
@@ -24,10 +25,13 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 PREDICTIONS = Path(__file__).resolve().parents[1] / "web" / "public" / "data" / "predictions.json"
+TRIAL_HISTORY = Path(__file__).resolve().parents[1] / "engine" / "data" / "live" / "trial_history.json"
 EAT = timezone(timedelta(hours=3))           # Tanzania, no daylight saving
 FULL_RUNS_EAT = (7, 13, 18)                  # hours of the regular full runs
 FINAL_BEFORE = timedelta(minutes=55)         # final run from 55 minutes before the first match
 PRICE_BEFORE = timedelta(minutes=35)         # price snapshot for matches starting within 35 minutes
+RESULT_AFTER = timedelta(minutes=110)        # a match is usually over ~110 minutes after kick-off
+RESULT_GIVE_UP = timedelta(hours=12)         # then leave it to the regular runs (e.g. a postponed match)
 FIXTURES_URL = "https://www.football-data.co.uk/fixtures.csv"
 LEAGUE_DIVS = {"E0": "EPL", "SP1": "LALIGA", "I1": "SERIEA", "D1": "BUNDES", "F1": "LIGUE1"}
 LEAGUE_DIVS.update({"N1": "EREDIV", "B1": "JUPILER", "P1": "PRIMEIRA", "T1": "SUPERLIG"})
@@ -75,6 +79,13 @@ def new_fixtures_posted(published: dict, now: datetime, rows: list[dict] | None)
     return any(count > ours.get(league, 0) for league, count in posted_upcoming(rows, now).items())
 
 
+def result_waiting(slips: list[dict], now: datetime) -> bool:
+    """A match on an undecided slip should be over but has no result yet."""
+    return any(leg.get("won") is None and leg.get("kickoff_utc")
+               and RESULT_AFTER <= now - _utc(leg["kickoff_utc"]) <= RESULT_GIVE_UP
+               for slip in slips if slip.get("status") == "pending" for leg in slip["legs"])
+
+
 def decide(published: dict, now: datetime, fixture_rows: list[dict] | None = None) -> str:
     today = now.astimezone(EAT).date().isoformat()
     day = next((d for d in published.get("days", []) if d["date"] == today), None)
@@ -93,6 +104,8 @@ def decide(published: dict, now: datetime, fixture_rows: list[dict] | None = Non
 
     if any(now < _utc(f["kickoff_utc"]) <= now + PRICE_BEFORE for f in published.get("fixtures", [])):
         return "prices"
+    if result_waiting([*published.get("history", []), *published.get("trial_history", [])], now):
+        return "prices"
     return "skip"
 
 
@@ -105,6 +118,10 @@ def first_run_after_seven(published: dict, now: datetime) -> bool:
 def main() -> None:
     forced = sys.argv[1] if len(sys.argv) > 1 and sys.argv[1] not in ("", "auto") else None
     published = json.loads(PREDICTIONS.read_text(encoding="utf-8"))
+    try:
+        published["trial_history"] = json.loads(TRIAL_HISTORY.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as error:
+        print(f"Trial history unavailable ({error})")
     mode = forced or decide(published, datetime.now(timezone.utc), fetch_fixture_rows())
     morning = str(mode in ("full", "final") and first_run_after_seven(published, datetime.now(timezone.utc))).lower()
     print(f"mode={mode} morning={morning}")

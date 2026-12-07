@@ -71,6 +71,8 @@ Secrets (values are NOT here and are never needed in a chat):
 5. DONE 7 Dec: team overs, DNB, new markets (task 32) and closing-odds test (tasks 31, 33). The fresh
    Betpawa method is LIVE since 7 Dec (owner decision), Big dropped. See PROJECT.md section 5.
 
+6. Mon 21 Dec: new method check (about 30 slips) and value watch. 7. Thu 31 Dec: simulation ends, full review.
+
 ### Small open items
 - Serie B (I2): "Ascoli Calcio 1898" and "L.R. Vicenza" are missing from `engine/src/research_aliases.json`,
   so their research prices are skipped. Research only; add the aliases when convenient.

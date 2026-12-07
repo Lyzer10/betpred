@@ -29,6 +29,8 @@ CHECKINS = [
     # 28 Nov check: team overs 272-288 / 300 legs, Draw No Bet 236 / 300, closing-odds 174 / 200: moved.
     ("2026-12-01", "team overs test and the closing-odds test (Draw No Bet moves to 5 Dec)"),
     ("2026-12-05", "new markets and Draw No Bet real-price test (300 legs)"),
+    ("2026-12-21", "new method check (about 30 slips) and the value watch"),
+    ("2026-12-31", "end of the simulation: full results and what to do in January"),
 ]
 REMIND_FOR_DAYS = 14
 

@@ -1332,6 +1332,8 @@ outcomes for already published picks without changing any study decision below.
 - Leftover folder `Desktop\FOOTBALL-main` is an old temporary worktree, safe to delete.
 
 ## Change log
+- 2026-12-07: Check-in reminders added: 21 Dec (new method, about 30 slips: do shown chances match results; value
+  watch count) and 31 Dec (simulation ends).
 - 2026-12-07: LIVE (owner decision): fresh Betpawa method, Big dropped, Trial v2, value watch, old/new split in the
   simulation, backtest figures from task 33. The owner's supplied guide was reviewed: its 2UP formula (win by 2+) does not
   match Betpawa (2 ahead at any time OR a win), and a 4% edge cannot exist when the chance comes from Betpawa's own

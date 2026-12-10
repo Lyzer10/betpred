@@ -1055,5 +1055,118 @@
     "method": "fresh",
     "final": true,
     "status": "won"
+  },
+  {
+    "round": "2026-12-11",
+    "tier": "trial",
+    "generated_at": "2026-12-10T04:02:32.268885Z",
+    "trial": true,
+    "stake_cap": 0.01,
+    "total_odds": 3.01,
+    "win_probability": 0.3465,
+    "expected_value": 0.0412,
+    "odds_source": "betpawa",
+    "margin": null,
+    "legs": [
+      {
+        "match_id": "LALIGA|2026-12-11|Elche|Sevilla",
+        "date": "2026-12-11",
+        "league": {
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
+        },
+        "home": "Elche",
+        "away": "Sevilla",
+        "market": "sh_over_0.5",
+        "label": "2nd half over 0.5 goals",
+        "probability": 0.7874,
+        "raw_probability": 0.7696,
+        "betpawa_odds": 1.27,
+        "fair_odds": 1.27,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "20:00",
+        "kickoff_utc": "2026-12-11T20:00:00Z",
+        "won": null,
+        "betpawa_price_id": "1609080259"
+      },
+      {
+        "match_id": "BUNDES|2026-12-11|Hamburg|Schalke 04",
+        "date": "2026-12-11",
+        "league": {
+          "code": "BUNDES",
+          "name": "Bundesliga",
+          "country": "Germany"
+        },
+        "home": "Hamburg",
+        "away": "Schalke 04",
+        "market": "fh_over_0.5",
+        "label": "1st half over 0.5 goals",
+        "probability": 0.7408,
+        "raw_probability": 0.7227,
+        "betpawa_odds": 1.36,
+        "fair_odds": 1.35,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "19:30",
+        "kickoff_utc": "2026-12-11T19:30:00Z",
+        "won": null,
+        "betpawa_price_id": "1609239516"
+      },
+      {
+        "match_id": "LIGUE1|2026-12-11|Auxerre|Toulouse",
+        "date": "2026-12-11",
+        "league": {
+          "code": "LIGUE1",
+          "name": "Ligue 1",
+          "country": "France"
+        },
+        "home": "Auxerre",
+        "away": "Toulouse",
+        "market": "fh_over_0.5",
+        "label": "1st half over 0.5 goals",
+        "probability": 0.7271,
+        "raw_probability": 0.7073,
+        "betpawa_odds": 1.37,
+        "fair_odds": 1.38,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "19:45",
+        "kickoff_utc": "2026-12-11T19:45:00Z",
+        "won": null,
+        "betpawa_price_id": "1609136458"
+      },
+      {
+        "match_id": "JUPILER|2026-12-11|Genk|Oud-Heverlee Leuven",
+        "date": "2026-12-11",
+        "league": {
+          "code": "JUPILER",
+          "name": "Belgian Pro League",
+          "country": "Belgium"
+        },
+        "home": "Genk",
+        "away": "Oud-Heverlee Leuven",
+        "market": "fh_over_0.5",
+        "label": "1st half over 0.5 goals",
+        "probability": 0.8168,
+        "raw_probability": 0.7614,
+        "betpawa_odds": 1.27,
+        "fair_odds": 1.22,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "19:45",
+        "kickoff_utc": "2026-12-11T19:45:00Z",
+        "won": null,
+        "betpawa_price_id": "1610683171"
+      }
+    ],
+    "method": "fresh",
+    "final": false,
+    "status": "pending"
   }
 ]

@@ -310,7 +310,369 @@
      "fair_odds": 1.42,
      "betpawa_odds": 1.34
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     0,
+     5
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": false,
+     "away_win": true,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": false,
+     "btts_no": true,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": false,
+     "double_x2": true,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401882849"
+   },
+   "lineups": {
+    "home_lineup": {
+     "formation": "4-3-3",
+     "starters": [
+      {
+       "name": "Emil Audero",
+       "number": "25",
+       "position": "G",
+       "formation_place": 1
+      },
+      {
+       "name": "Mujaid Sadick",
+       "number": "15",
+       "position": "CD-L",
+       "formation_place": 6
+      },
+      {
+       "name": "Florian Lejeune",
+       "number": "24",
+       "position": "CD-R",
+       "formation_place": 5
+      },
+      {
+       "name": "Adri\u00e0 Pedrosa",
+       "number": "17",
+       "position": "LB",
+       "formation_place": 3
+      },
+      {
+       "name": "Iv\u00e1n Balliu",
+       "number": "20",
+       "position": "RB",
+       "formation_place": 2
+      },
+      {
+       "name": "Path\u00e9 Ciss",
+       "number": "6",
+       "position": "CM",
+       "formation_place": 4
+      },
+      {
+       "name": "Unai L\u00f3pez",
+       "number": "8",
+       "position": "LM",
+       "formation_place": 8
+      },
+      {
+       "name": "Pedro D\u00edaz",
+       "number": "4",
+       "position": "RM",
+       "formation_place": 7
+      },
+      {
+       "name": "Sergio Camello",
+       "number": "10",
+       "position": "F",
+       "formation_place": 9
+      },
+      {
+       "name": "\u00c1lvaro Garc\u00eda",
+       "number": "18",
+       "position": "LF",
+       "formation_place": 11
+      },
+      {
+       "name": "Jorge de Frutos",
+       "number": "19",
+       "position": "RF",
+       "formation_place": 10
+      }
+     ],
+     "subs": [
+      {
+       "name": "Luiz Felipe",
+       "number": "5",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Fran P\u00e9rez",
+       "number": "21",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Alexandre Alem\u00e3o",
+       "number": "9",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Iv\u00e1n Alonso Mart\u00edn",
+       "number": "34",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Marash Kumbulla",
+       "number": "3",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Gnangoro Bouare Samake",
+       "number": "36",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Isi Palaz\u00f3n",
+       "number": "7",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Jozhua Vertrouwd",
+       "number": "33",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Daniel C\u00e1rdenas",
+       "number": "1",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Randy Nteka",
+       "number": "11",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Giorgi Tsitaishvili",
+       "number": "14",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "\u00d3scar Valent\u00edn",
+       "number": "23",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Pelayo Fern\u00e1ndez",
+       "number": "22",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Andrei Ratiu",
+       "number": "2",
+       "position": "SUB",
+       "formation_place": 0
+      }
+     ]
+    },
+    "away_lineup": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Unai Sim\u00f3n",
+       "number": "1",
+       "position": "G",
+       "formation_place": 1
+      },
+      {
+       "name": "Aitor Paredes",
+       "number": "4",
+       "position": "CD-L",
+       "formation_place": 6
+      },
+      {
+       "name": "Yeray",
+       "number": "5",
+       "position": "CD-R",
+       "formation_place": 5
+      },
+      {
+       "name": "Yuri Berchiche",
+       "number": "17",
+       "position": "LB",
+       "formation_place": 3
+      },
+      {
+       "name": "Jes\u00fas Areso",
+       "number": "12",
+       "position": "RB",
+       "formation_place": 2
+      },
+      {
+       "name": "Peio Canales",
+       "number": "28",
+       "position": "AM",
+       "formation_place": 10
+      },
+      {
+       "name": "I\u00f1igo Ruiz de Galarreta",
+       "number": "16",
+       "position": "LM",
+       "formation_place": 4
+      },
+      {
+       "name": "Be\u00f1at Gerenabarrena",
+       "number": "24",
+       "position": "RM",
+       "formation_place": 8
+      },
+      {
+       "name": "I\u00f1aki Williams",
+       "number": "9",
+       "position": "F",
+       "formation_place": 9
+      },
+      {
+       "name": "\u00c1lex Berenguer",
+       "number": "7",
+       "position": "AM-L",
+       "formation_place": 11
+      },
+      {
+       "name": "Robert Navarro",
+       "number": "23",
+       "position": "AM-R",
+       "formation_place": 7
+      }
+     ],
+     "subs": [
+      {
+       "name": "\u00c1lex Padilla",
+       "number": "13",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Nico Serrano",
+       "number": "22",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Be\u00f1at Prados",
+       "number": "6",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Alejandro Rego",
+       "number": "20",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Dani Vivian",
+       "number": "3",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Gorka Guruzeta",
+       "number": "11",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Hugo Rinc\u00f3n",
+       "number": "15",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "\u00c1lvaro Djal\u00f3",
+       "number": "25",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Christian Imga",
+       "number": "33",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Maroan Sannadi",
+       "number": "21",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Mikel Jauregizar",
+       "number": "18",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Johaneko Louis Jean",
+       "number": "31",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Oihan Sancet",
+       "number": "8",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Be\u00f1at Larrea Mart\u00edn",
+       "number": "36",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Jes\u00fas Vizcay Hurtado",
+       "number": "34",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Aymeric Laporte",
+       "number": "14",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Nico Williams",
+       "number": "10",
+       "position": "SUB",
+       "formation_place": 0
+      }
+     ]
+    }
+   }
   }
  ],
  "slips": {}

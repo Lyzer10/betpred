@@ -7562,14 +7562,78 @@
   {
     "round": "2026-12-11",
     "tier": "safe",
-    "generated_at": "2026-12-10T04:02:32.268885Z",
-    "total_odds": 2.53,
-    "win_probability": 0.3789,
+    "generated_at": "2026-12-10T10:02:36.242085Z",
+    "total_odds": 2.52,
+    "win_probability": 0.384,
     "odds_source": "betpawa",
-    "expected_value": -0.0411,
+    "expected_value": -0.0303,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [],
+    "legs": [
+      {
+        "date": "2026-12-11",
+        "time": "20:00",
+        "kickoff_utc": "2026-12-11T20:00:00Z",
+        "league": {
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
+        },
+        "home": "Elche",
+        "away": "Sevilla",
+        "market": "away_win",
+        "label": "Away win",
+        "probability": 0.4853,
+        "estimated_odds": 1.93,
+        "betpawa_odds": 2.02,
+        "betpawa_price_id": "1609080269",
+        "fair_odds": 2.06,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-11",
+        "time": "19:30",
+        "kickoff_utc": "2026-12-11T19:30:00Z",
+        "league": {
+          "code": "BUNDES",
+          "name": "Bundesliga",
+          "country": "Germany"
+        },
+        "home": "Hamburg",
+        "away": "Schalke 04",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.7914,
+        "estimated_odds": 1.18,
+        "betpawa_odds": 1.25,
+        "betpawa_price_id": "1609239309",
+        "fair_odds": 1.26,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "method": "fresh",
+    "final": false,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-11",
+    "tier": "medium",
+    "generated_at": "2026-12-10T10:02:36.242085Z",
+    "total_odds": 3.52,
+    "win_probability": 0.2657,
+    "odds_source": "betpawa",
+    "expected_value": -0.0642,
+    "kelly": 0.0,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 2,
+        "probability": 0.7798
+      }
+    ],
     "legs": [
       {
         "date": "2026-12-11",
@@ -7594,107 +7658,43 @@
       },
       {
         "date": "2026-12-11",
-        "time": "17:00",
-        "kickoff_utc": "2026-12-11T17:00:00Z",
+        "time": "19:45",
+        "kickoff_utc": "2026-12-11T19:45:00Z",
         "league": {
-          "code": "SUPERLIG",
-          "name": "Super Lig",
-          "country": "Turkey"
+          "code": "LIGUE1",
+          "name": "Ligue 1",
+          "country": "France"
         },
-        "home": "Corum",
-        "away": "Amedspor",
-        "market": "over_0.5",
-        "label": "Over 0.5 goals",
-        "probability": 0.9317,
-        "estimated_odds": 1.0,
-        "betpawa_odds": 1.05,
-        "betpawa_price_id": "1612965772",
-        "fair_odds": 1.07,
-        "price_warning": false,
-        "won": null
-      }
-    ],
-    "method": "fresh",
-    "final": false,
-    "status": "pending"
-  },
-  {
-    "round": "2026-12-11",
-    "tier": "medium",
-    "generated_at": "2026-12-10T04:02:32.268885Z",
-    "total_odds": 3.51,
-    "win_probability": 0.2702,
-    "odds_source": "betpawa",
-    "expected_value": -0.0517,
-    "kelly": 0.0,
-    "price_warning": false,
-    "flexi": [
-      {
-        "min_correct": 2,
-        "probability": 0.827
-      }
-    ],
-    "legs": [
-      {
-        "date": "2026-12-11",
-        "time": "20:00",
-        "kickoff_utc": "2026-12-11T20:00:00Z",
-        "league": {
-          "code": "LALIGA",
-          "name": "La Liga",
-          "country": "Spain"
-        },
-        "home": "Elche",
-        "away": "Sevilla",
-        "market": "over_0.5",
-        "label": "Over 0.5 goals",
-        "probability": 0.924,
-        "estimated_odds": 1.01,
-        "betpawa_odds": 1.06,
-        "betpawa_price_id": "1609080283",
-        "fair_odds": 1.08,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-11",
-        "time": "19:30",
-        "kickoff_utc": "2026-12-11T19:30:00Z",
-        "league": {
-          "code": "BUNDES",
-          "name": "Bundesliga",
-          "country": "Germany"
-        },
-        "home": "Hamburg",
-        "away": "Schalke 04",
+        "home": "Auxerre",
+        "away": "Toulouse",
         "market": "over_1.5",
         "label": "Over 1.5 goals",
-        "probability": 0.796,
-        "estimated_odds": 1.17,
-        "betpawa_odds": 1.24,
-        "betpawa_price_id": "1609239309",
-        "fair_odds": 1.26,
+        "probability": 0.7753,
+        "estimated_odds": 1.21,
+        "betpawa_odds": 1.26,
+        "betpawa_price_id": "1609136245",
+        "fair_odds": 1.29,
         "price_warning": false,
         "won": null
       },
       {
         "date": "2026-12-11",
-        "time": "20:15",
-        "kickoff_utc": "2026-12-11T20:15:00Z",
+        "time": "19:45",
+        "kickoff_utc": "2026-12-11T19:45:00Z",
         "league": {
-          "code": "PRIMEIRA",
-          "name": "Primeira Liga",
-          "country": "Portugal"
+          "code": "JUPILER",
+          "name": "Belgian Pro League",
+          "country": "Belgium"
         },
-        "home": "Academico Viseu",
-        "away": "Arouca",
-        "market": "away_win",
-        "label": "Away win",
-        "probability": 0.3674,
-        "estimated_odds": 2.54,
-        "betpawa_odds": 2.67,
-        "betpawa_price_id": "1613088060",
-        "fair_odds": 2.72,
+        "home": "Genk",
+        "away": "Oud-Heverlee Leuven",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.8424,
+        "estimated_odds": 1.11,
+        "betpawa_odds": 1.16,
+        "betpawa_price_id": "1610682958",
+        "fair_odds": 1.19,
         "price_warning": false,
         "won": null
       }

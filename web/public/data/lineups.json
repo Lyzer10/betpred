@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:32:33.136649Z",
+ "generated_at": "2026-12-11T19:46:29.882292Z",
  "matches": [
   {
    "league": "LALIGA",
@@ -456,57 +456,45 @@
       "formation_place": 1
      },
      {
-      "name": "Giorgio Cittadini",
-      "number": "2",
-      "position": "D",
-      "formation_place": 5
-     },
-     {
-      "name": "Anthony Oyono",
-      "number": "20",
-      "position": "D",
-      "formation_place": 2
-     },
-     {
       "name": "Ilario Monterisi",
       "number": "30",
-      "position": "D",
+      "position": "CD-L",
       "formation_place": 6
+     },
+     {
+      "name": "Giorgio Cittadini",
+      "number": "2",
+      "position": "CD-R",
+      "formation_place": 5
      },
      {
       "name": "Gabriele Bracaglia",
       "number": "79",
-      "position": "D",
+      "position": "LB",
       "formation_place": 3
+     },
+     {
+      "name": "Anthony Oyono",
+      "number": "20",
+      "position": "RB",
+      "formation_place": 2
      },
      {
       "name": "Romano Schmid",
       "number": "10",
-      "position": "M",
+      "position": "AM",
       "formation_place": 10
      },
      {
       "name": "Patrizio Masini",
       "number": "73",
-      "position": "M",
+      "position": "LM",
       "formation_place": 4
-     },
-     {
-      "name": "Farès Ghedjemis",
-      "number": "7",
-      "position": "M",
-      "formation_place": 7
-     },
-     {
-      "name": "Alessio Zerbin",
-      "number": "24",
-      "position": "M",
-      "formation_place": 11
      },
      {
       "name": "Giacomo Calo",
       "number": "14",
-      "position": "M",
+      "position": "RM",
       "formation_place": 8
      },
      {
@@ -514,6 +502,18 @@
       "number": "89",
       "position": "F",
       "formation_place": 9
+     },
+     {
+      "name": "Alessio Zerbin",
+      "number": "24",
+      "position": "AM-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Farès Ghedjemis",
+      "number": "7",
+      "position": "AM-R",
+      "formation_place": 7
      }
     ],
     "subs": [
@@ -616,7 +616,7 @@
    "home": "Hamburg",
    "away": "Schalke 04",
    "home_lineup": {
-    "formation": "3-4-2-1",
+    "formation": "3-1-4-2",
     "starters": [
      {
       "name": "Daniel Heuer Fernandes",
@@ -625,32 +625,38 @@
       "formation_place": 1
      },
      {
-      "name": "Sebastiaan Bornauw",
-      "number": "33",
-      "position": "CD",
-      "formation_place": 5
-     },
-     {
       "name": "Mario Vuskovic",
       "number": "44",
-      "position": "CD-L",
+      "position": "CD",
       "formation_place": 4
+     },
+     {
+      "name": "Sebastiaan Bornauw",
+      "number": "33",
+      "position": "CD-L",
+      "formation_place": 6
      },
      {
       "name": "Nicolás Capaldo",
       "number": "24",
       "position": "CD-R",
-      "formation_place": 6
+      "formation_place": 5
+     },
+     {
+      "name": "Martin Adeline",
+      "number": "5",
+      "position": "SW",
+      "formation_place": 8
      },
      {
       "name": "Albert Grønbaek",
       "number": "11",
       "position": "CM-L",
-      "formation_place": 8
+      "formation_place": 11
      },
      {
-      "name": "Martin Adeline",
-      "number": "5",
+      "name": "Alexander Røssing-Lelesiit",
+      "number": "38",
       "position": "CM-R",
       "formation_place": 7
      },
@@ -667,77 +673,71 @@
       "formation_place": 2
      },
      {
-      "name": "Otto Stange",
-      "number": "19",
-      "position": "F",
-      "formation_place": 9
-     },
-     {
       "name": "Fabio Vieira",
       "number": "20",
       "position": "CF-L",
-      "formation_place": 11
+      "formation_place": 10
      },
      {
-      "name": "Alexander Røssing-Lelesiit",
-      "number": "38",
+      "name": "Otto Stange",
+      "number": "19",
       "position": "CF-R",
-      "formation_place": 10
+      "formation_place": 9
      }
     ],
     "subs": [
      {
       "name": "Jannes Von Diczelski",
       "number": "47",
-      "position": "SUB",
+      "position": null,
       "formation_place": 0
      },
      {
       "name": "Albert Sambi Lokonga",
       "number": "6",
-      "position": "SUB",
+      "position": null,
       "formation_place": 0
      },
      {
       "name": "Louis Lemke",
       "number": "37",
-      "position": "SUB",
+      "position": null,
       "formation_place": 0
      },
      {
       "name": "Shafiq Nandja",
       "number": "43",
-      "position": "SUB",
+      "position": null,
       "formation_place": 0
      },
      {
       "name": "Sander Tangvik",
       "number": "12",
-      "position": "SUB",
+      "position": null,
       "formation_place": 0
      },
      {
       "name": "Bakery Jatta",
       "number": "18",
-      "position": "SUB",
+      "position": null,
       "formation_place": 0
      },
      {
       "name": "Jordan Torunarigha",
       "number": "23",
-      "position": "SUB",
+      "position": null,
       "formation_place": 0
      },
      {
       "name": "Terem Moffi",
       "number": "9",
-      "position": "SUB",
+      "position": null,
       "formation_place": 0
      },
      {
       "name": "Patson Daka",
       "number": "27",
-      "position": "SUB",
+      "position": null,
       "formation_place": 0
      }
     ]
@@ -885,10 +885,10 @@
       "formation_place": 1
      },
      {
-      "name": "Marvin Senaya",
-      "number": "29",
+      "name": "Telli Siwe",
+      "number": "13",
       "position": "CD-L",
-      "formation_place": 2
+      "formation_place": 6
      },
      {
       "name": "Sinaly Diomande",
@@ -897,34 +897,34 @@
       "formation_place": 5
      },
      {
-      "name": "Arthur Piedfort",
-      "number": "46",
+      "name": "Rayan Mandengue",
+      "number": "32",
       "position": "LB",
-      "formation_place": 7
+      "formation_place": 3
      },
      {
-      "name": "Mamoudou Cissokho",
-      "number": "44",
+      "name": "Marvin Senaya",
+      "number": "29",
       "position": "RB",
-      "formation_place": 11
-     },
-     {
-      "name": "Telli Siwe",
-      "number": "13",
-      "position": "CM",
-      "formation_place": 6
-     },
-     {
-      "name": "Naouirou Ahamada",
-      "number": "8",
-      "position": "CM-L",
-      "formation_place": 8
+      "formation_place": 2
      },
      {
       "name": "Pierre Ekwah",
       "number": "17",
-      "position": "CM-R",
+      "position": "CM",
       "formation_place": 4
+     },
+     {
+      "name": "Arthur Piedfort",
+      "number": "46",
+      "position": "CM-L",
+      "formation_place": 7
+     },
+     {
+      "name": "Naouirou Ahamada",
+      "number": "8",
+      "position": "CM-R",
+      "formation_place": 8
      },
      {
       "name": "Cameron Archer",
@@ -933,10 +933,10 @@
       "formation_place": 9
      },
      {
-      "name": "Rayan Mandengue",
-      "number": "32",
+      "name": "Mamoudou Cissokho",
+      "number": "44",
       "position": "CF-L",
-      "formation_place": 3
+      "formation_place": 11
      },
      {
       "name": "Remy Labeau Lascary",

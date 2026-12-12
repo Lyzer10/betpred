@@ -2440,7 +2440,35 @@
      "fair_odds": 1.26,
      "betpawa_odds": 1.22
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     4,
+     2
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": false,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401884709"
+   }
   },
   {
    "league": {
@@ -2750,7 +2778,35 @@
      "fair_odds": 1.29,
      "betpawa_odds": 1.25
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     4,
+     1
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": false,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401884703"
+   }
   },
   {
    "league": {
@@ -2996,7 +3052,35 @@
      "fair_odds": 1.33,
      "betpawa_odds": 1.29
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     1,
+     4
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": false,
+     "away_win": true,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": false,
+     "double_x2": true,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401884701"
+   }
   },
   {
    "league": {
@@ -3306,7 +3390,35 @@
      "fair_odds": 1.22,
      "betpawa_odds": 1.18
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     2,
+     1
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": false,
+     "under_2.5": false,
+     "under_3.5": true,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": false,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401884708"
+   }
   },
   {
    "league": {
@@ -11128,7 +11240,7 @@
      "betpawa_price_id": "1609239219",
      "fair_odds": 2.85,
      "price_warning": false,
-     "won": null
+     "won": true
     },
     {
      "date": "2026-12-12",
@@ -11149,7 +11261,7 @@
      "betpawa_price_id": "1609241427",
      "fair_odds": 1.13,
      "price_warning": false,
-     "won": null
+     "won": true
     }
    ],
    "method": "fresh",
@@ -11213,8 +11325,12 @@
     "margin": null,
     "time": "14:30",
     "kickoff_utc": "2026-12-12T14:30:00Z",
-    "won": null,
-    "betpawa_price_id": "1609243446"
+    "won": true,
+    "betpawa_price_id": "1609243446",
+    "score": [
+     4,
+     2
+    ]
    },
    {
     "match_id": "BUNDES|2026-12-12|FC Koln|RB Leipzig",
@@ -11237,8 +11353,12 @@
     "margin": null,
     "time": "14:30",
     "kickoff_utc": "2026-12-12T14:30:00Z",
-    "won": null,
-    "betpawa_price_id": "1609240753"
+    "won": true,
+    "betpawa_price_id": "1609240753",
+    "score": [
+     4,
+     1
+    ]
    },
    {
     "match_id": "BUNDES|2026-12-12|Stuttgart|Union Berlin",
@@ -11261,8 +11381,12 @@
     "margin": null,
     "time": "14:30",
     "kickoff_utc": "2026-12-12T14:30:00Z",
-    "won": null,
-    "betpawa_price_id": "1609241638"
+    "won": true,
+    "betpawa_price_id": "1609241638",
+    "score": [
+     2,
+     1
+    ]
    }
   ],
   "method": "fresh",

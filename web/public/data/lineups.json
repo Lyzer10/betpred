@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T15:31:32.709601Z",
+ "generated_at": "2026-12-12T15:46:55.276135Z",
  "matches": [
   {
    "league": "EPL",
@@ -393,7 +393,7 @@
     ]
    },
    "away_lineup": {
-    "formation": "4-2-3-1",
+    "formation": "4-1-4-1",
     "starters": [
      {
       "name": "Lukás Hornícek",
@@ -414,6 +414,12 @@
       "formation_place": 5
      },
      {
+      "name": "Nico González",
+      "number": "6",
+      "position": "DM",
+      "formation_place": 4
+     },
+     {
       "name": "Lewis Hall",
       "number": "3",
       "position": "LB",
@@ -428,38 +434,32 @@
      {
       "name": "Jacob Ramsey",
       "number": "41",
-      "position": "AM",
+      "position": "CM-L",
       "formation_place": 10
-     },
-     {
-      "name": "Nico González",
-      "number": "6",
-      "position": "LM",
-      "formation_place": 4
      },
      {
       "name": "Joelinton",
       "number": "7",
-      "position": "RM",
+      "position": "CM-R",
       "formation_place": 8
+     },
+     {
+      "name": "Harvey Barnes",
+      "number": "11",
+      "position": "LM",
+      "formation_place": 11
+     },
+     {
+      "name": "Jacob Murphy",
+      "number": "23",
+      "position": "RM",
+      "formation_place": 7
      },
      {
       "name": "Matias Fernandez-Pardo",
       "number": "20",
       "position": "F",
       "formation_place": 9
-     },
-     {
-      "name": "Harvey Barnes",
-      "number": "11",
-      "position": "AM-L",
-      "formation_place": 11
-     },
-     {
-      "name": "Jacob Murphy",
-      "number": "23",
-      "position": "AM-R",
-      "formation_place": 7
      }
     ],
     "subs": [
@@ -3001,57 +3001,45 @@
       "formation_place": 1
      },
      {
-      "name": "Siebe Horemans",
-      "number": "2",
-      "position": "D",
-      "formation_place": 2
+      "name": "Nikolas Panagiotou",
+      "number": "5",
+      "position": "CD-L",
+      "formation_place": 6
      },
      {
       "name": "Jakov Medic",
       "number": "18",
-      "position": "D",
+      "position": "CD-R",
       "formation_place": 5
      },
      {
       "name": "Arthur Zagre",
       "number": "92",
-      "position": "D",
+      "position": "LB",
       "formation_place": 3
      },
      {
-      "name": "Nikolas Panagiotou",
-      "number": "5",
-      "position": "D",
-      "formation_place": 6
-     },
-     {
-      "name": "Joris van Overeem",
-      "number": "8",
-      "position": "M",
-      "formation_place": 4
-     },
-     {
-      "name": "Yoann Cathline",
-      "number": "10",
-      "position": "M",
-      "formation_place": 11
+      "name": "Siebe Horemans",
+      "number": "2",
+      "position": "RB",
+      "formation_place": 2
      },
      {
       "name": "Dani de Wit",
       "number": "20",
-      "position": "M",
+      "position": "AM",
       "formation_place": 10
-     },
-     {
-      "name": "Nordin Amrabat",
-      "number": "39",
-      "position": "M",
-      "formation_place": 7
      },
      {
       "name": "Davy van den Berg",
       "number": "34",
-      "position": "M",
+      "position": "LM",
+      "formation_place": 4
+     },
+     {
+      "name": "Joris van Overeem",
+      "number": "8",
+      "position": "RM",
       "formation_place": 8
      },
      {
@@ -3059,6 +3047,18 @@
       "number": "17",
       "position": "F",
       "formation_place": 9
+     },
+     {
+      "name": "Yoann Cathline",
+      "number": "10",
+      "position": "AM-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Nordin Amrabat",
+      "number": "39",
+      "position": "AM-R",
+      "formation_place": 7
      }
     ],
     "subs": [
@@ -3137,7 +3137,7 @@
     ]
    },
    "away_lineup": {
-    "formation": "5-3-2",
+    "formation": "3-4-3",
     "starters": [
      {
       "name": "Luuk Koopmans",
@@ -3146,63 +3146,63 @@
       "formation_place": 1
      },
      {
-      "name": "Ivo Pinto",
-      "number": "12",
-      "position": "D",
-      "formation_place": 2
+      "name": "Iván Márquez",
+      "number": "4",
+      "position": "CD",
+      "formation_place": 5
      },
      {
       "name": "Rodrigo Guth",
       "number": "3",
-      "position": "D",
-      "formation_place": 5
-     },
-     {
-      "name": "Iván Márquez",
-      "number": "4",
-      "position": "D",
+      "position": "CD-L",
       "formation_place": 4
-     },
-     {
-      "name": "Jasper Dahlhaus",
-      "number": "8",
-      "position": "D",
-      "formation_place": 3
      },
      {
       "name": "Syb van Ottele",
       "number": "6",
-      "position": "D",
+      "position": "CD-R",
       "formation_place": 6
-     },
-     {
-      "name": "Shiloh ’t Zand",
-      "number": "22",
-      "position": "M",
-      "formation_place": 11
      },
      {
       "name": "Moussa Gbemou",
       "number": "38",
-      "position": "M",
+      "position": "CM-L",
       "formation_place": 8
      },
      {
-      "name": "Mohamed Ihattaren",
-      "number": "52",
-      "position": "M",
+      "name": "Shiloh ’t Zand",
+      "number": "22",
+      "position": "CM-R",
       "formation_place": 7
      },
      {
-      "name": "Kristoffer Peterson",
-      "number": "7",
-      "position": "F",
-      "formation_place": 9
+      "name": "Jasper Dahlhaus",
+      "number": "8",
+      "position": "LM",
+      "formation_place": 3
+     },
+     {
+      "name": "Ivo Pinto",
+      "number": "12",
+      "position": "RM",
+      "formation_place": 2
      },
      {
       "name": "Anthony Descotte",
       "number": "9",
       "position": "F",
+      "formation_place": 9
+     },
+     {
+      "name": "Kristoffer Peterson",
+      "number": "7",
+      "position": "CF-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Mohamed Ihattaren",
+      "number": "52",
+      "position": "CF-R",
       "formation_place": 10
      }
     ],
@@ -3530,73 +3530,73 @@
    "home": "Estoril",
    "away": "Santa Clara",
    "home_lineup": {
-    "formation": "3-5-2",
+    "formation": "3-4-2-1",
     "starters": [
-     {
-      "name": "Yanis Begraoui",
-      "number": "14",
-      "position": "SUB",
-      "formation_place": 10
-     },
-     {
-      "name": "Rafik Guitane",
-      "number": "99",
-      "position": "SUB",
-      "formation_place": 9
-     },
-     {
-      "name": "Stelios Andreou",
-      "number": "25",
-      "position": "SUB",
-      "formation_place": 6
-     },
-     {
-      "name": "Tiago Brito",
-      "number": "90",
-      "position": "SUB",
-      "formation_place": 11
-     },
-     {
-      "name": "Jordan Holsgrove",
-      "number": "10",
-      "position": "SUB",
-      "formation_place": 8
-     },
-     {
-      "name": "Axel Camblan",
-      "number": "9",
-      "position": "SUB",
-      "formation_place": 3
-     },
-     {
-      "name": "Ricard Sánchez",
-      "number": "2",
-      "position": "SUB",
-      "formation_place": 2
-     },
-     {
-      "name": "Samuel Amissah",
-      "number": "35",
-      "position": "SUB",
-      "formation_place": 4
-     },
-     {
-      "name": "João Carvalho",
-      "number": "12",
-      "position": "SUB",
-      "formation_place": 7
-     },
      {
       "name": "Martin Turk",
       "number": "16",
-      "position": "SUB",
+      "position": "G",
       "formation_place": 1
      },
      {
       "name": "Ferro",
       "number": "4",
-      "position": "SUB",
+      "position": "CD",
       "formation_place": 5
+     },
+     {
+      "name": "Samuel Amissah",
+      "number": "35",
+      "position": "CD-L",
+      "formation_place": 4
+     },
+     {
+      "name": "Stelios Andreou",
+      "number": "25",
+      "position": "CD-R",
+      "formation_place": 6
+     },
+     {
+      "name": "Tiago Brito",
+      "number": "90",
+      "position": "CM-L",
+      "formation_place": 8
+     },
+     {
+      "name": "Jordan Holsgrove",
+      "number": "10",
+      "position": "CM-R",
+      "formation_place": 7
+     },
+     {
+      "name": "Axel Camblan",
+      "number": "9",
+      "position": "LM",
+      "formation_place": 3
+     },
+     {
+      "name": "Ricard Sánchez",
+      "number": "2",
+      "position": "RM",
+      "formation_place": 2
+     },
+     {
+      "name": "Yanis Begraoui",
+      "number": "14",
+      "position": "F",
+      "formation_place": 9
+     },
+     {
+      "name": "João Carvalho",
+      "number": "12",
+      "position": "CF-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Rafik Guitane",
+      "number": "99",
+      "position": "CF-R",
+      "formation_place": 10
      }
     ],
     "subs": [
@@ -3684,64 +3684,64 @@
       "formation_place": 1
      },
      {
-      "name": "Pedro Pacheco",
-      "number": "4",
-      "position": "D",
-      "formation_place": 5
+      "name": "Emanuel Moreira",
+      "number": "21",
+      "position": "CD-L",
+      "formation_place": 6
      },
      {
-      "name": "Tiago Duarte",
-      "number": "80",
-      "position": "D",
-      "formation_place": 2
+      "name": "Pedro Pacheco",
+      "number": "4",
+      "position": "CD-R",
+      "formation_place": 5
      },
      {
       "name": "Guilherme Romão",
       "number": "5",
-      "position": "D",
+      "position": "LB",
       "formation_place": 3
      },
      {
-      "name": "Emanuel Moreira",
-      "number": "21",
-      "position": "D",
-      "formation_place": 6
+      "name": "Tiago Duarte",
+      "number": "80",
+      "position": "RB",
+      "formation_place": 2
      },
      {
       "name": "Djé",
       "number": "8",
-      "position": "M",
+      "position": "AM",
       "formation_place": 10
      },
      {
       "name": "Pedro Ferreira",
       "number": "6",
-      "position": "M",
+      "position": "LM",
       "formation_place": 4
-     },
-     {
-      "name": "Brenner",
-      "number": "10",
-      "position": "M",
-      "formation_place": 11
      },
      {
       "name": "Daniel Borges",
       "number": "41",
-      "position": "M",
+      "position": "RM",
       "formation_place": 8
-     },
-     {
-      "name": "Vinícius Lopes",
-      "number": "70",
-      "position": "M",
-      "formation_place": 7
      },
      {
       "name": "Gonçalo Paciência",
       "number": "9",
       "position": "F",
       "formation_place": 9
+     },
+     {
+      "name": "Brenner",
+      "number": "10",
+      "position": "AM-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Vinícius Lopes",
+      "number": "70",
+      "position": "AM-R",
+      "formation_place": 7
      }
     ],
     "subs": [

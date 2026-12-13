@@ -7850,11 +7850,11 @@
   {
     "round": "2026-12-13",
     "tier": "safe",
-    "generated_at": "2026-12-13T04:03:04.510549Z",
+    "generated_at": "2026-12-13T09:48:25.838173Z",
     "total_odds": 2.51,
-    "win_probability": 0.3887,
+    "win_probability": 0.389,
     "odds_source": "betpawa",
-    "expected_value": -0.0256,
+    "expected_value": -0.0247,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [],
@@ -7872,7 +7872,7 @@
         "away": "Osasuna",
         "market": "home_1up",
         "label": "Home 1Up",
-        "probability": 0.9118,
+        "probability": 0.9122,
         "estimated_odds": 1.04,
         "betpawa_odds": 1.09,
         "betpawa_price_id": "1608993252",
@@ -7882,65 +7882,65 @@
       },
       {
         "date": "2026-12-13",
-        "time": "18:15",
-        "kickoff_utc": "2026-12-13T18:15:00Z",
+        "time": "19:45",
+        "kickoff_utc": "2026-12-13T19:45:00Z",
         "league": {
-          "code": "JUPILER",
-          "name": "Belgian Pro League",
-          "country": "Belgium"
+          "code": "SERIEA",
+          "name": "Serie A",
+          "country": "Italy"
         },
-        "home": "Gent",
-        "away": "St Truiden",
+        "home": "Napoli",
+        "away": "Milan",
         "market": "home_win",
         "label": "Home win",
-        "probability": 0.4263,
-        "estimated_odds": 2.21,
+        "probability": 0.4265,
+        "estimated_odds": 2.24,
         "betpawa_odds": 2.3,
-        "betpawa_price_id": "1609763186",
-        "fair_odds": 2.35,
+        "betpawa_price_id": "1609086025",
+        "fair_odds": 2.34,
         "price_warning": false,
         "won": null
       }
     ],
     "method": "fresh",
-    "final": false,
+    "final": true,
     "status": "pending"
   },
   {
     "round": "2026-12-13",
     "tier": "medium",
-    "generated_at": "2026-12-13T04:03:04.510549Z",
-    "total_odds": 3.51,
-    "win_probability": 0.2742,
+    "generated_at": "2026-12-13T09:48:25.838173Z",
+    "total_odds": 3.53,
+    "win_probability": 0.2754,
     "odds_source": "betpawa",
-    "expected_value": -0.0365,
+    "expected_value": -0.028,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
         "min_correct": 2,
-        "probability": 0.8649
+        "probability": 0.7783
       }
     ],
     "legs": [
       {
         "date": "2026-12-13",
-        "time": "14:00",
-        "kickoff_utc": "2026-12-13T14:00:00Z",
+        "time": "13:00",
+        "kickoff_utc": "2026-12-13T13:00:00Z",
         "league": {
-          "code": "EPL",
-          "name": "Premier League",
-          "country": "England"
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
         },
-        "home": "Brighton",
-        "away": "Everton",
-        "market": "over_0.5",
-        "label": "Over 0.5 goals",
-        "probability": 0.9401,
-        "estimated_odds": 1.0,
-        "betpawa_odds": 1.05,
-        "betpawa_price_id": "1609097090",
-        "fair_odds": 1.06,
+        "home": "Ath Madrid",
+        "away": "Valencia",
+        "market": "home_1up",
+        "label": "Home 1Up",
+        "probability": 0.7715,
+        "estimated_odds": 1.16,
+        "betpawa_odds": 1.29,
+        "betpawa_price_id": "1608986671",
+        "fair_odds": 1.3,
         "price_warning": false,
         "won": null
       },
@@ -7957,32 +7957,91 @@
         "away": "Torino",
         "market": "home_1up",
         "label": "Home 1Up",
-        "probability": 0.8499,
+        "probability": 0.83,
         "estimated_odds": 1.1,
-        "betpawa_odds": 1.17,
+        "betpawa_odds": 1.2,
         "betpawa_price_id": "1609047794",
-        "fair_odds": 1.18,
+        "fair_odds": 1.2,
         "price_warning": false,
         "won": null
       },
       {
         "date": "2026-12-13",
-        "time": "14:30",
-        "kickoff_utc": "2026-12-13T14:30:00Z",
+        "time": "19:45",
+        "kickoff_utc": "2026-12-13T19:45:00Z",
         "league": {
-          "code": "BUNDES",
-          "name": "Bundesliga",
-          "country": "Germany"
+          "code": "LIGUE1",
+          "name": "Ligue 1",
+          "country": "France"
         },
-        "home": "Mainz",
-        "away": "Freiburg",
-        "market": "away_win",
-        "label": "Away win",
-        "probability": 0.3432,
-        "estimated_odds": 2.81,
-        "betpawa_odds": 2.86,
-        "betpawa_price_id": "1609227665",
-        "fair_odds": 2.91,
+        "home": "Lyon",
+        "away": "Marseille",
+        "market": "home_win",
+        "label": "Home win",
+        "probability": 0.43,
+        "estimated_odds": 2.15,
+        "betpawa_odds": 2.28,
+        "betpawa_price_id": "1609132132",
+        "fair_odds": 2.33,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "method": "fresh",
+    "final": true,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-14",
+    "tier": "safe",
+    "generated_at": "2026-12-13T09:48:25.838173Z",
+    "total_odds": 2.5,
+    "win_probability": 0.3786,
+    "odds_source": "betpawa",
+    "expected_value": -0.052,
+    "kelly": 0.0,
+    "price_warning": false,
+    "flexi": [],
+    "legs": [
+      {
+        "date": "2026-12-14",
+        "time": "20:00",
+        "kickoff_utc": "2026-12-14T20:00:00Z",
+        "league": {
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
+        },
+        "home": "Espanol",
+        "away": "Celta",
+        "market": "over_2.5",
+        "label": "Over 2.5 goals",
+        "probability": 0.4499,
+        "estimated_odds": 2.07,
+        "betpawa_odds": 2.14,
+        "betpawa_price_id": "1608997638",
+        "fair_odds": 2.22,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-14",
+        "time": "17:00",
+        "kickoff_utc": "2026-12-14T17:00:00Z",
+        "league": {
+          "code": "SUPERLIG",
+          "name": "Super Lig",
+          "country": "Turkey"
+        },
+        "home": "Gaziantep",
+        "away": "Besiktas",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.8417,
+        "estimated_odds": 1.11,
+        "betpawa_odds": 1.17,
+        "betpawa_price_id": "1609921239",
+        "fair_odds": 1.19,
         "price_warning": false,
         "won": null
       }
@@ -7993,18 +8052,18 @@
   },
   {
     "round": "2026-12-14",
-    "tier": "safe",
-    "generated_at": "2026-12-13T04:03:04.510549Z",
-    "total_odds": 2.5,
-    "win_probability": 0.3795,
+    "tier": "medium",
+    "generated_at": "2026-12-13T09:48:25.838173Z",
+    "total_odds": 3.51,
+    "win_probability": 0.2696,
     "odds_source": "betpawa",
-    "expected_value": -0.0497,
+    "expected_value": -0.0537,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
         "min_correct": 2,
-        "probability": 0.8591
+        "probability": 0.8257
       }
     ],
     "legs": [
@@ -8019,13 +8078,13 @@
         },
         "home": "Hull",
         "away": "Tottenham",
-        "market": "away_win",
-        "label": "Away win",
-        "probability": 0.5243,
-        "estimated_odds": 1.74,
-        "betpawa_odds": 1.87,
-        "betpawa_price_id": "1609095137",
-        "fair_odds": 1.91,
+        "market": "over_0.5",
+        "label": "Over 0.5 goals",
+        "probability": 0.9241,
+        "estimated_odds": 1.01,
+        "betpawa_odds": 1.06,
+        "betpawa_price_id": "1609094989",
+        "fair_odds": 1.08,
         "price_warning": false,
         "won": null
       },
@@ -8040,13 +8099,13 @@
         },
         "home": "Espanol",
         "away": "Celta",
-        "market": "over_0.5",
-        "label": "Over 0.5 goals",
-        "probability": 0.9118,
-        "estimated_odds": 1.03,
-        "betpawa_odds": 1.08,
-        "betpawa_price_id": "1608997369",
-        "fair_odds": 1.1,
+        "market": "home_win",
+        "label": "Home win",
+        "probability": 0.3676,
+        "estimated_odds": 2.54,
+        "betpawa_odds": 2.67,
+        "betpawa_price_id": "1608986629",
+        "fair_odds": 2.72,
         "price_warning": false,
         "won": null
       },
@@ -8068,91 +8127,6 @@
         "betpawa_odds": 1.24,
         "betpawa_price_id": "1609083316",
         "fair_odds": 1.26,
-        "price_warning": false,
-        "won": null
-      }
-    ],
-    "method": "fresh",
-    "final": false,
-    "status": "pending"
-  },
-  {
-    "round": "2026-12-14",
-    "tier": "medium",
-    "generated_at": "2026-12-13T04:03:04.510549Z",
-    "total_odds": 3.57,
-    "win_probability": 0.2675,
-    "odds_source": "betpawa",
-    "expected_value": -0.0459,
-    "kelly": 0.0,
-    "price_warning": false,
-    "flexi": [
-      {
-        "min_correct": 2,
-        "probability": 0.8192
-      }
-    ],
-    "legs": [
-      {
-        "date": "2026-12-14",
-        "time": "20:00",
-        "kickoff_utc": "2026-12-14T20:00:00Z",
-        "league": {
-          "code": "EPL",
-          "name": "Premier League",
-          "country": "England"
-        },
-        "home": "Hull",
-        "away": "Tottenham",
-        "market": "over_0.5",
-        "label": "Over 0.5 goals",
-        "probability": 0.9255,
-        "estimated_odds": 1.01,
-        "betpawa_odds": 1.06,
-        "betpawa_price_id": "1609094989",
-        "fair_odds": 1.08,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-14",
-        "time": "20:00",
-        "kickoff_utc": "2026-12-14T20:00:00Z",
-        "league": {
-          "code": "LALIGA",
-          "name": "La Liga",
-          "country": "Spain"
-        },
-        "home": "Espanol",
-        "away": "Celta",
-        "market": "home_win",
-        "label": "Home win",
-        "probability": 0.3702,
-        "estimated_odds": 2.54,
-        "betpawa_odds": 2.65,
-        "betpawa_price_id": "1608986629",
-        "fair_odds": 2.7,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-14",
-        "time": "19:45",
-        "kickoff_utc": "2026-12-14T19:45:00Z",
-        "league": {
-          "code": "SERIEA",
-          "name": "Serie A",
-          "country": "Italy"
-        },
-        "home": "Juventus",
-        "away": "Monza",
-        "market": "home_1up",
-        "label": "Home 1Up",
-        "probability": 0.7806,
-        "estimated_odds": 1.21,
-        "betpawa_odds": 1.27,
-        "betpawa_price_id": "1609083653",
-        "fair_odds": 1.28,
         "price_warning": false,
         "won": null
       }

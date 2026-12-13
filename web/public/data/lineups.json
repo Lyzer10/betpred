@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T11:16:30.638477Z",
+ "generated_at": "2026-12-13T12:01:42.929883Z",
  "matches": [
   {
    "league": "SERIEA",
@@ -180,62 +180,62 @@
      {
       "name": "Evan Ndicka",
       "number": "5",
-      "position": "D",
+      "position": "CD",
       "formation_place": 5
      },
      {
       "name": "Mario Hermoso",
       "number": "22",
-      "position": "D",
+      "position": "CD-L",
       "formation_place": 4
      },
      {
       "name": "Leonardo Balerdi",
       "number": "26",
-      "position": "D",
+      "position": "CD-R",
       "formation_place": 6
-     },
-     {
-      "name": "Matìas Soulè",
-      "number": "18",
-      "position": "M",
-      "formation_place": 11
-     },
-     {
-      "name": "Manu Koné",
-      "number": "17",
-      "position": "M",
-      "formation_place": 8
      },
      {
       "name": "Bryan Cristante",
       "number": "4",
-      "position": "M",
-      "formation_place": 7
+      "position": "CM-L",
+      "formation_place": 8
      },
      {
-      "name": "Emanuele Lulli",
-      "number": "77",
-      "position": "M",
-      "formation_place": 2
+      "name": "Manu Koné",
+      "number": "17",
+      "position": "CM-R",
+      "formation_place": 7
      },
      {
       "name": "Nahuel Molina",
       "number": "20",
-      "position": "M",
+      "position": "LM",
       "formation_place": 3
      },
      {
-      "name": "Paulo Dybala",
-      "number": "21",
-      "position": "M",
-      "formation_place": 10
+      "name": "Emanuele Lulli",
+      "number": "77",
+      "position": "RM",
+      "formation_place": 2
      },
      {
       "name": "Donyell Malen",
       "number": "14",
       "position": "F",
       "formation_place": 9
+     },
+     {
+      "name": "Matìas Soulè",
+      "number": "18",
+      "position": "CF-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Paulo Dybala",
+      "number": "21",
+      "position": "CF-R",
+      "formation_place": 10
      }
     ],
     "subs": [
@@ -435,7 +435,7 @@
     ]
    },
    "away_lineup": {
-    "formation": "3-4-3",
+    "formation": "5-4-1",
     "starters": [
      {
       "name": "Ronald Koeman",
@@ -456,52 +456,52 @@
       "formation_place": 4
      },
      {
-      "name": "Noach Shenkman",
-      "number": "23",
+      "name": "Isaiah Ahmed",
+      "number": "6",
       "position": "CD-R",
       "formation_place": 6
      },
      {
-      "name": "Nils Rossen",
-      "number": "17",
-      "position": "CM-L",
-      "formation_place": 8
-     },
-     {
-      "name": "Isaiah Ahmed",
-      "number": "6",
-      "position": "CM-R",
-      "formation_place": 7
-     },
-     {
       "name": "Jeff Hardeveld",
       "number": "2",
-      "position": "LM",
+      "position": "LB",
       "formation_place": 3
      },
      {
       "name": "Gerald Alders",
       "number": "3",
-      "position": "RM",
+      "position": "RB",
       "formation_place": 2
+     },
+     {
+      "name": "Nils Rossen",
+      "number": "17",
+      "position": "CM-L",
+      "formation_place": 10
+     },
+     {
+      "name": "Noach Shenkman",
+      "number": "23",
+      "position": "CM-R",
+      "formation_place": 8
+     },
+     {
+      "name": "Patrick Brouwer",
+      "number": "27",
+      "position": "LM",
+      "formation_place": 11
+     },
+     {
+      "name": "Ar'jany Martha",
+      "number": "42",
+      "position": "RM",
+      "formation_place": 7
      },
      {
       "name": "Nökkvi Thórisson",
       "number": "11",
       "position": "F",
       "formation_place": 9
-     },
-     {
-      "name": "Patrick Brouwer",
-      "number": "27",
-      "position": "CF-L",
-      "formation_place": 11
-     },
-     {
-      "name": "Ar'jany Martha",
-      "number": "42",
-      "position": "CF-R",
-      "formation_place": 10
      }
     ],
     "subs": [
@@ -576,6 +576,266 @@
    "kickoff_utc": "2026-12-13T11:15:00Z"
   },
   {
+   "league": "JUPILER",
+   "home": "Anderlecht",
+   "away": "Charleroi",
+   "home_lineup": {
+    "formation": "4-4-2",
+    "starters": [
+     {
+      "name": "Colin Coosemans",
+      "number": "26",
+      "position": "G",
+      "formation_place": 1
+     },
+     {
+      "name": "Léo Pétrot",
+      "number": "27",
+      "position": "CD-L",
+      "formation_place": 6
+     },
+     {
+      "name": "Giulian Biancone",
+      "number": "4",
+      "position": "CD-R",
+      "formation_place": 5
+     },
+     {
+      "name": "Ludwig Augustinsson",
+      "number": "6",
+      "position": "LB",
+      "formation_place": 3
+     },
+     {
+      "name": "Ali Maamar",
+      "number": "79",
+      "position": "RB",
+      "formation_place": 2
+     },
+     {
+      "name": "Thelo Aasgaard",
+      "number": "19",
+      "position": "CM-L",
+      "formation_place": 8
+     },
+     {
+      "name": "Mario Stroeykens",
+      "number": "29",
+      "position": "CM-R",
+      "formation_place": 4
+     },
+     {
+      "name": "Jayden Onia-Seke",
+      "number": "49",
+      "position": "LM",
+      "formation_place": 11
+     },
+     {
+      "name": "Lukás Ambros",
+      "number": "18",
+      "position": "RM",
+      "formation_place": 7
+     },
+     {
+      "name": "Adriano Bertaccini",
+      "number": "91",
+      "position": "CF-L",
+      "formation_place": 9
+     },
+     {
+      "name": "Mihajlo Cvetkovic",
+      "number": "9",
+      "position": "CF-R",
+      "formation_place": 10
+     }
+    ],
+    "subs": [
+     {
+      "name": "Oleg Reabciuk",
+      "number": "5",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Justin Heekeren",
+      "number": "32",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Marten Winkler",
+      "number": "10",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Ilias Koutsoupias",
+      "number": "30",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Killian Sardella",
+      "number": "54",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Kaïs Houdoussi Barry",
+      "number": "50",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Oliver Antman",
+      "number": "11",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Danylo Sikan",
+      "number": "14",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Marco Kana",
+      "number": "55",
+      "position": "SUB",
+      "formation_place": 0
+     }
+    ]
+   },
+   "away_lineup": {
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "name": "Mohamed Koné",
+      "number": "30",
+      "position": "G",
+      "formation_place": 1
+     },
+     {
+      "name": "Cheick Keita",
+      "number": "95",
+      "position": "CD-L",
+      "formation_place": 6
+     },
+     {
+      "name": "Aiham Ousou",
+      "number": "4",
+      "position": "CD-R",
+      "formation_place": 5
+     },
+     {
+      "name": "Mardochee Nzita",
+      "number": "24",
+      "position": "LB",
+      "formation_place": 3
+     },
+     {
+      "name": "Kevin Guiton",
+      "number": "3",
+      "position": "RB",
+      "formation_place": 2
+     },
+     {
+      "name": "Jakob Romsaas",
+      "number": "8",
+      "position": "AM",
+      "formation_place": 10
+     },
+     {
+      "name": "Yassine Khalifi",
+      "number": "18",
+      "position": "LM",
+      "formation_place": 4
+     },
+     {
+      "name": "Amine Boukamir",
+      "number": "6",
+      "position": "RM",
+      "formation_place": 8
+     },
+     {
+      "name": "Aurelien Scheidler",
+      "number": "21",
+      "position": "F",
+      "formation_place": 9
+     },
+     {
+      "name": "Freddy Mbemba",
+      "number": "20",
+      "position": "AM-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Patrick Pflücke",
+      "number": "14",
+      "position": "AM-R",
+      "formation_place": 7
+     }
+    ],
+    "subs": [
+     {
+      "name": "Gaku Nawata",
+      "number": "13",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Isaac Cissé",
+      "number": "19",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Noah Solheid",
+      "number": "33",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Massamba Sow",
+      "number": "44",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Antoine Colassin",
+      "number": "25",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Adama Bojang",
+      "number": "9",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Triston Rowe",
+      "number": "2",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Martin Delavalée",
+      "number": "1",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Mory Kera",
+      "number": "51",
+      "position": "SUB",
+      "formation_place": 0
+     }
+    ]
+   },
+   "kickoff_utc": "2026-12-13T12:30:00Z"
+  },
+  {
    "league": "SUPERLIG",
    "home": "Kocaelispor",
    "away": "Genclerbirligi",
@@ -613,14 +873,14 @@
       "formation_place": 2
      },
      {
-      "name": "Mahamadou Susoho",
-      "number": "20",
+      "name": "Berkan Kutlu",
+      "number": "10",
       "position": "CM",
       "formation_place": 4
      },
      {
-      "name": "Berkan Kutlu",
-      "number": "10",
+      "name": "Mahamadou Susoho",
+      "number": "20",
       "position": "LM",
       "formation_place": 8
      },
@@ -851,15 +1111,6 @@
  "events": [
   {
    "league": "EPL",
-   "home": "Manchester City",
-   "away": "Chelsea",
-   "kickoff_utc": "2026-12-12T17:30:00Z",
-   "slug": "eng.1",
-   "espn_date": "20261212",
-   "event_id": "401878742"
-  },
-  {
-   "league": "EPL",
    "home": "Arsenal",
    "away": "Bournemouth",
    "kickoff_utc": "2026-12-13T14:00:00Z",
@@ -911,15 +1162,6 @@
    "slug": "eng.1",
    "espn_date": "20261214",
    "event_id": "401879205"
-  },
-  {
-   "league": "LALIGA",
-   "home": "Malaga",
-   "away": "Barcelona",
-   "kickoff_utc": "2026-12-12T17:30:00Z",
-   "slug": "esp.1",
-   "espn_date": "20261212",
-   "event_id": "401882770"
   },
   {
    "league": "LALIGA",
@@ -1040,15 +1282,6 @@
   },
   {
    "league": "BUNDES",
-   "home": "M'gladbach",
-   "away": "Ein Frankfurt",
-   "kickoff_utc": "2026-12-12T17:30:00Z",
-   "slug": "ger.1",
-   "espn_date": "20261212",
-   "event_id": "401884705"
-  },
-  {
-   "league": "BUNDES",
    "home": "Mainz",
    "away": "Freiburg",
    "kickoff_utc": "2026-12-13T14:30:00Z",
@@ -1136,15 +1369,6 @@
    "slug": "fra.1",
    "espn_date": "20261213",
    "event_id": "401876368"
-  },
-  {
-   "league": "EREDIV",
-   "home": "Heerenveen",
-   "away": "Go Ahead Eagles",
-   "kickoff_utc": "2026-12-12T17:45:00Z",
-   "slug": "ned.1",
-   "espn_date": "20261212",
-   "event_id": "401875513"
   },
   {
    "league": "EREDIV",
@@ -1253,15 +1477,6 @@
    "slug": "bel.1",
    "espn_date": "20261213",
    "event_id": "401878917"
-  },
-  {
-   "league": "PRIMEIRA",
-   "home": "Maritimo",
-   "away": "Rio Ave",
-   "kickoff_utc": "2026-12-12T18:00:00Z",
-   "slug": "por.1",
-   "espn_date": "20261212",
-   "event_id": "401885371"
   },
   {
    "league": "PRIMEIRA",

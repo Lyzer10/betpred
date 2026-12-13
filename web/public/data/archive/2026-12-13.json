@@ -5182,7 +5182,35 @@
      "fair_odds": 1.32,
      "betpawa_odds": 1.26
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     4,
+     1
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": false,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401878746"
+   }
   },
   {
    "league": {
@@ -5492,7 +5520,35 @@
      "fair_odds": 1.34,
      "betpawa_odds": 1.29
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     2,
+     1
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": false,
+     "under_2.5": false,
+     "under_3.5": true,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": false,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401878745"
+   }
   },
   {
    "league": {
@@ -5766,7 +5822,35 @@
      "fair_odds": 1.44,
      "betpawa_odds": 1.38
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     2,
+     2
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": true,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": true,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": true,
+     "double_12": false
+    },
+    "source": "ESPN",
+    "event_id": "401878741"
+   }
   },
   {
    "league": {
@@ -6076,7 +6160,35 @@
      "fair_odds": 1.18,
      "betpawa_odds": 1.14
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     3,
+     3
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": true,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": true,
+     "double_x2": true,
+     "double_12": false
+    },
+    "source": "ESPN",
+    "event_id": "401874766"
+   }
   },
   {
    "league": {
@@ -6386,7 +6498,35 @@
      "fair_odds": 1.44,
      "betpawa_odds": 1.38
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     2,
+     0
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": false,
+     "btts_no": true,
+     "home_1up": true,
+     "away_1up": false,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401876372"
+   }
   },
   {
    "league": {
@@ -13204,7 +13344,7 @@
      "betpawa_price_id": "1609047794",
      "fair_odds": 1.2,
      "price_warning": false,
-     "won": null
+     "won": false
     },
     {
      "date": "2026-12-13",
@@ -13231,7 +13371,7 @@
    "method": "fresh",
    "final": true,
    "locked": true,
-   "status": "pending"
+   "status": "lost"
   }
  },
  "trial_slip": {

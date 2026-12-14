@@ -49113,10 +49113,10 @@
       "big": 1000
     },
     "bookmaker": "betpawa",
-    "balance": -3750,
-    "staked": 72000,
+    "balance": -4750,
+    "staked": 73000,
     "returned": 53250,
-    "pending_stake": 4000,
+    "pending_stake": 5000,
     "methods": {
       "old": {
         "slips": 32,
@@ -49134,13 +49134,13 @@
     "profit": -14750,
     "tiers": {
       "trial": {
-        "slips": 12,
+        "slips": 13,
         "won": 4,
         "lost": 8,
-        "pending": 0,
-        "staked": 12000,
+        "pending": 1,
+        "staked": 13000,
         "returned": 12150.0,
-        "profit": 150
+        "profit": -850
       },
       "safe": {
         "slips": 13,
@@ -49521,6 +49521,14 @@
         "stake": 1500,
         "odds": 3.53,
         "status": "lost",
+        "returned": 0
+      },
+      {
+        "round": "2026-12-14",
+        "tier": "trial",
+        "stake": 1000,
+        "odds": 3.04,
+        "status": "pending",
         "returned": 0
       },
       {

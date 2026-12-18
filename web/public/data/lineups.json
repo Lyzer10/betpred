@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:16:51.983811Z",
+ "generated_at": "2026-12-18T19:31:34.260753Z",
  "matches": [
   {
    "league": "SERIEA",
@@ -639,68 +639,68 @@
      {
       "name": "Jonas Urbig",
       "number": "40",
-      "position": "SUB",
+      "position": "G",
       "formation_place": 1
      },
      {
       "name": "Kim Min-Jae",
       "number": "3",
-      "position": "SUB",
+      "position": "CD-L",
       "formation_place": 6
-     },
-     {
-      "name": "Lennart Karl",
-      "number": "42",
-      "position": "SUB",
-      "formation_place": 10
-     },
-     {
-      "name": "Alphonso Davies",
-      "number": "19",
-      "position": "SUB",
-      "formation_place": 3
-     },
-     {
-      "name": "Tom Bischof",
-      "number": "8",
-      "position": "SUB",
-      "formation_place": 8
-     },
-     {
-      "name": "Michael Olise",
-      "number": "17",
-      "position": "SUB",
-      "formation_place": 7
-     },
-     {
-      "name": "Luis Díaz",
-      "number": "14",
-      "position": "SUB",
-      "formation_place": 11
-     },
-     {
-      "name": "Nathaniel Brown",
-      "number": "11",
-      "position": "SUB",
-      "formation_place": 4
-     },
-     {
-      "name": "Josip Stanisic",
-      "number": "44",
-      "position": "SUB",
-      "formation_place": 2
      },
      {
       "name": "Dayot Upamecano",
       "number": "2",
-      "position": "SUB",
+      "position": "CD-R",
       "formation_place": 5
+     },
+     {
+      "name": "Alphonso Davies",
+      "number": "19",
+      "position": "LB",
+      "formation_place": 3
+     },
+     {
+      "name": "Josip Stanisic",
+      "number": "44",
+      "position": "RB",
+      "formation_place": 2
+     },
+     {
+      "name": "Lennart Karl",
+      "number": "42",
+      "position": "AM",
+      "formation_place": 10
+     },
+     {
+      "name": "Nathaniel Brown",
+      "number": "11",
+      "position": "LM",
+      "formation_place": 4
+     },
+     {
+      "name": "Tom Bischof",
+      "number": "8",
+      "position": "RM",
+      "formation_place": 8
      },
      {
       "name": "Serge Gnabry",
       "number": "7",
-      "position": "SUB",
+      "position": "F",
       "formation_place": 9
+     },
+     {
+      "name": "Luis Díaz",
+      "number": "14",
+      "position": "AM-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Michael Olise",
+      "number": "17",
+      "position": "AM-R",
+      "formation_place": 7
      }
     ],
     "subs": [
@@ -772,55 +772,43 @@
      {
       "name": "Amos Pieper",
       "number": "5",
-      "position": "D",
+      "position": "CD-L",
       "formation_place": 6
-     },
-     {
-      "name": "Arthur",
-      "number": "13",
-      "position": "D",
-      "formation_place": 2
-     },
-     {
-      "name": "Mick Schmetgens",
-      "number": "33",
-      "position": "D",
-      "formation_place": 3
      },
      {
       "name": "Oskar Wójcik",
       "number": "3",
-      "position": "D",
+      "position": "CD-R",
       "formation_place": 5
      },
      {
-      "name": "Senne Lynen",
-      "number": "14",
-      "position": "M",
-      "formation_place": 4
+      "name": "Mick Schmetgens",
+      "number": "33",
+      "position": "LB",
+      "formation_place": 3
      },
      {
-      "name": "Marco Grüll",
-      "number": "17",
-      "position": "M",
-      "formation_place": 11
+      "name": "Arthur",
+      "number": "13",
+      "position": "RB",
+      "formation_place": 2
      },
      {
       "name": "Eren Dinkci",
       "number": "18",
-      "position": "M",
+      "position": "AM",
       "formation_place": 10
      },
      {
-      "name": "Justin Njinmah",
-      "number": "11",
-      "position": "M",
-      "formation_place": 7
+      "name": "Senne Lynen",
+      "number": "14",
+      "position": "LM",
+      "formation_place": 4
      },
      {
       "name": "Ludovit Reis",
       "number": "15",
-      "position": "M",
+      "position": "RM",
       "formation_place": 8
      },
      {
@@ -828,6 +816,18 @@
       "number": "10",
       "position": "F",
       "formation_place": 9
+     },
+     {
+      "name": "Marco Grüll",
+      "number": "17",
+      "position": "AM-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Justin Njinmah",
+      "number": "11",
+      "position": "AM-R",
+      "formation_place": 7
      }
     ],
     "subs": [
@@ -1027,7 +1027,7 @@
     ]
    },
    "away_lineup": {
-    "formation": "4-2-3-1",
+    "formation": "5-4-1",
     "starters": [
      {
       "name": "Karst De Leeuw",
@@ -1038,14 +1038,20 @@
      {
       "name": "Maxim Dekker",
       "number": "23",
+      "position": "CD",
+      "formation_place": 5
+     },
+     {
+      "name": "Kasper Boogaard",
+      "number": "8",
       "position": "CD-L",
-      "formation_place": 6
+      "formation_place": 4
      },
      {
       "name": "Mats Lemmens",
       "number": "83",
       "position": "CD-R",
-      "formation_place": 5
+      "formation_place": 6
      },
      {
       "name": "Nathan Tjoe-A-On",
@@ -1062,38 +1068,32 @@
      {
       "name": "Tonny Vilhena",
       "number": "52",
-      "position": "AM",
+      "position": "CM-L",
       "formation_place": 10
-     },
-     {
-      "name": "Kasper Boogaard",
-      "number": "8",
-      "position": "LM",
-      "formation_place": 4
      },
      {
       "name": "Calvin Twigt",
       "number": "6",
-      "position": "RM",
+      "position": "CM-R",
       "formation_place": 8
+     },
+     {
+      "name": "Vito van Crooij",
+      "number": "32",
+      "position": "LM",
+      "formation_place": 11
+     },
+     {
+      "name": "Eser Gürbüz",
+      "number": "50",
+      "position": "RM",
+      "formation_place": 7
      },
      {
       "name": "Devin Haen",
       "number": "9",
       "position": "F",
       "formation_place": 9
-     },
-     {
-      "name": "Vito van Crooij",
-      "number": "32",
-      "position": "AM-L",
-      "formation_place": 11
-     },
-     {
-      "name": "Eser Gürbüz",
-      "number": "50",
-      "position": "AM-R",
-      "formation_place": 7
      }
     ],
     "subs": [

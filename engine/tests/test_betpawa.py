@@ -31,6 +31,23 @@ def test_parse_markets_maps_every_supported_market():
     }
 
 
+def test_parse_markets_reads_the_line_format_used_since_14_dec_2026():
+    def market(type_id, *rows):
+        return {"marketType": {"id": type_id}, "row": [
+            {"specifier": spec, "prices": [{"name": n, "odds": o, "suspended": False} for n, o in prices]}
+            for spec, prices in rows]}
+    assert parse_markets([
+        market("5000", ({"total": "0.5"}, [("Over", 1.03), ("Under", 13.7)]), ({"total": "2.5"}, [("Over", 1.6), ("Under", 2.4)]),
+               ({"total": "10"}, [("Over", 50.0)]), ({"total": "bad"}, [("Over", 9.0)])),
+        market("28000224", ({"number": "1"}, [("1", 1.7), ("2", 2.39)]), ({"number": "4"}, [("1", 5.0), ("2", 6.0)])),
+        market("4958", ({"total": "0.5"}, [("Over", 1.3)])), market("4976", ({"total": "0.5"}, [("Over", 1.2)])),
+        market("5006", ({"total": "0.5"}, [("Over", 1.16)])), market("4964", ({"total": "0.5"}, [("Over", 1.68)])),
+        market("92000", ({"from": "1", "to": "10"}, [("1", 5.5), ("X", 1.25), ("2", 8.0)]), ({"from": "1", "to": "5"}, [("X", 1.1)])),
+    ]) == {"over_0.5": 1.03, "over_2.5": 1.6, "under_2.5": 2.4, "home_first": 1.7, "away_first": 2.39, "first_goal_home": 1.7,
+           "first_goal_away": 2.39, "fh_over_0.5": 1.3, "sh_over_0.5": 1.2, "home_over_0.5": 1.16, "home_fh_over_0.5": 1.68,
+           "interval_10_home": 5.5, "interval_10_draw": 1.25, "interval_10_away": 8.0}
+
+
 def test_parse_markets_skips_suspended_and_empty_prices():
     market = _market("3743", [(None, [("1", 0.0), ("X", 3.2), ("2", 2.1)])])
     market["row"][0]["prices"][2]["suspended"] = True

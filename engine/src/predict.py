@@ -46,7 +46,7 @@ from .prices import clv_report, load_prices, log_prices, log_research_prices
 from .market_live import LIVE_LEAGUES, calibrate, league_rho, load_calibrators
 from .team_names import canonical_team
 from .new_league_config import NEW_LEAGUES
-from .football_only import load_history, espn_results, score_actuals
+from .football_only import load_history, espn_results, latest_scores, score_actuals
 
 FIXTURES_URL = "https://football-data.co.uk/fixtures.csv"
 TUNING_PATH = ENGINE_DIR / "reports" / "stage2_tuning.csv"
@@ -167,7 +167,7 @@ def add_betpawa_fixtures(fixtures: pd.DataFrame, prices: pd.DataFrame, now: pd.T
     wanted = prices[prices.market.isin(FALLBACK_MARKETS) & (prices.kickoff_utc > now)
                     & (prices.kickoff_utc <= now + pd.Timedelta(hours=FALLBACK_HOURS))]
     table = wanted.pivot_table(index=["home_team", "away_team", "kickoff_utc"], columns="market",
-                               values="betpawa_odds", aggfunc="last").dropna()
+                               values="betpawa_odds", aggfunc="last").reindex(columns=list(FALLBACK_MARKETS)).dropna()
     season = season_label(current_season_start(now.date()))
     have = set(zip(fixtures.home_team, fixtures.away_team))
     done = set(zip(played.loc[played.season == season, "home_team"], played.loc[played.season == season, "away_team"]))
@@ -938,6 +938,12 @@ def main() -> None:
             continue
         # Tables, form and head-to-head also include tonight's results (football-data lags days).
         combined = merge_results(h2h_history.get(code, fast[-1].iloc[0:0]), fast[-1])
+        if args.no_refresh and research_online(args.no_refresh):   # Understat outage: the cached results are old
+            try:
+                combined = merge_results(combined, latest_scores(code)).drop_duplicates(
+                    ["season", "home_team", "away_team"], keep="first")
+            except Exception as error:
+                print(f"Newer scores unavailable for {get_league(code).name} ({error}); table from cached results")
         h2h_history[code] = combined
         league_ctx = league_context(combined, current_season)
         context.update(league_ctx)

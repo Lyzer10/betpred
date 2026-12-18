@@ -1,5 +1,6 @@
 """Run-mode decisions and the final-slips notification (scripts/run_mode.py, scripts/notify.py)."""
 import importlib.util
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -13,7 +14,8 @@ def _load(name):
     return module
 
 
-run_mode, notify = _load("run_mode"), _load("notify")
+sys.path.insert(0, str(SCRIPTS))             # check_prices imports run_mode
+run_mode, notify, check_prices = _load("run_mode"), _load("notify"), _load("check_prices")
 SLIP = {"total_odds": 2.51, "win_probability": 0.48, "legs": [{}, {}, {}], "locked": False, "final": False}
 
 
@@ -125,3 +127,14 @@ def test_morning_flag_is_true_once_per_day():
                                               datetime(2026, 11, 16, 10, 5, tzinfo=timezone.utc))
     assert not run_mode.first_run_after_seven({"generated_at": "2026-11-15T15:05:00Z"},
                                               datetime(2026, 11, 16, 3, 50, tzinfo=timezone.utc))
+
+
+def test_run_fails_when_betpawa_prices_are_missing():
+    def published(*modes, kickoff="2026-10-25T14:00:00Z"):
+        return {"fixtures": [{"kickoff_utc": kickoff, "mode": m} for m in modes]}
+    now = _at("10:00")
+    assert check_prices.problem(published("fresh", "fresh", "fresh", "market"), now) is None
+    assert "0 of 4" in check_prices.problem(published("market", "market", "market", "blended"), now)
+    assert check_prices.problem(published("market", "market"), now) is None                        # too few to judge
+    assert check_prices.problem(published(*["market"] * 5, kickoff="2026-10-27T14:00:00Z"), now) is None  # too far ahead
+    assert check_prices.problem({"fixtures": []}, now) is None

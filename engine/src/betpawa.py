@@ -7,10 +7,12 @@ then one request per match, pausing between requests.
 Market ids and encodings were read from the site's own public API:
   3743      1X2 - FT                    1 / X / 2
   28000810  1X2 1UP - FT                1 = home 1Up, 2 = away 1Up
-  28000224  Goal (row handicap 4 = goal 1)  1 / 2 = team to score first
+  28000224  Goal (row line 1 = goal 1)  1 / 2 = team to score first
   3795      Both Teams To Score - FT    Yes / No
-  5000      Total Score Over/Under - FT row handicap = goal line x 4
+  5000      Total Score Over/Under - FT row line = goal line
   4693      Double Chance - FT          1X / X2 / 12
+Since 14 Dec 2026 a row's line is `specifier` ({"total": "2.5"}, {"number": "1"}); before that it was
+`handicap` = line x 4. `row_line` reads both.
 """
 from __future__ import annotations
 
@@ -44,6 +46,19 @@ RESEARCH_MARKETS = (
 )
 
 
+def row_line(row: dict) -> float | None:
+    """The goal line (or goal number) of a market row; None when the row has none or it is unreadable."""
+    specifier = row.get("specifier") or {}
+    try:
+        for name in ("total", "number"):
+            if specifier.get(name) is not None:
+                return float(specifier[name])
+        return None if row.get("handicap") is None else float(row["handicap"]) / 4
+    except (TypeError, ValueError):
+        print(f"Betpawa row with an unreadable line ({specifier or row.get('handicap')}); skipped")
+        return None
+
+
 def parse_markets(markets: list[dict]) -> dict[str, float]:
     """Map Betpawa markets onto the model's market keys; skip suspended or empty prices."""
     return parse_market_prices(markets)[0]
@@ -64,7 +79,7 @@ def parse_market_prices(markets: list[dict]) -> tuple[dict[str, float], dict[str
         type_id = market["marketType"]["id"]
         for row in market.get("row", []):
             prices = {p["name"]: p for p in row.get("prices", [])}
-            handicap = row.get("handicap")
+            line = row_line(row)
             if type_id == "3743":
                 for name, key in (("1", "home_win"), ("X", "draw"), ("2", "away_win")):
                     if name in prices:
@@ -73,7 +88,7 @@ def parse_market_prices(markets: list[dict]) -> tuple[dict[str, float], dict[str
                 for name, key in (("1", "home_1up"), ("2", "away_1up")):
                     if name in prices:
                         take(key, prices[name])
-            elif type_id == "28000224" and handicap is not None and float(handicap) == 4:
+            elif type_id == "28000224" and line == 1:
                 for name, key in (("1", "home_first"), ("2", "away_first"),
                                   ("1", "first_goal_home"), ("2", "first_goal_away")):
                     if name in prices:
@@ -109,16 +124,11 @@ def parse_market_prices(markets: list[dict]) -> tuple[dict[str, float], dict[str
                         "1096808": "away_win_both_halves",
                     }[type_id]
                     take(yes_key, prices["Yes"])
-            elif type_id == "28000173":
+            elif type_id == "28000173" or (type_id == "92000" and row.get("specifier") == {"from": "1", "to": "10"}):
                 for name, key in (("1", "interval_10_home"), ("X", "interval_10_draw"), ("2", "interval_10_away")):
                     if name in prices:
                         take(key, prices[name])
-            elif type_id in ("4964", "4961", "4982", "4979") and handicap is not None:
-                try:
-                    line = float(handicap) / 4
-                except (TypeError, ValueError):
-                    print(f"Research market {type_id}: invalid handicap; skipping row")
-                    continue
+            elif type_id in ("4964", "4961", "4982", "4979"):
                 if line == 0.5 and "Over" in prices:
                     prefix = {
                         "4964": "home_fh",
@@ -127,17 +137,11 @@ def parse_market_prices(markets: list[dict]) -> tuple[dict[str, float], dict[str
                         "4979": "away_sh",
                     }[type_id]
                     take(f"{prefix}_over_0.5", prices["Over"])
-            elif type_id in ("5006", "5003", "4958", "4976") and handicap is not None:
-                try:
-                    line = float(handicap) / 4
-                except (TypeError, ValueError):
-                    print(f"Research market {type_id}: invalid handicap; skipping row")
-                    continue
+            elif type_id in ("5006", "5003", "4958", "4976"):
                 if line in (0.5, 1.5) and "Over" in prices:
                     prefix = {"5006": "home", "5003": "away", "4958": "fh", "4976": "sh"}[type_id]
                     take(f"{prefix}_over_{line}", prices["Over"])
-            elif type_id == "5000" and handicap is not None:
-                line = float(handicap) / 4
+            elif type_id == "5000":
                 if line in (0.5, 1.5, 2.5, 3.5):
                     if "Over" in prices:
                         take(f"over_{line}", prices["Over"])

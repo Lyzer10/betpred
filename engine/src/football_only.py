@@ -60,6 +60,18 @@ def load_history(league, start=2014, end=None, refresh_current=False):
                                       "avg_odds_over25", "avg_odds_under25"])
 
 
+def latest_scores(league):
+    """This season's final scores straight from football-data, for tables, form and head-to-head only. Nothing is
+    cached: `build` must not see newer results than its Understat cache (it checks that the two match)."""
+    year, selected = current_season_start(), get_league(league)
+    raw = pd.read_csv(f"https://www.football-data.co.uk/mmz4281/{season_code(year)}/{selected.football_data_code}.csv",
+                      encoding="utf-8-sig").dropna(subset=["HomeTeam", "AwayTeam", "FTHG", "FTAG"])
+    return pd.DataFrame({"date": parse_match_dates(raw.Date), "season": season_label(year),
+                         "home_team": raw.HomeTeam.map(lambda name: canonical_team(name, league)),
+                         "away_team": raw.AwayTeam.map(lambda name: canonical_team(name, league)),
+                         "home_goals": raw.FTHG.astype(int), "away_goals": raw.FTAG.astype(int)})
+
+
 def parse_completed(response, league):
     rows = []
     for event in response.get("events", []):

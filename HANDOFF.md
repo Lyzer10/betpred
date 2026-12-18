@@ -73,6 +73,8 @@ Secrets (values are NOT here and are never needed in a chat):
 
 6. Mon 21 Dec: new method check (about 30 slips) and value watch. 7. Thu 31 Dec: simulation ends, full review.
 
+19 Dec: Betpawa format change fixed (PROJECT.md change log); no slips were built 14-19 Dec, so expect fewer on 21 Dec.
+
 ### Small open items
 - Serie B (I2): "Ascoli Calcio 1898" and "L.R. Vicenza" are missing from `engine/src/research_aliases.json`,
   so their research prices are skipped. Research only; add the aliases when convenient.

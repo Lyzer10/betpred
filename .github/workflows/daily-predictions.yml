@@ -141,3 +141,8 @@ jobs:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           PUSH_SUBSCRIPTION: ${{ secrets.PUSH_SUBSCRIPTION }}
         run: python scripts/notify.py --morning
+
+      # Last step: everything is already published; a red run emails the owner.
+      - name: Check that Betpawa's prices are complete
+        if: steps.decide.outputs.mode == 'full' || steps.decide.outputs.mode == 'final'
+        run: python scripts/check_prices.py

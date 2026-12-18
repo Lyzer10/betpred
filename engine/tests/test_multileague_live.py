@@ -221,9 +221,25 @@ def test_betpawa_fallback_adds_only_matches_football_data_lacks():
     have = pd.DataFrame({"home_team": ["Inter"], "away_team": ["Milan"], "date": [pd.Timestamp("2026-10-27")], "time": ["19:45"]})
     played = pd.DataFrame(columns=["season", "home_team", "away_team"])
     out = predict.add_betpawa_fixtures(have, prices, now, played, "SERIEA")
+    # Betpawa sends no over/under 2.5 at all (its format change of 14 Dec 2026): nothing added, no crash
+    no_totals = prices[~prices.market.isin(["over_2.5", "under_2.5"])]
+    assert len(predict.add_betpawa_fixtures(have, no_totals, now, played, "SERIEA")) == len(have)
     added = out[out.odds_source == "betpawa"]
     assert added[["home_team", "away_team"]].values.tolist() == [["Roma", "Cagliari"]]  # not Inter (has data), Lazio (too far), Genoa
     row = added.iloc[0]
     assert (row.odds_home, row.odds_draw, row.odds_away, row.odds_over25, row.odds_under25) == (1.34, 5.95, 9.04, 1.7, 2.1)
     assert row.time == "19:45" and row.season == "2026/27"                                 # 19:45 UTC = 19:45 London (GMT)
     assert out[out.home_team == "Inter"].odds_source.iloc[0] == "average"
+
+
+def test_latest_scores_fill_an_old_table_without_duplicates(monkeypatch):
+    from src import football_only
+    raw = pd.DataFrame({"Date": ["23/08/2026", "05/12/2026", "19/12/2026"], "HomeTeam": ["Paris SG", "Lyon", "Rennes"],
+                        "AwayTeam": ["Rennes", "Paris SG", "Lyon"], "FTHG": [2, 0, None], "FTAG": [2, 1, None]})
+    monkeypatch.setattr(football_only, "current_season_start", lambda: 2026)
+    monkeypatch.setattr(football_only.pd, "read_csv", lambda *a, **k: raw)
+    scores = football_only.latest_scores("LIGUE1")
+    assert len(scores) == 2                                                # the unplayed match is left out
+    cached = _results([("2026/27", "2026-08-23 18:45", "Paris SG", "Rennes", 2, 2)])
+    table = predict.league_context(predict.merge_results(cached, scores), "2026/27")
+    assert {team: (row["played"], row["points"]) for team, row in table.items()} == {"Paris SG": (2, 4), "Rennes": (1, 1), "Lyon": (1, 0)}

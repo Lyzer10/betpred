@@ -148,7 +148,13 @@ cd ..\web; npm ci; npm run dev                             # install exactly fro
 npm run build; npx vite preview --port 4173; npm run check:e2e   # browser checks, phone width
 ```
 
-## 5. Current status (2026-12-07)
+## 5. Current status (2026-12-19)
+
+- **Outage 14-19 Dec, fixed 19 Dec.** Betpawa changed its data format on 14 Dec between 07:00 and 13:00 EAT (see
+  the change log). No new slips were built from then until the fix; missed days are NOT filled in afterwards
+  (hindsight). The 14 Dec slips are the 07:00 previews, frozen at kick-off, not final ones. Live over/under,
+  first-goal, half and team-goal prices are missing for that period: a gap in the price logs, value watch and
+  research counts. The 21 Dec check-in will therefore have fewer than the planned 30 new-method slips.
 - **LIVE, owner decision 2026-12-07 (supersedes the two methods in section 4 for slips):** `predict.use_fresh_prices`.
   Chances = Betpawa's current 1X2 and over/under 2.5 without the margin (method N2). Matches without all five prices keep
   the older method on their match page and stay out of slips. Task 31 had missed its locked rule narrowly; task 33
@@ -1295,6 +1301,9 @@ outcomes for already published picks without changing any study decision below.
 | Keep preview unless final is >3% better (2026-10-29) | K - F +1.14 return points, 95% CI -1.86 to +4.03; lower bound failed the registered -1.00 threshold | rejected; current final selection kept (`src/final_churn_study.py`) |
 
 ## 8. Lessons and pitfalls (read before changing things)
+
+- A green run is not proof that slips exist: after 14 Dec 2026 runs stayed green for three days with no slips.
+  Check the published data (fixture `mode`, slips per day), not only the run's colour.
 - "Nothing to predict" is a normal day, not an error: every step after it (settlement, publishing) must
   still run (2026-10-27).
 - Cross-check derived data with an independent source before showing it (league tables vs ESPN standings
@@ -1332,6 +1341,15 @@ outcomes for already published picks without changing any study decision below.
 - Leftover folder `Desktop\FOOTBALL-main` is an old temporary worktree, safe to delete.
 
 ## Change log
+- 2026-12-19: FIX missing slips and failed runs. Betpawa replaced a market row's `handicap` (line x 4) with `specifier`
+  (`{"total": "2.5"}`, `{"number": "1"}`), so every bet type with a goal line vanished and no match had the five prices
+  the fresh method needs. `betpawa.row_line` reads both forms (36 events in nine leagues checked); the 10-minute market
+  moved from `28000173` to `92000` with `from 1 to 10`. From 17 Dec 18:00 to 18 Dec 17:00 EAT, 66+ runs also crashed in
+  `add_betpawa_fixtures` on the missing column; it now adds nothing instead. `scripts/check_prices.py` is the new last
+  step of full/final runs: red run when fewer than half of the next 24 hours' matches (at least 3) are in `fresh` mode.
+  FIX old tables: in the Understat outage (since 8 Nov) the main leagues' tables, form and head-to-head stood still at
+  1 Nov; they now take scores from football-data (`latest_scores`, display only, never settlement or chances).
+  Method unchanged. `betpawa_catalogue.py` (one-off study) still reads the old `handicap`.
 - 2026-12-07: Check-in reminders added: 21 Dec (new method, about 30 slips: do shown chances match results; value
   watch count) and 31 Dec (simulation ends).
 - 2026-12-07: LIVE (owner decision): fresh Betpawa method, Big dropped, Trial v2, value watch, old/new split in the

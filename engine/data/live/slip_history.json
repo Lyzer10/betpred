@@ -8308,11 +8308,11 @@
   {
     "round": "2026-12-20",
     "tier": "safe",
-    "generated_at": "2026-12-19T10:03:58.830583Z",
+    "generated_at": "2026-12-19T15:03:35.969092Z",
     "total_odds": 2.5,
-    "win_probability": 0.3887,
+    "win_probability": 0.39,
     "odds_source": "betpawa",
-    "expected_value": -0.0265,
+    "expected_value": -0.0233,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [],
@@ -8330,11 +8330,11 @@
         "away": "Ipswich",
         "market": "home_1up",
         "label": "Home 1Up",
-        "probability": 0.8209,
+        "probability": 0.8236,
         "estimated_odds": 1.15,
         "betpawa_odds": 1.21,
         "betpawa_price_id": "1613888059",
-        "fair_odds": 1.22,
+        "fair_odds": 1.21,
         "price_warning": false,
         "won": null
       },
@@ -8367,20 +8367,41 @@
   {
     "round": "2026-12-20",
     "tier": "medium",
-    "generated_at": "2026-12-19T10:03:58.830583Z",
+    "generated_at": "2026-12-19T15:03:35.969092Z",
     "total_odds": 3.52,
-    "win_probability": 0.2727,
+    "win_probability": 0.2762,
     "odds_source": "betpawa",
-    "expected_value": -0.0409,
+    "expected_value": -0.0283,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
         "min_correct": 2,
-        "probability": 0.8142
+        "probability": 0.8347
       }
     ],
     "legs": [
+      {
+        "date": "2026-12-20",
+        "time": "20:00",
+        "kickoff_utc": "2026-12-20T20:00:00Z",
+        "league": {
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
+        },
+        "home": "La Coruna",
+        "away": "Real Madrid",
+        "market": "away_1up",
+        "label": "Away 1Up",
+        "probability": 0.8695,
+        "estimated_odds": 1.09,
+        "betpawa_odds": 1.15,
+        "betpawa_price_id": "1614906361",
+        "fair_odds": 1.15,
+        "price_warning": false,
+        "won": null
+      },
       {
         "date": "2026-12-20",
         "time": "16:30",
@@ -8404,27 +8425,6 @@
       },
       {
         "date": "2026-12-20",
-        "time": "18:30",
-        "kickoff_utc": "2026-12-20T18:30:00Z",
-        "league": {
-          "code": "BUNDES",
-          "name": "Bundesliga",
-          "country": "Germany"
-        },
-        "home": "Schalke 04",
-        "away": "M'gladbach",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.8293,
-        "estimated_odds": 1.13,
-        "betpawa_odds": 1.19,
-        "betpawa_price_id": "1614907819",
-        "fair_odds": 1.21,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-20",
         "time": "13:30",
         "kickoff_utc": "2026-12-20T13:30:00Z",
         "league": {
@@ -8434,13 +8434,13 @@
         },
         "home": "Cambuur",
         "away": "Groningen",
-        "market": "away_win",
-        "label": "Away win",
-        "probability": 0.3819,
-        "estimated_odds": 2.43,
-        "betpawa_odds": 2.57,
-        "betpawa_price_id": "1615244086",
-        "fair_odds": 2.62,
+        "market": "home_win",
+        "label": "Home win",
+        "probability": 0.369,
+        "estimated_odds": 2.53,
+        "betpawa_odds": 2.66,
+        "betpawa_price_id": "1615244084",
+        "fair_odds": 2.71,
         "price_warning": false,
         "won": null
       }
@@ -8452,14 +8452,78 @@
   {
     "round": "2026-12-21",
     "tier": "safe",
-    "generated_at": "2026-12-19T10:03:58.830583Z",
-    "total_odds": 2.51,
-    "win_probability": 0.3789,
+    "generated_at": "2026-12-19T15:03:35.969092Z",
+    "total_odds": 2.53,
+    "win_probability": 0.379,
     "odds_source": "betpawa",
-    "expected_value": -0.0485,
+    "expected_value": -0.0395,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [],
+    "legs": [
+      {
+        "date": "2026-12-21",
+        "time": "20:00",
+        "kickoff_utc": "2026-12-21T20:00:00Z",
+        "league": {
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
+        },
+        "home": "Ath Bilbao",
+        "away": "Betis",
+        "market": "home_win",
+        "label": "Home win",
+        "probability": 0.4939,
+        "estimated_odds": 1.9,
+        "betpawa_odds": 1.98,
+        "betpawa_price_id": "1614876943",
+        "fair_odds": 2.02,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-21",
+        "time": "20:45",
+        "kickoff_utc": "2026-12-21T20:45:00Z",
+        "league": {
+          "code": "PRIMEIRA",
+          "name": "Primeira Liga",
+          "country": "Portugal"
+        },
+        "home": "Famalicao",
+        "away": "Porto",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.7673,
+        "estimated_odds": 1.21,
+        "betpawa_odds": 1.28,
+        "betpawa_price_id": "1620643186",
+        "fair_odds": 1.3,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "method": "fresh",
+    "final": false,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-21",
+    "tier": "medium",
+    "generated_at": "2026-12-19T15:03:35.969092Z",
+    "total_odds": 3.52,
+    "win_probability": 0.2638,
+    "odds_source": "betpawa",
+    "expected_value": -0.0711,
+    "kelly": 0.0,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 2,
+        "probability": 0.7477
+      }
+    ],
     "legs": [
       {
         "date": "2026-12-21",
@@ -8484,70 +8548,6 @@
       },
       {
         "date": "2026-12-21",
-        "time": "17:00",
-        "kickoff_utc": "2026-12-21T17:00:00Z",
-        "league": {
-          "code": "SUPERLIG",
-          "name": "Super Lig",
-          "country": "Turkey"
-        },
-        "home": "Trabzonspor",
-        "away": "Kocaelispor",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.8174,
-        "estimated_odds": 1.14,
-        "betpawa_odds": 1.19,
-        "betpawa_price_id": "1620666174",
-        "fair_odds": 1.22,
-        "price_warning": false,
-        "won": null
-      }
-    ],
-    "method": "fresh",
-    "final": false,
-    "status": "pending"
-  },
-  {
-    "round": "2026-12-21",
-    "tier": "medium",
-    "generated_at": "2026-12-19T10:03:58.830583Z",
-    "total_odds": 3.57,
-    "win_probability": 0.2582,
-    "odds_source": "betpawa",
-    "expected_value": -0.0784,
-    "kelly": 0.0,
-    "price_warning": false,
-    "flexi": [
-      {
-        "min_correct": 2,
-        "probability": 0.724
-      }
-    ],
-    "legs": [
-      {
-        "date": "2026-12-21",
-        "time": "20:00",
-        "kickoff_utc": "2026-12-21T20:00:00Z",
-        "league": {
-          "code": "LALIGA",
-          "name": "La Liga",
-          "country": "Spain"
-        },
-        "home": "Ath Bilbao",
-        "away": "Betis",
-        "market": "home_win",
-        "label": "Home win",
-        "probability": 0.4936,
-        "estimated_odds": 1.9,
-        "betpawa_odds": 1.98,
-        "betpawa_price_id": "1614876943",
-        "fair_odds": 2.03,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-21",
         "time": "20:45",
         "kickoff_utc": "2026-12-21T20:45:00Z",
         "league": {
@@ -8557,13 +8557,13 @@
         },
         "home": "Famalicao",
         "away": "Porto",
-        "market": "double_12",
-        "label": "Home or away",
-        "probability": 0.7973,
-        "estimated_odds": 1.19,
-        "betpawa_odds": 1.21,
-        "betpawa_price_id": "1620670249",
-        "fair_odds": 1.25,
+        "market": "double_x2",
+        "label": "Away or draw",
+        "probability": 0.8674,
+        "estimated_odds": 1.09,
+        "betpawa_odds": 1.12,
+        "betpawa_price_id": "1620670248",
+        "fair_odds": 1.15,
         "price_warning": false,
         "won": null
       },

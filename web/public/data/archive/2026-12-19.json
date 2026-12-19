@@ -2626,7 +2626,35 @@
      "fair_odds": 1.35,
      "betpawa_odds": 1.29
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     4,
+     1
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401874973"
+   }
   },
   {
    "league": {
@@ -2918,7 +2946,35 @@
      "fair_odds": 1.23,
      "betpawa_odds": 1.2
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     3,
+     2
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401884696"
+   }
   },
   {
    "league": {
@@ -3164,7 +3220,35 @@
      "fair_odds": 1.3,
      "betpawa_odds": 1.25
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     1,
+     1
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": true,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": true,
+     "double_x2": true,
+     "double_12": false
+    },
+    "source": "ESPN",
+    "event_id": "401884692"
+   }
   },
   {
    "league": {
@@ -3474,7 +3558,35 @@
      "fair_odds": 1.2,
      "betpawa_odds": 1.17
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     4,
+     1
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": false,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401884698"
+   }
   },
   {
    "league": {
@@ -3784,7 +3896,35 @@
      "fair_odds": 1.33,
      "betpawa_odds": 1.28
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     2,
+     2
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": true,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": false,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": true,
+     "double_12": false
+    },
+    "source": "ESPN",
+    "event_id": "401884695"
+   }
   },
   {
    "league": {
@@ -9961,8 +10101,12 @@
     "margin": null,
     "time": "14:30",
     "kickoff_utc": "2026-12-19T14:30:00Z",
-    "won": null,
-    "betpawa_price_id": "1614905328"
+    "won": false,
+    "betpawa_price_id": "1614905328",
+    "score": [
+     1,
+     1
+    ]
    },
    {
     "match_id": "BUNDES|2026-12-19|Leverkusen|Ein Frankfurt",
@@ -9985,8 +10129,12 @@
     "margin": null,
     "time": "14:30",
     "kickoff_utc": "2026-12-19T14:30:00Z",
-    "won": null,
-    "betpawa_price_id": "1614916448"
+    "won": true,
+    "betpawa_price_id": "1614916448",
+    "score": [
+     4,
+     1
+    ]
    },
    {
     "match_id": "BUNDES|2026-12-19|Mainz|FC Koln",
@@ -10009,8 +10157,12 @@
     "margin": null,
     "time": "14:30",
     "kickoff_utc": "2026-12-19T14:30:00Z",
-    "won": null,
-    "betpawa_price_id": "1614906957"
+    "won": true,
+    "betpawa_price_id": "1614906957",
+    "score": [
+     2,
+     2
+    ]
    },
    {
     "match_id": "BUNDES|2026-12-19|RB Leipzig|Dortmund",
@@ -10040,6 +10192,6 @@
   "method": "fresh",
   "final": true,
   "locked": true,
-  "status": "pending"
+  "status": "lost"
  }
 }

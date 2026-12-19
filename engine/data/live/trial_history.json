@@ -1549,8 +1549,12 @@
         "margin": null,
         "time": "14:30",
         "kickoff_utc": "2026-12-19T14:30:00Z",
-        "won": null,
-        "betpawa_price_id": "1614905328"
+        "won": false,
+        "betpawa_price_id": "1614905328",
+        "score": [
+          1,
+          1
+        ]
       },
       {
         "match_id": "BUNDES|2026-12-19|Leverkusen|Ein Frankfurt",
@@ -1573,8 +1577,12 @@
         "margin": null,
         "time": "14:30",
         "kickoff_utc": "2026-12-19T14:30:00Z",
-        "won": null,
-        "betpawa_price_id": "1614916448"
+        "won": true,
+        "betpawa_price_id": "1614916448",
+        "score": [
+          4,
+          1
+        ]
       },
       {
         "match_id": "BUNDES|2026-12-19|Mainz|FC Koln",
@@ -1597,8 +1605,12 @@
         "margin": null,
         "time": "14:30",
         "kickoff_utc": "2026-12-19T14:30:00Z",
-        "won": null,
-        "betpawa_price_id": "1614906957"
+        "won": true,
+        "betpawa_price_id": "1614906957",
+        "score": [
+          2,
+          2
+        ]
       },
       {
         "match_id": "BUNDES|2026-12-19|RB Leipzig|Dortmund",
@@ -1627,7 +1639,7 @@
     ],
     "method": "fresh",
     "final": true,
-    "status": "pending"
+    "status": "lost"
   },
   {
     "round": "2026-12-20",

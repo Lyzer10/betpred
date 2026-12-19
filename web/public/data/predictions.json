@@ -16327,8 +16327,12 @@
             "margin": null,
             "time": "14:30",
             "kickoff_utc": "2026-12-19T14:30:00Z",
-            "won": null,
-            "betpawa_price_id": "1614905328"
+            "won": false,
+            "betpawa_price_id": "1614905328",
+            "score": [
+              1,
+              1
+            ]
           },
           {
             "match_id": "BUNDES|2026-12-19|Leverkusen|Ein Frankfurt",
@@ -16351,8 +16355,12 @@
             "margin": null,
             "time": "14:30",
             "kickoff_utc": "2026-12-19T14:30:00Z",
-            "won": null,
-            "betpawa_price_id": "1614916448"
+            "won": true,
+            "betpawa_price_id": "1614916448",
+            "score": [
+              4,
+              1
+            ]
           },
           {
             "match_id": "BUNDES|2026-12-19|Mainz|FC Koln",
@@ -16375,8 +16383,12 @@
             "margin": null,
             "time": "14:30",
             "kickoff_utc": "2026-12-19T14:30:00Z",
-            "won": null,
-            "betpawa_price_id": "1614906957"
+            "won": true,
+            "betpawa_price_id": "1614906957",
+            "score": [
+              2,
+              2
+            ]
           },
           {
             "match_id": "BUNDES|2026-12-19|RB Leipzig|Dortmund",
@@ -16405,7 +16417,7 @@
         ],
         "method": "fresh",
         "final": true,
-        "status": "pending",
+        "status": "lost",
         "locked": true
       }
     },
@@ -25668,6 +25680,151 @@
         "double_1x": true,
         "double_x2": false,
         "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "score": [
+        4,
+        1
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": true,
+        "home_first": false,
+        "away_first": true,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Augsburg",
+      "away": "Paderborn",
+      "score": [
+        3,
+        2
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": true,
+        "home_first": false,
+        "away_first": true,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Elversberg",
+      "away": "Hamburg",
+      "score": [
+        1,
+        1
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": true,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": false,
+        "over_3.5": false,
+        "under_2.5": true,
+        "under_3.5": true,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": false,
+        "away_1up": true,
+        "home_first": false,
+        "away_first": true,
+        "double_1x": true,
+        "double_x2": true,
+        "double_12": false
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Leverkusen",
+      "away": "Ein Frankfurt",
+      "score": [
+        4,
+        1
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "Mainz",
+      "away": "FC Koln",
+      "score": [
+        2,
+        2
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": true,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": true,
+        "double_12": false
       }
     },
     {
@@ -62856,7 +63013,7 @@
     {
       "date": "2026-12-19",
       "fixtures": 29,
-      "settled": 4
+      "settled": 9
     },
     {
       "date": "2026-12-18",
@@ -64774,7 +64931,7 @@
     "balance": -3450,
     "staked": 78000,
     "returned": 59550,
-    "pending_stake": 5000,
+    "pending_stake": 4000,
     "methods": {
       "old": {
         "slips": 32,
@@ -64783,19 +64940,19 @@
         "profit": -20810
       },
       "new": {
-        "slips": 15,
+        "slips": 16,
         "won": 7,
-        "staked": 25000,
-        "profit": 7360
+        "staked": 26000,
+        "profit": 6360
       }
     },
-    "profit": -13450,
+    "profit": -14450,
     "tiers": {
       "trial": {
         "slips": 14,
         "won": 4,
-        "lost": 9,
-        "pending": 1,
+        "lost": 10,
+        "pending": 0,
         "staked": 14000,
         "returned": 12150.0,
         "profit": -1850
@@ -65210,7 +65367,7 @@
         "tier": "trial",
         "stake": 1000,
         "odds": 3.01,
-        "status": "pending",
+        "status": "lost",
         "returned": 0
       },
       {

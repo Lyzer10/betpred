@@ -16287,12 +16287,12 @@
               "betpawa_price_id": "1615273571",
               "fair_odds": 2.9,
               "price_warning": false,
-              "won": null
+              "won": false
             }
           ],
           "method": "fresh",
           "final": true,
-          "status": "pending",
+          "status": "lost",
           "locked": true
         }
       },
@@ -25273,12 +25273,12 @@
           "betpawa_price_id": "1615273571",
           "fair_odds": 2.9,
           "price_warning": false,
-          "won": null
+          "won": false
         }
       ],
       "method": "fresh",
       "final": true,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "round": "2026-12-20",
@@ -26176,6 +26176,35 @@
         "away_first": false,
         "double_1x": true,
         "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "home": "For Sittard",
+      "away": "Sparta Rotterdam",
+      "score": [
+        1,
+        2
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": false,
+        "away_win": true,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": false,
+        "under_2.5": false,
+        "under_3.5": true,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": true,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": false,
+        "double_x2": true,
         "double_12": true
       }
     },
@@ -63365,7 +63394,7 @@
     {
       "date": "2026-12-19",
       "fixtures": 29,
-      "settled": 21
+      "settled": 22
     },
     {
       "date": "2026-12-18",
@@ -65283,7 +65312,7 @@
     "balance": -3450,
     "staked": 78000,
     "returned": 59550,
-    "pending_stake": 1500,
+    "pending_stake": 0,
     "methods": {
       "old": {
         "slips": 32,
@@ -65292,13 +65321,13 @@
         "profit": -20810
       },
       "new": {
-        "slips": 17,
+        "slips": 18,
         "won": 7,
-        "staked": 28500,
-        "profit": 3860
+        "staked": 30000,
+        "profit": 2360
       }
     },
-    "profit": -16950,
+    "profit": -18450,
     "tiers": {
       "trial": {
         "slips": 14,
@@ -65321,8 +65350,8 @@
       "medium": {
         "slips": 14,
         "won": 3,
-        "lost": 10,
-        "pending": 1,
+        "lost": 11,
+        "pending": 0,
         "staked": 21000,
         "returned": 15825.0,
         "profit": -5175
@@ -65735,7 +65764,7 @@
         "tier": "medium",
         "stake": 1500,
         "odds": 3.53,
-        "status": "pending",
+        "status": "lost",
         "returned": 0
       }
     ]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T17:16:57.645505Z",
+ "generated_at": "2026-12-20T17:31:37.336755Z",
  "matches": [
   {
    "league": "EPL",
@@ -550,7 +550,7 @@
    "home": "Alaves",
    "away": "Elche",
    "home_lineup": {
-    "formation": "4-4-2",
+    "formation": "3-5-2",
     "starters": [
      {
       "name": "Adrián Rodríguez",
@@ -561,62 +561,62 @@
      {
       "name": "Nahuel Tenaglia",
       "number": "14",
-      "position": "D",
-      "formation_place": 5
-     },
-     {
-      "name": "Jonny",
-      "number": "17",
-      "position": "D",
-      "formation_place": 2
-     },
-     {
-      "name": "Ville Koski",
-      "number": "16",
-      "position": "D",
+      "position": "CD",
       "formation_place": 6
-     },
-     {
-      "name": "Abde Rebbach",
-      "number": "21",
-      "position": "D",
-      "formation_place": 3
-     },
-     {
-      "name": "Antonio Blanco",
-      "number": "8",
-      "position": "M",
-      "formation_place": 8
-     },
-     {
-      "name": "Ángel Pérez",
-      "number": "7",
-      "position": "M",
-      "formation_place": 7
-     },
-     {
-      "name": "Denis Suárez",
-      "number": "4",
-      "position": "M",
-      "formation_place": 11
      },
      {
       "name": "Pablo Ibáñez",
       "number": "19",
-      "position": "M",
-      "formation_place": 4
+      "position": "CD-L",
+      "formation_place": 7
      },
      {
-      "name": "Toni Martínez",
-      "number": "11",
-      "position": "F",
-      "formation_place": 10
+      "name": "Ville Koski",
+      "number": "16",
+      "position": "CD-R",
+      "formation_place": 5
+     },
+     {
+      "name": "Antonio Blanco",
+      "number": "8",
+      "position": "CM-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Ángel Pérez",
+      "number": "7",
+      "position": "CM-R",
+      "formation_place": 2
+     },
+     {
+      "name": "Denis Suárez",
+      "number": "4",
+      "position": "AM",
+      "formation_place": 8
+     },
+     {
+      "name": "Abde Rebbach",
+      "number": "21",
+      "position": "LM",
+      "formation_place": 3
+     },
+     {
+      "name": "Jonny",
+      "number": "17",
+      "position": "RM",
+      "formation_place": 4
      },
      {
       "name": "Lucas Boyé",
       "number": "15",
-      "position": "F",
+      "position": "CF-L",
       "formation_place": 9
+     },
+     {
+      "name": "Toni Martínez",
+      "number": "11",
+      "position": "CF-R",
+      "formation_place": 10
      }
     ],
     "subs": [
@@ -698,45 +698,45 @@
       "formation_place": 1
      },
      {
-      "name": "Víctor Chust",
-      "number": "23",
-      "position": "D",
-      "formation_place": 5
-     },
-     {
-      "name": "Buba Sangaré",
-      "number": "2",
-      "position": "D",
-      "formation_place": 2
-     },
-     {
       "name": "Pedro Bigas",
       "number": "6",
-      "position": "D",
+      "position": "CD-L",
       "formation_place": 6
+     },
+     {
+      "name": "Víctor Chust",
+      "number": "23",
+      "position": "CD-R",
+      "formation_place": 5
      },
      {
       "name": "Roy Revivo",
       "number": "3",
-      "position": "D",
+      "position": "LB",
       "formation_place": 3
      },
      {
-      "name": "Martim Neto",
-      "number": "16",
-      "position": "M",
-      "formation_place": 8
+      "name": "Buba Sangaré",
+      "number": "2",
+      "position": "RB",
+      "formation_place": 2
      },
      {
       "name": "Marc Aguado",
       "number": "8",
-      "position": "M",
+      "position": "CM",
       "formation_place": 4
+     },
+     {
+      "name": "Martim Neto",
+      "number": "16",
+      "position": "LM",
+      "formation_place": 8
      },
      {
       "name": "Javier Morcillo",
       "number": "47",
-      "position": "M",
+      "position": "RM",
       "formation_place": 7
      },
      {
@@ -746,16 +746,16 @@
       "formation_place": 9
      },
      {
-      "name": "José Antonio Morente",
-      "number": "20",
-      "position": "F",
-      "formation_place": 10
-     },
-     {
       "name": "Germán Valera",
       "number": "11",
-      "position": "F",
+      "position": "LF",
       "formation_place": 11
+     },
+     {
+      "name": "José Antonio Morente",
+      "number": "20",
+      "position": "RF",
+      "formation_place": 10
      }
     ],
     "subs": [
@@ -1453,266 +1453,6 @@
   },
   {
    "league": "BUNDES",
-   "home": "Freiburg",
-   "away": "Stuttgart",
-   "home_lineup": {
-    "formation": "4-2-3-1",
-    "starters": [
-     {
-      "name": "Mio Backhaus",
-      "number": "1",
-      "position": "G",
-      "formation_place": 1
-     },
-     {
-      "name": "Philipp Lienhart",
-      "number": "3",
-      "position": "CD-L",
-      "formation_place": 6
-     },
-     {
-      "name": "Matthias Ginter",
-      "number": "28",
-      "position": "CD-R",
-      "formation_place": 5
-     },
-     {
-      "name": "Philipp Treu",
-      "number": "29",
-      "position": "LB",
-      "formation_place": 3
-     },
-     {
-      "name": "Lukas Kübler",
-      "number": "17",
-      "position": "RB",
-      "formation_place": 2
-     },
-     {
-      "name": "Yuito Suzuki",
-      "number": "14",
-      "position": "AM",
-      "formation_place": 10
-     },
-     {
-      "name": "Yannick Engelhardt",
-      "number": "16",
-      "position": "LM",
-      "formation_place": 4
-     },
-     {
-      "name": "Maximilian Eggestein",
-      "number": "8",
-      "position": "RM",
-      "formation_place": 8
-     },
-     {
-      "name": "Lucas Höler",
-      "number": "9",
-      "position": "F",
-      "formation_place": 9
-     },
-     {
-      "name": "Vincenzo Grifo",
-      "number": "32",
-      "position": "AM-L",
-      "formation_place": 11
-     },
-     {
-      "name": "Niklas Beste",
-      "number": "19",
-      "position": "AM-R",
-      "formation_place": 7
-     }
-    ],
-    "subs": [
-     {
-      "name": "Max Rosenfelder",
-      "number": "37",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Christian Günter",
-      "number": "30",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Cyriaque Irié",
-      "number": "22",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Florian Müller",
-      "number": "21",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Igor Matanovic",
-      "number": "31",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Rihito Yamamoto",
-      "number": "20",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Berkay Yilmaz",
-      "number": "27",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Jordy Makengo",
-      "number": "33",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Keisuke Goto",
-      "number": "42",
-      "position": "SUB",
-      "formation_place": 0
-     }
-    ]
-   },
-   "away_lineup": {
-    "formation": "4-2-3-1",
-    "starters": [
-     {
-      "name": "Dennis Seimen",
-      "number": "41",
-      "position": "G",
-      "formation_place": 1
-     },
-     {
-      "name": "Luca Jaquez",
-      "number": "14",
-      "position": "CD-L",
-      "formation_place": 6
-     },
-     {
-      "name": "Finn Jeltsch",
-      "number": "29",
-      "position": "CD-R",
-      "formation_place": 5
-     },
-     {
-      "name": "Maximilian Mittelstädt",
-      "number": "7",
-      "position": "LB",
-      "formation_place": 3
-     },
-     {
-      "name": "Lorenz Assignon",
-      "number": "22",
-      "position": "RB",
-      "formation_place": 2
-     },
-     {
-      "name": "Bilal El Khannouss",
-      "number": "11",
-      "position": "AM",
-      "formation_place": 10
-     },
-     {
-      "name": "Angelo Stiller",
-      "number": "6",
-      "position": "LM",
-      "formation_place": 4
-     },
-     {
-      "name": "Atakan Karazor",
-      "number": "16",
-      "position": "RM",
-      "formation_place": 8
-     },
-     {
-      "name": "Ermedin Demirovic",
-      "number": "9",
-      "position": "F",
-      "formation_place": 9
-     },
-     {
-      "name": "Chris Führich",
-      "number": "10",
-      "position": "AM-L",
-      "formation_place": 11
-     },
-     {
-      "name": "Tiago Tomás",
-      "number": "8",
-      "position": "AM-R",
-      "formation_place": 7
-     }
-    ],
-    "subs": [
-     {
-      "name": "Josha Vagnoman",
-      "number": "4",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Leonidas Stergiou",
-      "number": "20",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Leo Sauer",
-      "number": "44",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Dzenan Pejcinovic",
-      "number": "17",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Jamie Leweling",
-      "number": "18",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Deniz Undav",
-      "number": "26",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Grischa Prömel",
-      "number": "21",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Dan-Axel Zagadou",
-      "number": "23",
-      "position": "SUB",
-      "formation_place": 0
-     },
-     {
-      "name": "Fabian Bredlow",
-      "number": "1",
-      "position": "SUB",
-      "formation_place": 0
-     }
-    ]
-   },
-   "kickoff_utc": "2026-12-20T14:30:00Z"
-  },
-  {
-   "league": "BUNDES",
    "home": "Union Berlin",
    "away": "Hoffenheim",
    "home_lineup": {
@@ -1843,7 +1583,7 @@
     ]
    },
    "away_lineup": {
-    "formation": "4-1-3-2",
+    "formation": "3-1-4-2",
     "starters": [
      {
       "name": "Oliver Baumann",
@@ -1861,43 +1601,43 @@
       "name": "Robin Hranác",
       "number": "2",
       "position": "CD-R",
-      "formation_place": 5
+      "formation_place": 4
      },
      {
       "name": "Leon Avdullahu",
       "number": "7",
       "position": "SW",
-      "formation_place": 4
+      "formation_place": 8
      },
      {
       "name": "Mats Rots",
       "number": "39",
       "position": "LB",
-      "formation_place": 3
+      "formation_place": 11
      },
      {
       "name": "Vladimír Coufal",
       "number": "34",
       "position": "RB",
-      "formation_place": 2
+      "formation_place": 5
      },
      {
       "name": "Bambasé Conté",
       "number": "20",
       "position": "CM",
-      "formation_place": 8
+      "formation_place": 7
      },
      {
       "name": "Adam Daghim",
       "number": "14",
       "position": "LM",
-      "formation_place": 11
+      "formation_place": 2
      },
      {
       "name": "Patrick Wimmer",
       "number": "8",
       "position": "RM",
-      "formation_place": 7
+      "formation_place": 3
      },
      {
       "name": "Fisnik Asllani",
@@ -2786,6 +2526,266 @@
     ]
    },
    "kickoff_utc": "2026-12-20T17:30:00Z"
+  },
+  {
+   "league": "JUPILER",
+   "home": "Westerlo",
+   "away": "Gent",
+   "home_lineup": {
+    "formation": "4-2-3-1",
+    "starters": [
+     {
+      "name": "Andreas Jungdal",
+      "number": "99",
+      "position": "G",
+      "formation_place": 1
+     },
+     {
+      "name": "Reno Munz",
+      "number": "6",
+      "position": "CD-L",
+      "formation_place": 6
+     },
+     {
+      "name": "Botond Balogh",
+      "number": "40",
+      "position": "CD-R",
+      "formation_place": 5
+     },
+     {
+      "name": "Fabio Ferraro",
+      "number": "88",
+      "position": "LB",
+      "formation_place": 3
+     },
+     {
+      "name": "Lucas Mbamba-Muanda",
+      "number": "23",
+      "position": "RB",
+      "formation_place": 2
+     },
+     {
+      "name": "Issai Sakamoto",
+      "number": "13",
+      "position": "AM",
+      "formation_place": 10
+     },
+     {
+      "name": "Ibrahima Fofana",
+      "number": "45",
+      "position": "LM",
+      "formation_place": 4
+     },
+     {
+      "name": "Dogucan Haspolat",
+      "number": "34",
+      "position": "RM",
+      "formation_place": 8
+     },
+     {
+      "name": "Norman Bassette",
+      "number": "9",
+      "position": "F",
+      "formation_place": 9
+     },
+     {
+      "name": "Shunsuke Saito",
+      "number": "7",
+      "position": "AM-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Cameron Congreve",
+      "number": "20",
+      "position": "AM-R",
+      "formation_place": 7
+     }
+    ],
+    "subs": [
+     {
+      "name": "Reda Laalaoui",
+      "number": "12",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Emmanuel Tsimba",
+      "number": "22",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Seiji Kimura",
+      "number": "5",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "David Nicolas Amegnaglo",
+      "number": "17",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Pape Diong",
+      "number": "26",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Bill Lathouwers",
+      "number": "1",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Nikola Storm",
+      "number": "10",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Cisse Sandra",
+      "number": "14",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Lasse Flö",
+      "number": "2",
+      "position": "SUB",
+      "formation_place": 0
+     }
+    ]
+   },
+   "away_lineup": {
+    "formation": "3-4-2-1",
+    "starters": [
+     {
+      "name": "Davy Roef",
+      "number": "33",
+      "position": "G",
+      "formation_place": 1
+     },
+     {
+      "name": "Matties Volckaert",
+      "number": "57",
+      "position": "CD",
+      "formation_place": 5
+     },
+     {
+      "name": "Mamadou Diallo",
+      "number": "56",
+      "position": "CD-L",
+      "formation_place": 4
+     },
+     {
+      "name": "Maksim Paskotši",
+      "number": "3",
+      "position": "CD-R",
+      "formation_place": 6
+     },
+     {
+      "name": "Mathias Delorge-Knieper",
+      "number": "17",
+      "position": "CM-L",
+      "formation_place": 8
+     },
+     {
+      "name": "Leo Da Silva Lopes",
+      "number": "22",
+      "position": "CM-R",
+      "formation_place": 7
+     },
+     {
+      "name": "Tiago Araújo",
+      "number": "20",
+      "position": "LM",
+      "formation_place": 3
+     },
+     {
+      "name": "Matisse Samoise",
+      "number": "18",
+      "position": "RM",
+      "formation_place": 2
+     },
+     {
+      "name": "Ibrahima Cisse",
+      "number": "75",
+      "position": "F",
+      "formation_place": 9
+     },
+     {
+      "name": "Momodou Sonko",
+      "number": "11",
+      "position": "CF-L",
+      "formation_place": 11
+     },
+     {
+      "name": "Aime Omgba",
+      "number": "10",
+      "position": "CF-R",
+      "formation_place": 10
+     }
+    ],
+    "subs": [
+     {
+      "name": "Preben Blondeel",
+      "number": "71",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Josué Yamir Vergara Ortega",
+      "number": "47",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Gilles De Meyer",
+      "number": "35",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Kjell Peersman",
+      "number": "30",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Max Dean",
+      "number": "21",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "El Hadji Seck",
+      "number": "59",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Abdul Ayinde",
+      "number": "39",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "Abdelkahar Kadri",
+      "number": "37",
+      "position": "SUB",
+      "formation_place": 0
+     },
+     {
+      "name": "László Bénes",
+      "number": "8",
+      "position": "SUB",
+      "formation_place": 0
+     }
+    ]
+   },
+   "kickoff_utc": "2026-12-20T18:15:00Z"
   },
   {
    "league": "PRIMEIRA",

@@ -6832,7 +6832,7 @@
               "betpawa_price_id": "1613888059",
               "fair_odds": 1.21,
               "price_warning": false,
-              "won": null
+              "won": true
             },
             {
               "date": "2026-12-20",
@@ -6936,12 +6936,12 @@
               "betpawa_price_id": "1614904824",
               "fair_odds": 2.58,
               "price_warning": false,
-              "won": null
+              "won": false
             }
           ],
           "method": "fresh",
           "final": true,
-          "status": "pending",
+          "status": "lost",
           "locked": true
         }
       },
@@ -15651,7 +15651,7 @@
           "betpawa_price_id": "1613888059",
           "fair_odds": 1.21,
           "price_warning": false,
-          "won": null
+          "won": true
         },
         {
           "date": "2026-12-20",
@@ -15757,12 +15757,12 @@
           "betpawa_price_id": "1614904824",
           "fair_odds": 2.58,
           "price_warning": false,
-          "won": null
+          "won": false
         }
       ],
       "method": "fresh",
       "final": true,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "round": "2026-12-21",
@@ -16131,6 +16131,151 @@
         "over_3.5": true,
         "under_2.5": false,
         "under_3.5": false,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": true,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": false,
+        "double_x2": true,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Brighton",
+      "away": "Ipswich",
+      "score": [
+        4,
+        0
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "score": [
+        2,
+        1
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": false,
+        "under_2.5": false,
+        "under_3.5": true,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "score": [
+        2,
+        2
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": true,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": false,
+        "away_1up": true,
+        "home_first": false,
+        "away_first": true,
+        "double_1x": true,
+        "double_x2": true,
+        "double_12": false
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Torino",
+      "away": "Cagliari",
+      "score": [
+        1,
+        0
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": false,
+        "over_2.5": false,
+        "over_3.5": false,
+        "under_2.5": true,
+        "under_3.5": true,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "home": "Venezia",
+      "away": "Monza",
+      "score": [
+        1,
+        2
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": false,
+        "away_win": true,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": false,
+        "under_2.5": false,
+        "under_3.5": true,
         "btts_yes": true,
         "btts_no": false,
         "home_1up": true,
@@ -53584,7 +53729,7 @@
     {
       "date": "2026-12-20",
       "fixtures": 32,
-      "settled": 8
+      "settled": 13
     },
     {
       "date": "2026-12-19",
@@ -55507,7 +55652,7 @@
     "balance": -8450,
     "staked": 83000,
     "returned": 59550,
-    "pending_stake": 2500,
+    "pending_stake": 1000,
     "methods": {
       "old": {
         "slips": 32,
@@ -55516,13 +55661,13 @@
         "profit": -20810
       },
       "new": {
-        "slips": 19,
+        "slips": 20,
         "won": 7,
-        "staked": 32500,
-        "profit": -140
+        "staked": 34000,
+        "profit": -1640
       }
     },
-    "profit": -20950,
+    "profit": -22450,
     "tiers": {
       "trial": {
         "slips": 15,
@@ -55545,8 +55690,8 @@
       "medium": {
         "slips": 15,
         "won": 3,
-        "lost": 11,
-        "pending": 1,
+        "lost": 12,
+        "pending": 0,
         "staked": 22500,
         "returned": 15825.0,
         "profit": -6675
@@ -55983,7 +56128,7 @@
         "tier": "medium",
         "stake": 1500,
         "odds": 3.52,
-        "status": "pending",
+        "status": "lost",
         "returned": 0
       }
     ]

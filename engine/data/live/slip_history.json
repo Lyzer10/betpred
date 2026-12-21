@@ -8452,14 +8452,78 @@
   {
     "round": "2026-12-21",
     "tier": "safe",
-    "generated_at": "2026-12-21T15:03:12.507656Z",
-    "total_odds": 2.51,
-    "win_probability": 0.3852,
+    "generated_at": "2026-12-21T16:18:14.402631Z",
+    "total_odds": 2.53,
+    "win_probability": 0.3742,
     "odds_source": "betpawa",
-    "expected_value": -0.0314,
+    "expected_value": -0.0551,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [],
+    "legs": [
+      {
+        "date": "2026-12-21",
+        "time": "20:00",
+        "kickoff_utc": "2026-12-21T20:00:00Z",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Chelsea",
+        "away": "Aston Villa",
+        "market": "home_win",
+        "label": "Home win",
+        "probability": 0.4581,
+        "estimated_odds": 1.96,
+        "betpawa_odds": 2.14,
+        "betpawa_price_id": "1613887379",
+        "fair_odds": 2.18,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-21",
+        "time": "20:45",
+        "kickoff_utc": "2026-12-21T20:45:00Z",
+        "league": {
+          "code": "PRIMEIRA",
+          "name": "Primeira Liga",
+          "country": "Portugal"
+        },
+        "home": "Famalicao",
+        "away": "Porto",
+        "market": "double_12",
+        "label": "Home or away",
+        "probability": 0.8168,
+        "estimated_odds": 1.19,
+        "betpawa_odds": 1.18,
+        "betpawa_price_id": "1620670249",
+        "fair_odds": 1.22,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "method": "fresh",
+    "final": true,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-21",
+    "tier": "medium",
+    "generated_at": "2026-12-21T16:18:14.402631Z",
+    "total_odds": 3.52,
+    "win_probability": 0.266,
+    "odds_source": "betpawa",
+    "expected_value": -0.0641,
+    "kelly": 0.0,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 2,
+        "probability": 0.7453
+      }
+    ],
     "legs": [
       {
         "date": "2026-12-21",
@@ -8493,114 +8557,50 @@
         },
         "home": "Famalicao",
         "away": "Porto",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.7775,
-        "estimated_odds": 1.21,
-        "betpawa_odds": 1.27,
-        "betpawa_price_id": "1620643186",
-        "fair_odds": 1.29,
+        "market": "double_x2",
+        "label": "Away or draw",
+        "probability": 0.8934,
+        "estimated_odds": 1.09,
+        "betpawa_odds": 1.09,
+        "betpawa_price_id": "1620670248",
+        "fair_odds": 1.12,
         "price_warning": false,
         "won": null
-      }
-    ],
-    "method": "fresh",
-    "final": false,
-    "status": "pending"
-  },
-  {
-    "round": "2026-12-21",
-    "tier": "medium",
-    "generated_at": "2026-12-21T15:03:12.507656Z",
-    "total_odds": 3.51,
-    "win_probability": 0.2657,
-    "odds_source": "betpawa",
-    "expected_value": -0.0664,
-    "kelly": 0.0,
-    "price_warning": false,
-    "flexi": [
-      {
-        "min_correct": 2,
-        "probability": 0.748
-      }
-    ],
-    "legs": [
+      },
       {
         "date": "2026-12-21",
-        "time": "20:00",
-        "kickoff_utc": "2026-12-21T20:00:00Z",
+        "time": "17:00",
+        "kickoff_utc": "2026-12-21T17:00:00Z",
         "league": {
-          "code": "EPL",
-          "name": "Premier League",
-          "country": "England"
+          "code": "SUPERLIG",
+          "name": "Super Lig",
+          "country": "Turkey"
         },
-        "home": "Chelsea",
-        "away": "Aston Villa",
+        "home": "Trabzonspor",
+        "away": "Kocaelispor",
         "market": "home_win",
         "label": "Home win",
-        "probability": 0.4581,
-        "estimated_odds": 1.96,
-        "betpawa_odds": 2.14,
-        "betpawa_price_id": "1613887379",
-        "fair_odds": 2.18,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-21",
-        "time": "20:00",
-        "kickoff_utc": "2026-12-21T20:00:00Z",
-        "league": {
-          "code": "LALIGA",
-          "name": "La Liga",
-          "country": "Spain"
-        },
-        "home": "Ath Bilbao",
-        "away": "Betis",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.8166,
-        "estimated_odds": 1.18,
-        "betpawa_odds": 1.19,
-        "betpawa_price_id": "1614876971",
-        "fair_odds": 1.22,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-21",
-        "time": "20:45",
-        "kickoff_utc": "2026-12-21T20:45:00Z",
-        "league": {
-          "code": "PRIMEIRA",
-          "name": "Primeira Liga",
-          "country": "Portugal"
-        },
-        "home": "Famalicao",
-        "away": "Porto",
-        "market": "away_win",
-        "label": "Away win",
-        "probability": 0.7102,
-        "estimated_odds": 1.44,
-        "betpawa_odds": 1.38,
-        "betpawa_price_id": "1620670234",
-        "fair_odds": 1.41,
+        "probability": 0.6011,
+        "estimated_odds": 1.46,
+        "betpawa_odds": 1.63,
+        "betpawa_price_id": "1620637893",
+        "fair_odds": 1.66,
         "price_warning": false,
         "won": null
       }
     ],
     "method": "fresh",
-    "final": false,
+    "final": true,
     "status": "pending"
   },
   {
     "round": "2026-12-22",
     "tier": "safe",
-    "generated_at": "2026-12-21T15:03:12.507656Z",
-    "total_odds": 2.86,
-    "win_probability": 0.3007,
+    "generated_at": "2026-12-21T16:18:14.402631Z",
+    "total_odds": 2.84,
+    "win_probability": 0.3017,
     "odds_source": "betpawa",
-    "expected_value": -0.1395,
+    "expected_value": -0.1447,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [],
@@ -8639,9 +8639,9 @@
         "away": "Estoril",
         "market": "double_1x",
         "label": "Home or draw",
-        "probability": 0.924,
+        "probability": 0.9271,
         "estimated_odds": 1.01,
-        "betpawa_odds": 1.06,
+        "betpawa_odds": 1.05,
         "betpawa_price_id": "1620670268",
         "fair_odds": 1.08,
         "price_warning": false,

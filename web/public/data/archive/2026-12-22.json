@@ -1,0 +1,622 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-21T04:03:43.720148Z",
+ "fixtures": [
+  {
+   "league": {
+    "code": "PRIMEIRA",
+    "name": "Primeira Liga",
+    "country": "Portugal"
+   },
+   "mode": "fresh",
+   "date": "2026-12-22",
+   "time": "18:45",
+   "kickoff_utc": "2026-12-22T18:45:00Z",
+   "home": "Sp Braga",
+   "away": "Academico Viseu",
+   "context": {
+    "home": {
+     "position": 7,
+     "teams": 18,
+     "played": 14,
+     "won": 6,
+     "drawn": 3,
+     "lost": 5,
+     "points": 21,
+     "gd": 2,
+     "gf": 19,
+     "ga": 17,
+     "form": [
+      "W",
+      "W",
+      "D",
+      "W",
+      "L"
+     ]
+    },
+    "away": {
+     "position": 8,
+     "teams": 18,
+     "played": 14,
+     "won": 6,
+     "drawn": 3,
+     "lost": 5,
+     "points": 21,
+     "gd": -1,
+     "gf": 18,
+     "ga": 19,
+     "form": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "D"
+     ]
+    }
+   },
+   "odds_source": "betpawa",
+   "head_to_head": null,
+   "best_pick": {
+    "market": "double_12",
+    "label": "Home or away",
+    "probability": 0.804,
+    "odds": 1.2,
+    "odds_source": "betpawa"
+   },
+   "day": "2026-12-22",
+   "expected_goals": [
+    2.12,
+    0.8
+   ],
+   "top_scorelines": [
+    {
+     "score": "2-0",
+     "probability": 0.12139401043397126
+    },
+    {
+     "score": "1-0",
+     "probability": 0.10958708865681528
+    },
+    {
+     "score": "2-1",
+     "probability": 0.09692632248017584
+    }
+   ],
+   "has_market_odds": true,
+   "markets": [
+    {
+     "market": "home_win",
+     "label": "Home win",
+     "probability": 0.6746,
+     "model_probability": 0.7381,
+     "market_probability": 0.6746,
+     "fair_odds": 1.48,
+     "betpawa_odds": 1.45
+    },
+    {
+     "market": "draw",
+     "label": "Draw",
+     "probability": 0.196,
+     "model_probability": 0.196,
+     "market_probability": 0.196,
+     "fair_odds": 5.1,
+     "betpawa_odds": 4.99
+    },
+    {
+     "market": "away_win",
+     "label": "Away win",
+     "probability": 0.1294,
+     "model_probability": 0.0976,
+     "market_probability": 0.1294,
+     "fair_odds": 7.73,
+     "betpawa_odds": 7.56
+    },
+    {
+     "market": "over_0.5",
+     "label": "Over 0.5 goals",
+     "probability": 0.941,
+     "model_probability": 0.9619,
+     "market_probability": 0.941,
+     "fair_odds": 1.06,
+     "betpawa_odds": 1.04
+    },
+    {
+     "market": "over_1.5",
+     "label": "Over 1.5 goals",
+     "probability": 0.7932,
+     "model_probability": 0.7929,
+     "market_probability": 0.7932,
+     "fair_odds": 1.26,
+     "betpawa_odds": 1.24
+    },
+    {
+     "market": "over_2.5",
+     "label": "Over 2.5 goals",
+     "probability": 0.5564,
+     "model_probability": 0.5738,
+     "market_probability": 0.5564,
+     "fair_odds": 1.8,
+     "betpawa_odds": 1.73
+    },
+    {
+     "market": "over_3.5",
+     "label": "Over 3.5 goals",
+     "probability": 0.3344,
+     "model_probability": 0.3344,
+     "market_probability": 0.3344,
+     "fair_odds": 2.99,
+     "betpawa_odds": 2.8
+    },
+    {
+     "market": "under_2.5",
+     "label": "Under 2.5 goals",
+     "probability": 0.4436,
+     "model_probability": 0.4436,
+     "market_probability": 0.4436,
+     "fair_odds": 2.25,
+     "betpawa_odds": 2.17
+    },
+    {
+     "market": "under_3.5",
+     "label": "Under 3.5 goals",
+     "probability": 0.6656,
+     "model_probability": 0.6656,
+     "market_probability": 0.6656,
+     "fair_odds": 1.5,
+     "betpawa_odds": 1.46
+    },
+    {
+     "market": "btts_yes",
+     "label": "Both teams score",
+     "probability": 0.4889,
+     "model_probability": 0.4889,
+     "market_probability": 0.4889,
+     "fair_odds": 2.05,
+     "betpawa_odds": 1.97
+    },
+    {
+     "market": "btts_no",
+     "label": "Both teams score: No",
+     "probability": 0.5111,
+     "model_probability": 0.5111,
+     "market_probability": 0.5111,
+     "fair_odds": 1.96,
+     "betpawa_odds": 1.85
+    },
+    {
+     "market": "home_1up",
+     "label": "Home 1Up",
+     "probability": 0.7759,
+     "model_probability": 0.7759,
+     "market_probability": 0.7759,
+     "fair_odds": 1.29,
+     "betpawa_odds": 1.27
+    },
+    {
+     "market": "away_1up",
+     "label": "Away 1Up",
+     "probability": 0.2908,
+     "model_probability": 0.2908,
+     "market_probability": 0.2908,
+     "fair_odds": 3.44,
+     "betpawa_odds": 2.99
+    },
+    {
+     "market": "home_first",
+     "label": "Home scores first",
+     "probability": 0.6846,
+     "model_probability": 0.6846,
+     "market_probability": 0.6846,
+     "fair_odds": 1.46,
+     "betpawa_odds": 1.4
+    },
+    {
+     "market": "away_first",
+     "label": "Away scores first",
+     "probability": 0.2564,
+     "model_probability": 0.2564,
+     "market_probability": 0.2564,
+     "fair_odds": 3.9,
+     "betpawa_odds": 3.55
+    },
+    {
+     "market": "double_1x",
+     "label": "Home or draw",
+     "probability": 0.8706,
+     "model_probability": 0.9024,
+     "market_probability": 0.8706,
+     "fair_odds": 1.15,
+     "betpawa_odds": 1.12
+    },
+    {
+     "market": "double_x2",
+     "label": "Away or draw",
+     "probability": 0.3254,
+     "model_probability": 0.2619,
+     "market_probability": 0.3254,
+     "fair_odds": 3.07,
+     "betpawa_odds": 2.7
+    },
+    {
+     "market": "double_12",
+     "label": "Home or away",
+     "probability": 0.804,
+     "model_probability": 0.8443,
+     "market_probability": 0.804,
+     "fair_odds": 1.24,
+     "betpawa_odds": 1.2
+    }
+   ]
+  },
+  {
+   "league": {
+    "code": "PRIMEIRA",
+    "name": "Primeira Liga",
+    "country": "Portugal"
+   },
+   "mode": "fresh",
+   "date": "2026-12-22",
+   "time": "20:45",
+   "kickoff_utc": "2026-12-22T20:45:00Z",
+   "home": "Sp Lisbon",
+   "away": "Estoril",
+   "context": {
+    "home": {
+     "position": 3,
+     "teams": 18,
+     "played": 14,
+     "won": 9,
+     "drawn": 3,
+     "lost": 2,
+     "points": 30,
+     "gd": 16,
+     "gf": 31,
+     "ga": 15,
+     "form": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ]
+    },
+    "away": {
+     "position": 18,
+     "teams": 18,
+     "played": 13,
+     "won": 1,
+     "drawn": 3,
+     "lost": 9,
+     "points": 6,
+     "gd": -15,
+     "gf": 8,
+     "ga": 23,
+     "form": [
+      "L",
+      "L",
+      "L",
+      "D",
+      "W"
+     ]
+    }
+   },
+   "odds_source": "betpawa",
+   "head_to_head": {
+    "meetings": [
+     {
+      "date": "2026-02-27",
+      "home": "Sp Lisbon",
+      "away": "Estoril",
+      "score": [
+       3,
+       0
+      ]
+     },
+     {
+      "date": "2025-09-27",
+      "home": "Estoril",
+      "away": "Sp Lisbon",
+      "score": [
+       0,
+       1
+      ]
+     },
+     {
+      "date": "2025-03-03",
+      "home": "Sp Lisbon",
+      "away": "Estoril",
+      "score": [
+       3,
+       1
+      ]
+     },
+     {
+      "date": "2024-09-27",
+      "home": "Estoril",
+      "away": "Sp Lisbon",
+      "score": [
+       0,
+       3
+      ]
+     },
+     {
+      "date": "2024-05-11",
+      "home": "Estoril",
+      "away": "Sp Lisbon",
+      "score": [
+       0,
+       1
+      ]
+     },
+     {
+      "date": "2024-01-05",
+      "home": "Sp Lisbon",
+      "away": "Estoril",
+      "score": [
+       5,
+       1
+      ]
+     }
+    ],
+    "home_wins": 6,
+    "draws": 0,
+    "away_wins": 0,
+    "avg_goals": 3.0,
+    "over_2_5": 4,
+    "btts": 2,
+    "since": "2014/15"
+   },
+   "best_pick": {
+    "market": "over_2.5",
+    "label": "Over 2.5 goals",
+    "probability": 0.6967,
+    "odds": 1.38,
+    "odds_source": "betpawa"
+   },
+   "day": "2026-12-22",
+   "expected_goals": [
+    2.88,
+    0.73
+   ],
+   "top_scorelines": [
+    {
+     "score": "2-0",
+     "probability": 0.11229129600942951
+    },
+    {
+     "score": "3-0",
+     "probability": 0.10774529822501795
+    },
+    {
+     "score": "2-1",
+     "probability": 0.08194374468768935
+    }
+   ],
+   "has_market_odds": true,
+   "markets": [
+    {
+     "market": "home_win",
+     "label": "Home win",
+     "probability": 0.8088,
+     "model_probability": 0.8738,
+     "market_probability": 0.8088,
+     "fair_odds": 1.24,
+     "betpawa_odds": 1.21
+    },
+    {
+     "market": "draw",
+     "label": "Draw",
+     "probability": 0.1183,
+     "model_probability": 0.1183,
+     "market_probability": 0.1183,
+     "fair_odds": 8.45,
+     "betpawa_odds": 8.27
+    },
+    {
+     "market": "away_win",
+     "label": "Away win",
+     "probability": 0.0728,
+     "model_probability": 0.0468,
+     "market_probability": 0.0728,
+     "fair_odds": 13.73,
+     "betpawa_odds": 13.44
+    },
+    {
+     "market": "over_0.5",
+     "label": "Over 0.5 goals",
+     "probability": 0.9698,
+     "model_probability": 0.9876,
+     "market_probability": 0.9698,
+     "fair_odds": 1.03,
+     "betpawa_odds": 1.01
+    },
+    {
+     "market": "over_1.5",
+     "label": "Over 1.5 goals",
+     "probability": 0.8782,
+     "model_probability": 0.8849,
+     "market_probability": 0.8782,
+     "fair_odds": 1.14,
+     "betpawa_odds": 1.12
+    },
+    {
+     "market": "over_2.5",
+     "label": "Over 2.5 goals",
+     "probability": 0.6967,
+     "model_probability": 0.7262,
+     "market_probability": 0.6967,
+     "fair_odds": 1.44,
+     "betpawa_odds": 1.38
+    },
+    {
+     "market": "over_3.5",
+     "label": "Over 3.5 goals",
+     "probability": 0.4864,
+     "model_probability": 0.4864,
+     "market_probability": 0.4864,
+     "fair_odds": 2.06,
+     "betpawa_odds": 1.95
+    },
+    {
+     "market": "under_2.5",
+     "label": "Under 2.5 goals",
+     "probability": 0.3033,
+     "model_probability": 0.3033,
+     "market_probability": 0.3033,
+     "fair_odds": 3.3,
+     "betpawa_odds": 3.17
+    },
+    {
+     "market": "under_3.5",
+     "label": "Under 3.5 goals",
+     "probability": 0.5136,
+     "model_probability": 0.5136,
+     "market_probability": 0.5136,
+     "fair_odds": 1.95,
+     "betpawa_odds": 1.9
+    },
+    {
+     "market": "btts_yes",
+     "label": "Both teams score",
+     "probability": 0.4919,
+     "model_probability": 0.4919,
+     "market_probability": 0.4919,
+     "fair_odds": 2.03,
+     "betpawa_odds": 1.93
+    },
+    {
+     "market": "btts_no",
+     "label": "Both teams score: No",
+     "probability": 0.5081,
+     "model_probability": 0.5081,
+     "market_probability": 0.5081,
+     "fair_odds": 1.97,
+     "betpawa_odds": 1.88
+    },
+    {
+     "market": "home_1up",
+     "label": "Home 1Up",
+     "probability": 0.8781,
+     "model_probability": 0.8781,
+     "market_probability": 0.8781,
+     "fair_odds": 1.14,
+     "betpawa_odds": 1.14
+    },
+    {
+     "market": "away_1up",
+     "label": "Away 1Up",
+     "probability": 0.2215,
+     "model_probability": 0.2215,
+     "market_probability": 0.2215,
+     "fair_odds": 4.51,
+     "betpawa_odds": 3.74
+    },
+    {
+     "market": "home_first",
+     "label": "Home scores first",
+     "probability": 0.7746,
+     "model_probability": 0.7746,
+     "market_probability": 0.7746,
+     "fair_odds": 1.29,
+     "betpawa_odds": 1.25
+    },
+    {
+     "market": "away_first",
+     "label": "Away scores first",
+     "probability": 0.1952,
+     "model_probability": 0.1952,
+     "market_probability": 0.1952,
+     "fair_odds": 5.12,
+     "betpawa_odds": 4.42
+    },
+    {
+     "market": "double_1x",
+     "label": "Home or draw",
+     "probability": 0.9272,
+     "model_probability": 0.9532,
+     "market_probability": 0.9272,
+     "fair_odds": 1.08,
+     "betpawa_odds": 1.05
+    },
+    {
+     "market": "double_x2",
+     "label": "Away or draw",
+     "probability": 0.1912,
+     "model_probability": 0.1262,
+     "market_probability": 0.1912,
+     "fair_odds": 5.23,
+     "betpawa_odds": 4.17
+    },
+    {
+     "market": "double_12",
+     "label": "Home or away",
+     "probability": 0.8817,
+     "model_probability": 0.9349,
+     "market_probability": 0.8817,
+     "fair_odds": 1.13,
+     "betpawa_odds": 1.1
+    }
+   ]
+  }
+ ],
+ "slips": {
+  "safe": {
+   "total_odds": 2.84,
+   "win_probability": 0.3017,
+   "odds_source": "betpawa",
+   "expected_value": -0.1446,
+   "kelly": 0.0,
+   "price_warning": false,
+   "flexi": [],
+   "legs": [
+    {
+     "date": "2026-12-22",
+     "time": "18:45",
+     "kickoff_utc": "2026-12-22T18:45:00Z",
+     "league": {
+      "code": "PRIMEIRA",
+      "name": "Primeira Liga",
+      "country": "Portugal"
+     },
+     "home": "Sp Braga",
+     "away": "Academico Viseu",
+     "market": "double_x2",
+     "label": "Away or draw",
+     "probability": 0.3254,
+     "estimated_odds": 2.87,
+     "betpawa_odds": 2.7,
+     "betpawa_price_id": "1620641310",
+     "fair_odds": 3.07,
+     "price_warning": false,
+     "won": null
+    },
+    {
+     "date": "2026-12-22",
+     "time": "20:45",
+     "kickoff_utc": "2026-12-22T20:45:00Z",
+     "league": {
+      "code": "PRIMEIRA",
+      "name": "Primeira Liga",
+      "country": "Portugal"
+     },
+     "home": "Sp Lisbon",
+     "away": "Estoril",
+     "market": "double_1x",
+     "label": "Home or draw",
+     "probability": 0.9272,
+     "estimated_odds": 1.01,
+     "betpawa_odds": 1.05,
+     "betpawa_price_id": "1620670268",
+     "fair_odds": 1.08,
+     "price_warning": false,
+     "won": null
+    }
+   ],
+   "method": "fresh",
+   "locked": false,
+   "final": false,
+   "booking_code": "UIPAMNL",
+   "status": "pending"
+  }
+ }
+}

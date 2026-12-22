@@ -1341,6 +1341,10 @@ outcomes for already published picks without changing any study decision below.
 - Leftover folder `Desktop\FOOTBALL-main` is an old temporary worktree, safe to delete.
 
 ## Change log
+- 2026-12-22: CHECK-IN (new method, 24 settled slips 7-21 Dec): 9 won vs 7.9 expected; 68 legs 50 vs 47.9: chances
+  honest. Profit -1,540 (old method -20,810 on 32). home_win legs 3 of 13 vs 5.8 expected (z -1.57, not significant;
+  task 31 showed 44.0% said vs 44.3% won on 445): NO change; re-test on 31 Dec with all data. Runs since the 19 Dec fix:
+  238 of 238 green. Simulation balance -7,350. Report for the owner: Downloads/BetPredz_progress_2026-12-22.md.
 - 2026-12-19: FIX missing slips and failed runs. Betpawa replaced a market row's `handicap` (line x 4) with `specifier`
   (`{"total": "2.5"}`, `{"number": "1"}`), so every bet type with a goal line vanished and no match had the five prices
   the fresh method needs. `betpawa.row_line` reads both forms (36 events in nine leagues checked); the 10-minute market

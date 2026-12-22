@@ -1341,6 +1341,13 @@ outcomes for already published picks without changing any study decision below.
 - Leftover folder `Desktop\FOOTBALL-main` is an old temporary worktree, safe to delete.
 
 ## Change log
+- 2026-12-22: STUDY owner's Solid/Value design (history, same data as the filter study). Solid 2.20-3.20, 2-3 legs,
+  every leg >= 55%, at most one < 60%, pure wins >= 62%; Value 3.30-5.50, 2-4 legs, >= 55%, pure wins >= 62%.
+  Solid: published 84% of days, won 45.9% (said 42.4%), margin 5.7%, actual +1.9% vs current Safe -1.8% (matched gain
+  +4.6 points, -4.9 to +13.3). Value: 71% of days, won 30.5% (said 27.4%), margin 8.9%, actual +1.6% vs Medium -4.3%
+  (+2.4, -11.2 to +15.2). Expected return at price is worse (-0.9 / -2.4 points, certain), so the gain rests on strong
+  legs beating their price (favourite-longshot pattern, also seen in the correction test): consistent, not proven.
+  Rule "model chance above Betpawa's implied chance" is impossible under the fresh method (chance = price minus margin).
 - 2026-12-22: STUDY slip filters (owner question; history 2019/20-2026/27, 12,800 matches, 1,337 days, fair = closing
   price without margin, Betpawa-like cost per bet type). Pure home wins at 35-55% are honest every season (44.3-44.8%
   said, 41.8-46.4% won). Blocking pure wins below 50/52/55%: expected return -0.4/-0.6/-0.8 points (certain, more

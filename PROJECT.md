@@ -1341,6 +1341,14 @@ outcomes for already published picks without changing any study decision below.
 - Leftover folder `Desktop\FOOTBALL-main` is an old temporary worktree, safe to delete.
 
 ## Change log
+- 2026-12-22: STUDY slip filters (owner question; history 2019/20-2026/27, 12,800 matches, 1,337 days, fair = closing
+  price without margin, Betpawa-like cost per bet type). Pure home wins at 35-55% are honest every season (44.3-44.8%
+  said, 41.8-46.4% won). Blocking pure wins below 50/52/55%: expected return -0.4/-0.6/-0.8 points (certain, more
+  1UP and double chance margin); actual Safe -2.2/-0.5/+4.2, Medium -0.8/-3.2/-1.1, all inside noise and not monotone.
+  Max one leg under 50% adds nothing. DECISION: no hard filters (builder unchanged). Favourite-longshot correction
+  (Platt per bet type, fitted 2019/20-2023/24, judged 2024/25-2026/27, rule set before the run: CI lower bound > 0):
+  +5.3 points actual return (-6.0 to +16.4), chances honest, weak pure wins per slip cut by about two thirds: FAILS the
+  rule; promising, not proven. Not live. Candidate for a pre-registered real-price test (owner to decide).
 - 2026-12-22: CHECK-IN (new method, 24 settled slips 7-21 Dec): 9 won vs 7.9 expected; 68 legs 50 vs 47.9: chances
   honest. Profit -1,540 (old method -20,810 on 32). home_win legs 3 of 13 vs 5.8 expected (z -1.57, not significant;
   task 31 showed 44.0% said vs 44.3% won on 445): NO change; re-test on 31 Dec with all data. Runs since the 19 Dec fix:

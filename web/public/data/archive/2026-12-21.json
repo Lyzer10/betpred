@@ -1626,7 +1626,35 @@
      "fair_odds": 1.22,
      "betpawa_odds": 1.18
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     3,
+     4
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": false,
+     "away_win": true,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": false,
+     "double_x2": true,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401885362"
+   }
   }
  ],
  "slips": {
@@ -1679,7 +1707,7 @@
      "betpawa_price_id": "1620670249",
      "fair_odds": 1.22,
      "price_warning": false,
-     "won": null
+     "won": true
     }
    ],
    "method": "fresh",
@@ -1742,7 +1770,7 @@
      "betpawa_price_id": "1620670248",
      "fair_odds": 1.12,
      "price_warning": false,
-     "won": null
+     "won": true
     },
     {
      "date": "2026-12-21",
@@ -1860,14 +1888,18 @@
     "margin": null,
     "time": "20:45",
     "kickoff_utc": "2026-12-21T20:45:00Z",
-    "won": null,
-    "betpawa_price_id": "1620643256"
+    "won": true,
+    "betpawa_price_id": "1620643256",
+    "score": [
+     3,
+     4
+    ]
    }
   ],
   "method": "fresh",
   "final": true,
   "locked": false,
   "booking_code": "48NIQO4",
-  "status": "pending"
+  "status": "won"
  }
 }

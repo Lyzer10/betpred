@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:02:58.559324Z",
+  "generated_at": "2026-12-23T07:51:11.226731Z",
   "model": {
     "market_blend_model_weight": null,
     "retail_margin": 0.07,
@@ -17,16 +17,16 @@
   },
   "backtest": {
     "safe": {
-      "slips": 1184,
-      "win_rate": 0.389,
-      "predicted_win_rate": 0.376,
-      "average_odds": 2.53
+      "slips": 1125,
+      "win_rate": 0.459,
+      "predicted_win_rate": 0.424,
+      "average_odds": 2.22
     },
     "medium": {
-      "slips": 1044,
-      "win_rate": 0.271,
-      "predicted_win_rate": 0.264,
-      "average_odds": 3.53
+      "slips": 953,
+      "win_rate": 0.305,
+      "predicted_win_rate": 0.274,
+      "average_odds": 3.33
     }
   },
   "time_zone": "Africa/Dar_es_Salaam",
@@ -47930,6 +47930,12 @@
         "won": 9,
         "staked": 42500,
         "profit": -4040
+      },
+      "solid_value": {
+        "slips": 0,
+        "won": 0,
+        "staked": 0,
+        "profit": 0
       }
     },
     "profit": -24850,

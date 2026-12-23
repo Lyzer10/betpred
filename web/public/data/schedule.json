@@ -1,22 +1,6 @@
 {
- "generated_at": "2026-12-22T18:06:35.248686Z",
+ "generated_at": "2026-12-23T04:07:46.831914Z",
  "matches": [
-  {
-   "league": "PRIMEIRA",
-   "home": "Sp Braga",
-   "away": "Academico Viseu",
-   "kickoff_utc": "2026-12-22T18:45:00Z",
-   "event_id": "401885363",
-   "slug": "por.1"
-  },
-  {
-   "league": "PRIMEIRA",
-   "home": "Sp Lisbon",
-   "away": "Estoril",
-   "kickoff_utc": "2026-12-22T20:45:00Z",
-   "event_id": "401885358",
-   "slug": "por.1"
-  },
   {
    "league": "EPL",
    "home": "Aston Villa",
@@ -664,154 +648,55 @@
    "kickoff_utc": "2027-01-05T17:30:00Z",
    "event_id": "401875099",
    "slug": "ita.1"
+  },
+  {
+   "league": "EPL",
+   "home": "Arsenal",
+   "away": "Brentford",
+   "kickoff_utc": "2027-01-05T19:30:00Z",
+   "event_id": "401879177",
+   "slug": "eng.1"
+  },
+  {
+   "league": "EPL",
+   "home": "Brighton",
+   "away": "Bournemouth",
+   "kickoff_utc": "2027-01-05T19:30:00Z",
+   "event_id": "401879176",
+   "slug": "eng.1"
+  },
+  {
+   "league": "EPL",
+   "home": "Everton",
+   "away": "Aston Villa",
+   "kickoff_utc": "2027-01-05T19:30:00Z",
+   "event_id": "401879174",
+   "slug": "eng.1"
+  },
+  {
+   "league": "EPL",
+   "home": "Nottingham Forest",
+   "away": "Hull",
+   "kickoff_utc": "2027-01-05T19:30:00Z",
+   "event_id": "401879169",
+   "slug": "eng.1"
+  },
+  {
+   "league": "SERIEA",
+   "home": "Milan",
+   "away": "Fiorentina",
+   "kickoff_utc": "2027-01-05T19:45:00Z",
+   "event_id": "401875034",
+   "slug": "ita.1"
+  },
+  {
+   "league": "EPL",
+   "home": "Sunderland",
+   "away": "Liverpool",
+   "kickoff_utc": "2027-01-05T20:15:00Z",
+   "event_id": "401878727",
+   "slug": "eng.1"
   }
  ],
- "expected_lineups": {
-  "Sp Braga": {
-   "formation": "4-2-3-1",
-   "starters": [
-    {
-     "name": "Bernardo",
-     "number": "31",
-     "position": "G",
-     "formation_place": 1
-    },
-    {
-     "name": "Sergio Barcia",
-     "number": "22",
-     "position": "CD-L",
-     "formation_place": 6
-    },
-    {
-     "name": "Adrian Leon Barisic",
-     "number": "37",
-     "position": "CD-R",
-     "formation_place": 5
-    },
-    {
-     "name": "Diogo Travassos",
-     "number": "7",
-     "position": "LB",
-     "formation_place": 3
-    },
-    {
-     "name": "Víctor Gómez",
-     "number": "2",
-     "position": "RB",
-     "formation_place": 2
-    },
-    {
-     "name": "Pau Víctor",
-     "number": "10",
-     "position": "AM",
-     "formation_place": 10
-    },
-    {
-     "name": "Gorby",
-     "number": "29",
-     "position": "LM",
-     "formation_place": 4
-    },
-    {
-     "name": "João Moutinho",
-     "number": "8",
-     "position": "RM",
-     "formation_place": 8
-    },
-    {
-     "name": "Jovan Milosevic",
-     "number": "17",
-     "position": "F",
-     "formation_place": 9
-    },
-    {
-     "name": "Ricardo Horta",
-     "number": "21",
-     "position": "AM-L",
-     "formation_place": 11
-    },
-    {
-     "name": "Gabriel Silva",
-     "number": "11",
-     "position": "AM-R",
-     "formation_place": 7
-    }
-   ],
-   "subs": [
-    {
-     "name": "Denis Huseinbasic",
-     "number": "23",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Flinto Augusto Patrão Da Costa",
-     "number": "98",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "João Aragão",
-     "number": "72",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Demir Ege Tiknaz",
-     "number": "34",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Vítor Carvalho",
-     "number": "6",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Tiago Sá",
-     "number": "12",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Diego Rodrigues",
-     "number": "50",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Bright Arrey-Mbi",
-     "number": "26",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Fran Navarro",
-     "number": "9",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "João Carvalho",
-     "number": "78",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Mario Dorgeles",
-     "number": "20",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Adrian Bajrami",
-     "number": "44",
-     "position": "SUB",
-     "formation_place": 0
-    }
-   ],
-   "from_match": "Benfica v Sp Braga, 2026-12-14"
-  }
- }
+ "expected_lineups": {}
 }

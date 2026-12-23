@@ -89,7 +89,8 @@ def result_waiting(slips: list[dict], now: datetime) -> bool:
 def decide(published: dict, now: datetime, fixture_rows: list[dict] | None = None) -> str:
     today = now.astimezone(EAT).date().isoformat()
     day = next((d for d in published.get("days", []) if d["date"] == today), None)
-    open_slips = day and any(not slip.get("locked") for slip in day.get("slips", {}).values())
+    # Trial too: on a day without Solid or Value, the Trial slip still needs its final run.
+    open_slips = day and any(not slip.get("locked") for slip in [*day.get("slips", {}).values(), day.get("trial_slip") or {"locked": True}])
     if open_slips and day.get("first_kickoff_utc") and not day.get("final"):
         first = _utc(day["first_kickoff_utc"])
         if now >= first - FINAL_BEFORE:

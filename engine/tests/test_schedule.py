@@ -64,7 +64,7 @@ def test_finished_slip_match_without_result_triggers_settlement():
 def test_notification_lists_only_final_slips():
     title, body = notify.message(_published(final=True), _at("10:40"))
     assert title == "Today's bets are final · first match 14:30"
-    assert body == "Safe: odds 2.51 · 48% chance · 3 matches"
+    assert body == "Solid: odds 2.51 · 48% chance · 3 matches"
     assert notify.message(_published(final=False), _at("10:40")) is None
 
 
@@ -83,7 +83,7 @@ def test_notification_adds_booking_code_and_checkin_line():
     published = _published(final=True)
     published["days"][0]["slips"]["safe"]["booking_code"] = "F4OA87M"
     title, body = notify.message(published, _at("10:40"), match_days=[])
-    assert body == "Safe: odds 2.51 · 48% chance · 3 matches · Betpawa code F4OA87M"
+    assert body == "Solid: odds 2.51 · 48% chance · 3 matches · Betpawa code F4OA87M"
     published["days"][0]["date"] = "2026-11-28"
     title, body = notify.message(published, datetime(2026, 11, 28, 10, 40, tzinfo=timezone.utc), match_days=[])
     assert body.endswith("📋 Check-in day: open Claude for the team overs / Draw No Bet decision and the closing-odds test.")
@@ -138,3 +138,13 @@ def test_run_fails_when_betpawa_prices_are_missing():
     assert check_prices.problem(published("market", "market"), now) is None                        # too few to judge
     assert check_prices.problem(published(*["market"] * 5, kickoff="2026-10-27T14:00:00Z"), now) is None  # too far ahead
     assert check_prices.problem({"fixtures": []}, now) is None
+
+
+def test_a_trial_only_day_still_gets_its_final_run_and_notification():
+    trial = SLIP | {"final": False, "locked": False}
+    published = _published(generated="2026-10-25T10:05:00Z")
+    published["days"][0] |= {"slips": {}, "trial_slip": trial}
+    assert run_mode.decide(published, _at("10:40")) == "final"
+    published["days"][0] |= {"final": True, "trial_slip": trial | {"final": True}}
+    assert run_mode.decide(published, _at("10:50")) == "skip"
+    assert notify.message(published, _at("10:50"))[1] == "Trial: odds 2.51 · 48% chance · 3 matches"

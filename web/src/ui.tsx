@@ -3,11 +3,21 @@ import { TeamBadge } from "./badges";
 import { type Verdict, edge, odds as fmtOdds, pct, verdict } from "./lib";
 import type { TierName } from "./types";
 
-export const TIERS: Record<TierName, { title: string; range: string; blurb: string }> = {
-  safe: { title: "Safe", range: "2–4 matches · odds 2.5–3.5", blurb: "Fewest legs, highest chance" },
-  medium: { title: "Medium", range: "3–6 matches · odds 3.5–8", blurb: "Balanced risk and return" },
+type TierInfo = { title: string; range: string; blurb: string };
+// Owner 2026-12-23: Solid and Value replace Safe and Medium (stricter picks). Internal keys stay "safe"/"medium".
+export const RENAMED_ON = "2026-12-23";
+export const TIERS: Record<TierName, TierInfo> = {
+  safe: { title: "Solid", range: "2–3 matches · odds 2.20–3.20", blurb: "Strong picks only, highest chance" },
+  medium: { title: "Value", range: "2–4 matches · odds 3.30–5.50", blurb: "Strong picks, bigger payout" },
   big: { title: "Big", range: "4–8 matches · odds 8–12", blurb: "Long shot, bigger payout" },
 };
+const OLD_TIERS: Record<TierName, TierInfo> = {
+  safe: { title: "Safe", range: "2–4 matches · odds 2.5–3.5", blurb: "Fewest legs, highest chance" },
+  medium: { title: "Medium", range: "3–6 matches · odds 3.5–8", blurb: "Balanced risk and return" },
+  big: TIERS.big,
+};
+/** A slip's tier as it was called on its day (slips before the rename keep their old name and range). */
+export const tierInfo = (tier: TierName, day?: string): TierInfo => (day && day < RENAMED_ON ? OLD_TIERS : TIERS)[tier];
 
 export function Card({ children, className = "", ...props }: ComponentPropsWithoutRef<"section">) {
   return <section {...props} className={`glass-light rounded-3xl ${className}`}>{children}</section>;

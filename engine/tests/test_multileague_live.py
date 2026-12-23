@@ -83,7 +83,7 @@ def test_failed_gates_never_enter_slips(monkeypatch):
     })
     blocked = {("SERIEA", "home_1up")}
     seen = []
-    monkeypatch.setattr(predict, "best_slip", lambda pool, tier: seen.append(set(zip(pool.league, pool.market))) or None)
+    monkeypatch.setattr(predict, "best_slip", lambda pool, tier, cap=None: seen.append(set(zip(pool.league, pool.market))) or None)
     assert predict.build_slips(legs, blocked) == {}
     assert seen and all(("SERIEA", "home_1up") not in s for s in seen)
     assert ("SERIEA", "home_win") in seen[0] and ("EPL", "home_1up") in seen[0]
@@ -95,7 +95,7 @@ def test_live_slip_pool_excludes_unders_and_btts_but_keeps_other_markets(monkeyp
         "league": "SERIEA", "market": markets, "odds": 1.6, "probability": 0.7,
     })
     seen = []
-    monkeypatch.setattr(predict, "best_slip", lambda pool, tier: seen.append(set(pool.market)) or None)
+    monkeypatch.setattr(predict, "best_slip", lambda pool, tier, cap=None: seen.append(set(pool.market)) or None)
     assert predict.build_slips(legs, set()) == {}
     assert seen
     assert all(markets == {"over_1.5", "double_1x", "home_1up", "home_win"} for markets in seen)
@@ -133,7 +133,7 @@ def test_paused_pairs_are_kept_out_of_slips(tmp_path, monkeypatch):
     legs = pd.DataFrame({"league": ["SERIEA", "SERIEA"], "market": ["home_1up", "home_win"],
                          "odds": [1.6, 1.7], "probability": [0.7, 0.65]})
     seen = []
-    monkeypatch.setattr(predict, "best_slip", lambda pool, tier: seen.append(set(zip(pool.league, pool.market))) or None)
+    monkeypatch.setattr(predict, "best_slip", lambda pool, tier, cap=None: seen.append(set(zip(pool.league, pool.market))) or None)
     predict.build_slips(legs, predict.load_paused())
     assert seen and all(("SERIEA", "home_1up") not in s for s in seen)
 
@@ -243,3 +243,31 @@ def test_latest_scores_fill_an_old_table_without_duplicates(monkeypatch):
     cached = _results([("2026/27", "2026-08-23 18:45", "Paris SG", "Rennes", 2, 2)])
     table = predict.league_context(predict.merge_results(cached, scores), "2026/27")
     assert {team: (row["played"], row["points"]) for team, row in table.items()} == {"Paris SG": (2, 4), "Rennes": (1, 1), "Lyon": (1, 0)}
+
+
+def _rule_legs(rows):
+    legs = pd.DataFrame(rows, columns=["match_id", "market", "probability", "odds"]).assign(league="EPL")
+    return legs.assign(home_team=legs.match_id.astype(str), away_team="X", date=pd.Timestamp("2026-12-26"), time="15:00",
+                       kickoff_utc=pd.Timestamp("2026-12-26 15:00"), betpawa_odds=legs.odds, estimated_odds=np.nan, price_warning=False)
+
+
+def test_solid_value_rules_block_weak_legs_and_never_loosen():
+    rules, (solid, value) = predict.LIVE_RULES, predict.LIVE_TIERS
+    legs = _rule_legs([
+        (1, "home_win", 0.40, 2.45),   # the old cheap long leg: blocked (pure win < 62%)
+        (2, "home_win", 0.60, 1.62),   # pure win 60%: blocked
+        (3, "home_win", 0.65, 1.50), (4, "over_1.5", 0.75, 1.30), (5, "home_1up", 0.70, 1.38),
+        (6, "over_2.5", 0.56, 1.75), (7, "double_12", 0.57, 1.70), (8, "draw", 0.90, 1.08), (9, "over_0.5", 0.50, 1.95),
+    ])
+    slips = predict.build_slips(legs, set(), predict.LIVE_TIERS, rules)
+    for name, tier in (("safe", solid), ("medium", value)):
+        chosen = legs[legs.home_team.isin([l["home"] for l in slips[name]["legs"]])]
+        picked = chosen[[(h, m) in {(l["home"], l["market"]) for l in slips[name]["legs"]} for h, m in zip(chosen.home_team, chosen.market)]]
+        assert tier.min_odds <= slips[name]["total_odds"] <= tier.max_odds
+        assert (picked.probability >= 0.55).all() and set(picked.market) <= set(rules["markets"])
+        assert not picked.match_id.isin([1, 2, 8, 9]).any()
+    solid_legs = [l["probability"] for l in slips["safe"]["legs"]]
+    assert sum(p < 0.60 for p in solid_legs) <= 1
+    assert not {(l["home"], l["market"]) for l in slips["safe"]["legs"]} & {(l["home"], l["market"]) for l in slips["medium"]["legs"]}
+    # Only weak picks left: no slip at all rather than a loosened one.
+    assert predict.build_slips(legs[legs.match_id.isin([1, 2, 8, 9])], set(), predict.LIVE_TIERS, rules) == {}

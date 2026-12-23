@@ -75,6 +75,8 @@ Secrets (values are NOT here and are never needed in a chat):
 
 19 Dec: Betpawa format change fixed (PROJECT.md change log); no slips were built 14-19 Dec, so expect fewer on 21 Dec.
 
+23 Dec: Solid / Value live (PROJECT.md section 5); 31 Dec review compares old / new / solid_value in the simulation.
+
 ### Small open items
 - Serie B (I2): "Ascoli Calcio 1898" and "L.R. Vicenza" are missing from `engine/src/research_aliases.json`,
   so their research prices are skipped. Research only; add the aliases when convenient.

@@ -4,10 +4,10 @@ import { LiveLeg, SlipLivePill, useSlipLive } from "../components/LiveScore";
 import { BOOKMAKERS, type Bookmaker, DEFAULT_STAKING, type Ledger, type PlacedBet, type StakingMode, type Transfer, betStatus, isBet, isTransfer, newId, payout, settledSlips, summarise } from "../ledger";
 import { STAKING, losingStreakChance, odds, pct, tsh } from "../lib";
 import type { Result, SimTier, Simulation } from "../types";
-import { Card, type DateMarker, DateStrip, Empty, SectionTitle, Segmented, Stat, StatusPill, TIERS } from "../ui";
+import { Card, type DateMarker, DateStrip, Empty, SectionTitle, Segmented, Stat, StatusPill, TIERS, tierInfo } from "../ui";
 
-/** Safe-slip win rate from the backtest (about 37%), used for the risk estimate. */
-const SAFE_WIN_RATE = 0.37;
+/** Solid-slip chance from the backtest (42% shown, 46% won; the lower one), used for the risk estimate. */
+const SAFE_WIN_RATE = 0.42;
 const BETS_PER_MONTH = 30;
 
 function StakingCard({ ledger, balance, pilotSettled, onChange }: { ledger: Ledger; balance: number; pilotSettled: number; onChange: (ledger: Ledger) => void }) {
@@ -37,7 +37,7 @@ function StakingCard({ ledger, balance, pilotSettled, onChange }: { ledger: Ledg
           value={staking.mode} onChange={(m) => setMode(m as StakingMode)} />
       </div>
       {staking.mode === "smart" ? (
-        <p className="mt-3 text-xs text-ink-2">¼ Kelly by value · max {pct(STAKING.maxTier.safe)} of balance on Safe.</p>
+        <p className="mt-3 text-xs text-ink-2">¼ Kelly by value · max {pct(STAKING.maxTier.safe)} of balance on Solid.</p>
       ) : (
         <>
           <label className="mt-3 flex items-center gap-2 rounded-xl bg-surface-2 px-3 py-2.5">
@@ -47,7 +47,7 @@ function StakingCard({ ledger, balance, pilotSettled, onChange }: { ledger: Ledg
           </label>
           {balance > 0 && example > 0 && (
             <p className={`mt-3 text-xs leading-relaxed ${risk > 0.5 ? "text-critical-ink" : risk > 0.2 ? "text-warning-ink" : "text-ink-2"}`}>
-              {tsh(example)} = {pct(example / balance)} of balance · losing half takes {lossesToHalve} Safe slips lost in a row
+              {tsh(example)} = {pct(example / balance)} of balance · losing half takes {lossesToHalve} Solid slips lost in a row
               · chance in a month <b>{pct(risk)}</b>
             </p>
           )}
@@ -196,7 +196,7 @@ function PlacedBets({ bets, results, onDelete }: { bets: PlacedBet[]; results: R
                   <button className="grid w-full grid-cols-[minmax(0,1fr)_auto_4.75rem] items-center gap-x-3 px-4 py-3 text-left"
                     aria-expanded={open === bet.id} onClick={() => setOpen(open === bet.id ? null : bet.id)}>
                     <span className="min-w-0">
-                      <span className="block truncate text-sm font-semibold">{TIERS[bet.tier].title}</span>
+                      <span className="block truncate text-sm font-semibold">{tierInfo(bet.tier, bet.day).title}</span>
                       <span className="block truncate text-[11px] text-ink-3">{BOOKMAKERS[bet.bookmaker]}{bet.flexi ? ` · Flexi ${bet.flexi.minCorrect}/${bet.legs.length}` : ""}</span>
                     </span>
                     <span className="text-right">
@@ -329,16 +329,16 @@ function SimulatedAccount({ sim }: { sim: Simulation }) {
           {sim.pending_stake > 0 && <> · {tsh(sim.pending_stake)} in play</>}
         </div>
         <div className="mt-1 text-[11px] text-ink-3">
-          Every final slip until {fmtDay(sim.end)}: {SIM_TIERS.map((t) => `${simName(t)} ${tsh(sim.stakes[t])}`).join(" · ")} (Big stopped 7 Dec)
+          Every final slip until {fmtDay(sim.end)}: {SIM_TIERS.map((t) => `${simName(t)} ${tsh(sim.stakes[t])}`).join(" · ")} (Big stopped 7 Dec; Safe and Medium became Solid and Value on 23 Dec)
         </div>
       </div>
       {sim.methods && (
-        <div data-sim-methods className="grid grid-cols-2 gap-3 border-t border-border/60 px-5 py-3">
-          {(["old", "new"] as const).map((k) => {
-            const m = sim.methods![k];
+        <div data-sim-methods className="grid grid-cols-3 gap-3 border-t border-border/60 px-5 py-3">
+          {(["old", "new", "solid_value"] as const).map((k) => {
+            const m = sim.methods![k] ?? { slips: 0, won: 0, staked: 0, profit: 0 };
             return (
               <div key={k} className="text-xs">
-                <div className="text-[11px] font-medium text-ink-3">{k === "old" ? "Old method" : "New method"}</div>
+                <div className="text-[11px] font-medium text-ink-3">{k === "old" ? "Old method" : k === "new" ? "New method (Safe/Medium)" : "Solid / Value"}</div>
                 <div className={`mt-0.5 font-bold ${m.profit > 0 ? "text-good-ink" : m.profit < 0 ? "text-critical-ink" : "text-ink-3"}`}>{m.slips ? signed(m.profit) : "No results yet"}</div>
                 {m.slips > 0 && <div className="text-ink-2">{m.won}/{m.slips} won · {m.profit >= 0 ? "+" : "−"}{Math.abs(Math.round((m.profit / m.staked) * 100))}% of stakes</div>}
               </div>

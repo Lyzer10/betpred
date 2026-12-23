@@ -23,14 +23,14 @@ def _random_legs(seed: int, matches: int = 6, markets: int = 4) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def _brute_force(legs: pd.DataFrame, tier: Tier) -> float:
+def _brute_force(legs: pd.DataFrame, tier: Tier, allowed=lambda picks: True) -> float:
     best = -np.inf
     per_match = [list(group.index) for _, group in legs.groupby("match_id")]
     for size in range(tier.min_legs, tier.max_legs + 1):
         for matches in itertools.combinations(per_match, size):
             for picks in itertools.product(*matches):
                 odds = legs.loc[list(picks), "odds"].prod()
-                if tier.min_odds <= odds <= tier.max_odds:
+                if tier.min_odds <= odds <= tier.max_odds and allowed(picks):
                     best = max(best, legs.loc[list(picks), "probability"].prod())
     return best
 
@@ -46,6 +46,20 @@ def test_best_slip_matches_brute_force(seed):
     assert chosen.match_id.is_unique
     assert tier.min_odds <= chosen.odds.prod() <= tier.max_odds
     # Odds bucketing may exclude a combination sitting exactly on the range edge.
+    assert chosen.probability.prod() >= expected - 0.01
+
+
+@pytest.mark.parametrize("seed", range(12))
+def test_weak_leg_cap_matches_brute_force(seed):
+    legs, tier = _random_legs(seed), Tier("t", 2.2, 5.5, 2, 4)
+    expected = _brute_force(legs, tier, lambda picks: (legs.loc[list(picks), "probability"] < 0.6).sum() <= 1)
+    picks = best_slip(legs, tier, (0.6, 1))
+    if picks is None:
+        assert expected == -np.inf
+        return
+    chosen = legs.loc[picks]
+    assert chosen.match_id.is_unique and (chosen.probability < 0.6).sum() <= 1
+    assert tier.min_odds <= chosen.odds.prod() <= tier.max_odds
     assert chosen.probability.prod() >= expected - 0.01
 
 

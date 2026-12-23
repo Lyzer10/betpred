@@ -1,6 +1,6 @@
 import { odds, pct } from "../lib";
 import type { HistoryEntry, Predictions, TierName } from "../types";
-import { Card, Empty, SectionTitle, Stat, StatusPill, TIERS } from "../ui";
+import { Card, Empty, SectionTitle, Stat, StatusPill, TIERS, tierInfo } from "../ui";
 import { BetTypeChecks, PriceTracking, RealResults, ValueWatchCard } from "../components/RecordChecks";
 
 function HistoryRow({ entry }: { entry: HistoryEntry }) {
@@ -8,7 +8,7 @@ function HistoryRow({ entry }: { entry: HistoryEntry }) {
     <div className="flex items-center gap-3 border-t border-border/60 px-5 py-3.5 first:border-t-0">
       <StatusPill status={entry.status} />
       <div className="min-w-0 flex-1">
-        <div className="text-sm font-semibold">{TIERS[entry.tier].title} · odds {odds(entry.total_odds)}</div>
+        <div className="text-sm font-semibold">{tierInfo(entry.tier, entry.round).title} · odds {odds(entry.total_odds)}</div>
         <div className="truncate text-xs text-ink-3">{entry.legs.map((l) => `${l.home} v ${l.away}`).join(" · ")}</div>
       </div>
       <span className="text-xs font-medium text-ink-2">{pct(entry.win_probability)}</span>
@@ -18,7 +18,7 @@ function HistoryRow({ entry }: { entry: HistoryEntry }) {
 
 export function Record({ data }: { data: Predictions }) {
   const tiers: TierName[] = ["safe", "medium", "big"];
-  // Newest round first; within a round, Safe -> Medium -> Big.
+  // Newest round first; within a round, Solid (Safe) -> Value (Medium) -> Big.
   const history = [...data.history].sort((a, b) =>
     b.round.localeCompare(a.round) || tiers.indexOf(a.tier) - tiers.indexOf(b.tier));
   const live = data.live_record;

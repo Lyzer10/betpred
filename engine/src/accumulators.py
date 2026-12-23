@@ -309,26 +309,32 @@ def blend_with_market(legs: pd.DataFrame, validation_legs: pd.DataFrame | None =
     return blended, weights
 
 
-def best_slip(legs: pd.DataFrame, tier: Tier) -> list[int] | None:
+def best_slip(legs: pd.DataFrame, tier: Tier, weak_cap: tuple[float, int] | None = None) -> list[int] | None:
     """Return leg indices of the slip with the highest win probability for a tier.
 
     Exact search over at most one leg per match by dynamic programming on
-    (number of legs, total log-odds bucket), maximising the summed log probability.
+    (weak legs, number of legs, total log-odds bucket), maximising the summed log probability.
+    `weak_cap` = (threshold, n): at most n legs with a win chance below threshold (None: no cap).
     """
     max_bucket = int(np.ceil(np.log(tier.max_odds) / ODDS_RESOLUTION)) + 1
     depth = tier.max_legs + 1
-    best = np.full((depth, max_bucket), -np.inf)
-    best[0, 0] = 0.0
+    below, width = (weak_cap[0], min(weak_cap[1], tier.max_legs) + 1) if weak_cap else (0.0, 1)  # no cap: one layer
+    is_weak = lambda probability: int(probability < below)
+    best = np.full((width, depth, max_bucket), -np.inf)
+    best[0, 0, 0] = 0.0
     history = []  # per match: chosen leg index per state (-1 = match skipped)
     for _, match_legs in legs.groupby("match_id", sort=False):
         updated = best.copy()
-        choice = np.full((depth, max_bucket), -1, dtype=int)
+        choice = np.full((width, depth, max_bucket), -1, dtype=int)
         for index, leg in match_legs.iterrows():
             step = int(round(np.log(leg.odds) / ODDS_RESOLUTION))
             if step >= max_bucket:
                 continue
+            weak = is_weak(leg.probability)
+            if weak >= width:
+                continue
             candidate = np.full_like(best, -np.inf)
-            candidate[1:, step:] = best[:-1, : max_bucket - step] + np.log(leg.probability)
+            candidate[weak:, 1:, step:] = best[: width - weak, :-1, : max_bucket - step] + np.log(leg.probability)
             improved = candidate > updated
             updated[improved] = candidate[improved]
             choice[improved] = index
@@ -336,24 +342,25 @@ def best_slip(legs: pd.DataFrame, tier: Tier) -> list[int] | None:
         best = updated
 
     lowest = int(np.floor(np.log(tier.min_odds) / ODDS_RESOLUTION))
-    states = [(best[n, b], n, b) for n in range(tier.min_legs, depth)
-              for b in range(max(lowest - tier.max_legs, 0), max_bucket) if np.isfinite(best[n, b])]
+    states = [(best[w, n, b], w, n, b) for w in range(width) for n in range(tier.min_legs, depth)
+              for b in range(max(lowest - tier.max_legs, 0), max_bucket) if np.isfinite(best[w, n, b])]
     # Bucket rounding can shift the total by a fraction of a percent, so verify the
     # exact odds of each candidate, best first.
-    for _, n, b in sorted(states, reverse=True):
-        picks = _backtrack(history, legs, n, b)
+    for _, w, n, b in sorted(states, reverse=True):
+        picks = _backtrack(history, legs, w, n, b, is_weak)
         total = float(np.prod(legs.loc[picks, "odds"]))
         if tier.min_odds <= total <= tier.max_odds:
             return picks
     return None
 
 
-def _backtrack(history, legs: pd.DataFrame, n: int, b: int) -> list[int]:
+def _backtrack(history, legs: pd.DataFrame, w: int, n: int, b: int, is_weak) -> list[int]:
     picks = []
     for choice, _ in reversed(history):
-        index = choice[n, b]
+        index = choice[w, n, b]
         if index >= 0:
             picks.append(int(index))
+            w -= is_weak(legs.loc[index, "probability"])
             n -= 1
             b -= int(round(np.log(legs.loc[index, "odds"]) / ODDS_RESOLUTION))
     return picks[::-1]

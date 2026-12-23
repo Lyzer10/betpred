@@ -119,6 +119,8 @@ export interface Slip {
   locked?: boolean;              // first match under way: frozen and tracked
   final?: boolean;               // from the run shortly before the day's first match: never changes again
   status?: "won" | "lost" | "pending";
+  method?: "fresh";
+  rules?: "solid_value";         // built under the Solid / Value rules (from 23 Dec 2026)
 }
 
 export interface HistoryEntry extends Slip {
@@ -218,7 +220,7 @@ export interface Simulation {
   start: string; end: string; start_balance: number; stakes: Record<SimTier, number>; bookmaker: "betpawa";
   balance: number; staked: number; returned: number; pending_stake: number; profit: number;
   tiers: Record<SimTier, { slips: number; won: number; lost: number; pending: number; staked: number; returned: number; profit: number }>;
-  methods?: Record<"old" | "new", { slips: number; won: number; staked: number; profit: number }>;   // settled slips
+  methods?: Partial<Record<"old" | "new" | "solid_value", { slips: number; won: number; staked: number; profit: number }>>;   // settled slips; solid_value from 23 Dec 2026
   slips: { round: string; tier: SimTier; stake: number; odds: number; status: "won" | "lost" | "pending"; returned: number }[];
 }
 

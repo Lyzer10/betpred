@@ -148,7 +148,18 @@ cd ..\web; npm ci; npm run dev                             # install exactly fro
 npm run build; npx vite preview --port 4173; npm run check:e2e   # browser checks, phone width
 ```
 
-## 5. Current status (2026-12-19)
+## 5. Current status (2026-12-23)
+
+- **LIVE, owner decision 2026-12-23: Solid and Value replace Safe and Medium** (`predict.LIVE_TIERS`, `LIVE_RULES`).
+  Solid: odds 2.20-3.20, 2-3 legs, at most one leg below 60%. Value: odds 3.30-5.50, 2-4 legs, built after Solid from
+  the picks Solid did not use. Every leg >= 55%; a pure home/away win >= 62%; bet types: home/away win, double chance,
+  home/away 1UP, over 0.5/1.5/2.5. The exact search still picks the combination with the highest chance of the whole
+  slip; a tier with no slip meeting the rules is skipped (app: "No Value slip today: not enough strong picks"), never
+  loosened. Internal keys stay `safe`/`medium` so history, simulation and health checks carry on; the app shows the
+  new names from 23 Dec and old names and ranges for earlier days (`web/src/ui.tsx` `tierInfo`). New slips carry
+  `rules: "solid_value"`; `simulation.methods` splits old / new (fresh, Safe/Medium) / solid_value. Evidence: the
+  22 Dec design study (change log): better actual return on history, not proven; the cost is about 1-2.4 points more
+  margin per slip. Trial unchanged; a Trial-only day now gets its final run and notification too.
 
 - **Outage 14-19 Dec, fixed 19 Dec.** Betpawa changed its data format on 14 Dec between 07:00 and 13:00 EAT (see
   the change log). No new slips were built from then until the fix; missed days are NOT filled in afterwards
@@ -1341,6 +1352,11 @@ outcomes for already published picks without changing any study decision below.
 - Leftover folder `Desktop\FOOTBALL-main` is an old temporary worktree, safe to delete.
 
 ## Change log
+- 2026-12-23: LIVE Solid / Value (section 5). `best_slip(..., weak_cap=(threshold, n))` caps legs below a threshold
+  (brute-force tested; without a cap the search is unchanged). `build_slips(..., rules=LIVE_RULES)`. Backtest card shows
+  the design study (Solid 1,125 days, won 45.9%, shown 42.4%, odds 2.22; Value 953, 30.5%, 27.4%, 3.33). Notification
+  names Solid / Value and includes the Trial slip; `run_mode` gives a Trial-only day its final run. Money risk line uses
+  the Solid chance (0.42).
 - 2026-12-22: STUDY owner's Solid/Value design (history, same data as the filter study). Solid 2.20-3.20, 2-3 legs,
   every leg >= 55%, at most one < 60%, pure wins >= 62%; Value 3.30-5.50, 2-4 legs, >= 55%, pure wins >= 62%.
   Solid: published 84% of days, won 45.9% (said 42.4%), margin 5.7%, actual +1.9% vs current Safe -1.8% (matched gain

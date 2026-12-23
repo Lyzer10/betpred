@@ -42,11 +42,12 @@ def simulated_account(history: list[dict], trial_history: list[dict], now: pd.Ti
     staked = sum(r["staked"] for r in tiers.values())
     returned = sum(r["returned"] for r in tiers.values())
     pending = sum(s["stake"] for s in slips if s["status"] == "pending")
-    # The new method (owner 2026-12-07) on its own, to compare with the slips before it; settled slips only.
-    settled = [(e.get("method") == "fresh", s) for e, s in zip(entries, slips) if s["status"] != "pending"]
-    part = lambda new: [s for is_new, s in settled if is_new == new]
+    # Each rule set on its own, settled slips only: old method; new method (fresh prices, 7 Dec); Solid / Value (23 Dec).
+    era = lambda e: e.get("rules") or ("new" if e.get("method") == "fresh" else "old")
+    settled = [(era(e), s) for e, s in zip(entries, slips) if s["status"] != "pending"]
     methods = {name: {"slips": len(group), "won": sum(s["status"] == "won" for s in group), "staked": sum(s["stake"] for s in group),
-                    "profit": sum(s["returned"] - s["stake"] for s in group)} for name, group in (("old", part(False)), ("new", part(True)))}
+                      "profit": sum(s["returned"] - s["stake"] for s in group)}
+               for name in ("old", "new", "solid_value") for group in [[s for e, s in settled if e == name]]}
     for row in tiers.values():
         row["profit"] = round(row["returned"] - row["staked"])
     return {"start": START, "end": END, "start_balance": START_BALANCE, "stakes": STAKES, "bookmaker": "betpawa",

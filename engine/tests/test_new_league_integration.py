@@ -55,7 +55,7 @@ def test_gate_blocking_and_real_fixture_prediction(code, monkeypatch):
     legs = predict.predict_market_fixtures(match, code).assign(league=code, betpawa_odds=float("nan"))
     blocked = {(code, market) for market, status in statuses.items() if status != "PASS"}
     seen = []
-    monkeypatch.setattr(predict, "best_slip", lambda pool, tier: seen.append(set(pool.market)) or None)
+    monkeypatch.setattr(predict, "best_slip", lambda pool, tier, cap=None: seen.append(set(pool.market)) or None)
     assert predict.build_slips(legs, blocked) == {}
     assert seen and all(markets <= set(VALIDATED_MARKETS) - FAILED_MARKETS[code] for markets in seen)
     pick = predict.best_pick(legs, blocked)

@@ -7,7 +7,7 @@ import { Flag, TeamBadge } from "../badges";
 import { explainPick } from "../explain";
 import { LiveLeg, SlipLivePill, useSlipLive } from "../components/LiveScore";
 import { type Fixture, PREMIER_LEAGUE } from "../types";
-import { Card, DateStrip, todayIso, Empty, OddsInput, SectionTitle, Segmented, Stat, StatusPill, TIERS, VerdictBadge, parseOdds } from "../ui";
+import { Card, DateStrip, todayIso, Empty, OddsInput, SectionTitle, Segmented, Stat, StatusPill, TIERS, VerdictBadge, parseOdds, tierInfo } from "../ui";
 
 const named = (leg: { label: string; home: string; away: string }) =>
   leg.label.replace("Home", leg.home).replace("Away", leg.away);
@@ -202,7 +202,7 @@ function SlipCard({ tier, slip, day, balances, placed, stakeFactor, staking, fix
     <Card className="overflow-hidden">
       <div data-current-slip-hero className="slip-hero px-5 pb-5 pt-4">
         <div className="flex items-center justify-between text-xs opacity-70">
-          <span>{TIERS[tier].range}</span>
+          <span>{tierInfo(tier, day).range}</span>
           {slip.locked && (liveSlip ? <SlipLivePill legs={slip.legs} />
             : <span className="rounded-full bg-surface-2 px-2 py-0.5 font-semibold">Locked · in play</span>)}
           {!slip.locked && slip.final && <span className="rounded-full bg-good/15 px-2 py-0.5 font-semibold text-good-ink">✓ Final</span>}
@@ -420,7 +420,7 @@ function TrialSlipCard({ slip, past = false }: { slip: TrialSlip; past?: boolean
 
 function UpcomingDay({ day, data, ledger, onPlace }: { day: DayBets; data: Predictions; ledger: Ledger; onPlace: (bet: PlacedBet) => void }) {
   const tiers = (["safe", "medium", "big"] as TierName[]).filter((t) => day.slips[t]);
-  // Owner 2026-11-23: Trial is the first tab; Safe (proven) stays the one opened by default.
+  // Owner 2026-11-23: Trial is the first tab; Solid (was Safe) stays the one opened by default.
   const tabs: (TierName | "trial")[] = [...(day.trial_slip ? ["trial" as const] : []), ...tiers];
   const [tab, setTab] = useState<TierName | "trial">(tiers[0] ?? "safe");
   const balances = Object.fromEntries((Object.keys(BOOKMAKERS) as Bookmaker[])
@@ -431,7 +431,7 @@ function UpcomingDay({ day, data, ledger, onPlace }: { day: DayBets; data: Predi
   if (!tiers.length) {
     return (
       <div className="space-y-3">
-        <Empty>Not enough matches with prices on this day to build an accumulator.</Empty>
+        <Empty>No Solid or Value slip today: not enough strong picks.</Empty>
         {day.trial_slip && <TrialSlipCard slip={day.trial_slip} />}
       </div>
     );
@@ -447,9 +447,12 @@ function UpcomingDay({ day, data, ledger, onPlace }: { day: DayBets; data: Predi
   }
   const tier = tab === "trial" ? tiers[0] : tab;
   const record = data.backtest[tier];
+  // Owner 2026-12-23: a slip is skipped, never loosened, when there are not enough strong picks.
+  const skipped = (["safe", "medium"] as TierName[]).filter((t) => !day.slips[t]);
   return (
     <div className="space-y-3">
       {tabBar}
+      {skipped.map((t) => <p key={t} data-skipped-tier={t} className="px-2 text-xs text-ink-3">No {TIERS[t].title} slip today: not enough strong picks.</p>)}
       <SlipCard key={`${day.date}-${tier}`} tier={tier} slip={day.slips[tier]!} day={day.date} balances={balances}
         placed={placedKey(tier)} stakeFactor={Math.min(data.health?.stake_factor ?? 1, data.health?.tiers?.[tier]?.stake_factor ?? 1)} staking={staking} fixtures={data.fixtures} onPlace={onPlace} />
       {record && (
@@ -490,12 +493,12 @@ function PastDay({ snapshot }: { snapshot: ArchiveSnapshot }) {
             <button data-past-slip-header className="past-slip-card block w-full px-5 pb-5 pt-4 text-left"
               aria-expanded={open[t]} aria-controls={`past-${t}-legs`} onClick={() => setOpen({ ...open, [t]: !open[t] })}>
               <div className="flex items-center justify-between gap-3 text-xs">
-                <span className="opacity-70">{TIERS[t].range}</span>
+                <span className="opacity-70">{tierInfo(t, snapshot.date).range}</span>
                 {status === "pending" ? <PastLiveStatus legs={slip.legs} /> : <PastSlipStatus status={status} />}
               </div>
               <div className="mt-3 flex items-end justify-between gap-4">
                 <div>
-                  <div className="text-xl font-bold">{TIERS[t].title} slip</div>
+                  <div className="text-xl font-bold">{tierInfo(t, snapshot.date).title} slip</div>
                   <div className="mt-1 text-xs opacity-70">{open[t] ? "Tap to hide results" : "Tap to see every result"}</div>
                 </div>
                 <div className="text-right">

@@ -24,7 +24,7 @@ import requests
 
 from .accumulators import (
     bookmaker_implied,
-    LEG_MARKETS, LEGS_PATH, RETAIL_MARGIN, SLIP_MARKETS, TIERS, best_slip, betting_round, blend,
+    LEG_MARKETS, LEGS_PATH, RETAIL_MARGIN, SLIP_MARKETS, TIERS, Tier, best_slip, betting_round, blend,
     bookmaker_fair_probabilities, fit_model_weight,
 )
 from .backtest import _promoted_initialization
@@ -505,26 +505,42 @@ def failed_gates() -> set[tuple[str, str]]:
             if status in ("FAIL", "NOT_VALIDATED")}
 
 
-LIVE_TIERS = tuple(tier for tier in TIERS if tier.name != "big")   # owner 2026-12-07: Big costs the most, dropped
+# Owner decision 2026-12-23 (study in PROJECT.md change log, 22 Dec): Solid and Value replace Safe and Medium.
+# Internal names stay "safe"/"medium" so the records, simulation and health checks carry on; the app shows the new names.
+LIVE_TIERS = (Tier("safe", 2.20, 3.20, 2, 3), Tier("medium", 3.30, 5.50, 2, 4))
+LIVE_RULES = {
+    "markets": ("home_win", "away_win", "double_1x", "double_x2", "double_12", "home_1up", "away_1up",
+                "over_0.5", "over_1.5", "over_2.5"),
+    "min_probability": 0.55,         # every leg
+    "min_win_probability": 0.62,     # a pure home or away win
+    "weak_cap": {"safe": (0.60, 1)},  # Solid: at most one leg below 60%
+}
+RULES_TAG = "solid_value"            # on every slip built under LIVE_RULES
 
 
-def build_slips(legs: pd.DataFrame, blocked: set[tuple[str, str]] | None = None, tiers=TIERS) -> dict:
+def build_slips(legs: pd.DataFrame, blocked: set[tuple[str, str]] | None = None, tiers=TIERS, rules: dict | None = None) -> dict:
     """Tier slips from one day's matches, using only the user's slip markets with a price.
 
     League x market pairs in `blocked` (default: the failed gates) stay on match pages but never enter a slip.
+    `rules` (LIVE_RULES) restricts the picks; a tier with no slip meeting them is skipped, never loosened.
     """
     blocked = failed_gates() if blocked is None else blocked
     league = legs["league"] if "league" in legs else pd.Series("EPL", index=legs.index)
     allowed = pd.Series([(lg, m) not in blocked for lg, m in zip(league, legs.market)], index=legs.index, dtype=bool)
     pool = legs[legs.market.isin(SLIP_MARKETS) & ~legs.market.isin(OWNER_EXCLUDED_MARKETS)
                 & allowed & legs.odds.notna() & (legs.odds >= 1.05)]
+    if rules:
+        pure_win = pool.market.isin(("home_win", "away_win"))
+        pool = pool[pool.market.isin(rules["markets"]) & (pool.probability >= rules["min_probability"])
+                    & (~pure_win | (pool.probability >= rules["min_win_probability"]))]
     slips = {}
     # Owner rule (task 24): a later slip may reuse a match but never the same pick (match + market).
     key = pd.Series(pool.index if "match_id" not in pool else pool.match_id, index=pool.index).astype(str) + "|" + pool.market
     used: set[str] = set()
     for tier in tiers:
         open_pool = pool[~key.isin(used)]
-        picks = best_slip(open_pool, tier) if not open_pool.empty else None
+        weak_cap = rules["weak_cap"].get(tier.name) if rules else None
+        picks = best_slip(open_pool, tier, weak_cap) if not open_pool.empty else None
         if picks is None:
             continue
         chosen = pool.loc[picks]
@@ -818,9 +834,9 @@ def live_record() -> dict:
 
 
 def backtest_summary() -> dict:
-    """The live method on past seasons at estimated Betpawa prices (reports/fresh_selection_study.md, method N)."""
-    return {"safe": {"slips": 1184, "win_rate": 0.389, "predicted_win_rate": 0.376, "average_odds": 2.53},
-            "medium": {"slips": 1044, "win_rate": 0.271, "predicted_win_rate": 0.264, "average_odds": 3.53}}
+    """Solid / Value on past seasons at estimated Betpawa prices (1,337 days, PROJECT.md change log 2026-12-22)."""
+    return {"safe": {"slips": 1125, "win_rate": 0.459, "predicted_win_rate": 0.424, "average_odds": 2.22},
+            "medium": {"slips": 953, "win_rate": 0.305, "predicted_win_rate": 0.274, "average_odds": 3.33}}
 
 
 TRIAL_TIMEOUT_SECONDS = 20.0
@@ -981,7 +997,8 @@ def main() -> None:
     days = []
     for day, day_legs in (legs.groupby("day", sort=True) if legs is not None else []):
         fresh_legs = day_legs[day_legs["mode"] == "fresh"]
-        slips = {tier: slip | {"method": "fresh"} for tier, slip in build_slips(fresh_legs, blocked, LIVE_TIERS).items()}
+        slips = {tier: slip | {"method": "fresh", "rules": RULES_TAG}
+                 for tier, slip in build_slips(fresh_legs, blocked, LIVE_TIERS, LIVE_RULES).items()}
         history = update_history(day, slips, all_matches, now, final=args.final and day == today)
         shown = displayed_slips(day, slips, history, now)
         try:   # Betpawa booking codes: optional, a failure only means no code is shown. Also in the
@@ -1003,6 +1020,7 @@ def main() -> None:
             except Exception as error:
                 print(f"Trial booking code unavailable ({error})")
             day_entry["trial_slip"] = trial_shown
+            day_entry["final"] = day_entry["final"] or bool(trial_shown.get("final"))   # a Trial-only day ends its final runs too
         days.append(day_entry)
     if not days:
         history = update_history(None, {}, all_matches, now)

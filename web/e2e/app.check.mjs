@@ -45,7 +45,7 @@ for (const scheme of ["light", "dark"]) {
       await page.waitForTimeout(200);
       if (await page.getByRole("tab", { name: "Big" }).count()) return;
     }
-    await page.getByRole("tab", { name: "Safe" }).waitFor();
+    await page.getByRole("tab", { name: "Solid" }).waitFor();
   };
   const noOverflow = async (screen) => check(
     await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), `[${scheme}] ${screen}: no horizontal overflow`);
@@ -115,7 +115,7 @@ for (const scheme of ["light", "dark"]) {
   // Staking: fixed TSh 2,500 per slip, with an honest risk line.
   await page.getByRole("tab", { name: "Fixed TSh" }).click();
   await page.getByLabel("Fixed stake in TSh").fill("2500");
-  check(await page.getByText(/losing half takes \d+ Safe slips lost in a row/).count() === 1, `[${scheme}] staking risk line shown`);
+  check(await page.getByText(/losing half takes \d+ Solid slips lost in a row/).count() === 1, `[${scheme}] staking risk line shown`);
   await page.getByRole("button", { name: "Bets", exact: true }).click();
   await openUpcomingDay();
   check(await page.locator("[data-day-status]").filter({ hasText: /Preview\.|Final slips\./ }).count() === 1, `[${scheme}] day shows preview or final status`);
@@ -474,11 +474,11 @@ for (const scheme of ["light", "dark"]) {
   // Owner 2026-11-23: Trial is the first tab; Safe still opens by default.
   await trialPage.getByRole("tab", { name: "Trial", exact: true }).waitFor();
   const tabNames = await trialPage.getByRole("tab", { name: "Trial", exact: true }).locator("xpath=..").getByRole("tab").allTextContents();
-  check(tabNames[0] === "Trial" && tabNames.slice(1).every((t) => ["Safe", "Medium", "Big"].includes(t)),
+  check(tabNames[0] === "Trial" && tabNames.slice(1).every((t) => ["Solid", "Value", "Big"].includes(t)),
     `[${scheme}] Trial is the first slip tab (${tabNames.join(", ")})`);
   check(await trialCard.count() === 0
-    && await trialPage.getByRole("tab", { name: "Safe", exact: true }).getAttribute("aria-selected") === "true",
-    `[${scheme}] Safe tab still opens by default`);
+    && await trialPage.getByRole("tab", { name: "Solid", exact: true }).getAttribute("aria-selected") === "true",
+    `[${scheme}] Solid tab still opens by default`);
   await trialPage.getByRole("tab", { name: "Trial", exact: true }).click();
   await trialCard.waitFor();
   check(await trialCard.getByText("TRIAL42").count() === 1, `[${scheme}] Trial card shows its Betpawa booking code`);

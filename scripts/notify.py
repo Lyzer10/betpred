@@ -19,6 +19,7 @@ PREDICTIONS = Path(__file__).resolve().parents[1] / "web" / "public" / "data" / 
 EAT = timezone(timedelta(hours=3))
 APP_URL = "https://betpredz.vercel.app"
 ARCHIVE = PREDICTIONS.parent / "archive"
+TIER_NAMES = {"safe": "Solid", "medium": "Value"}   # internal names kept since 23 Dec 2026
 
 # Planned check-ins with Claude (PROJECT.md section 5). A reminder rides on the first final-slips
 # notification on or after its date (a check-in can fall on a day without matches, e.g. an
@@ -69,9 +70,9 @@ def message(published: dict, now: datetime, match_days: list[str] | None = None)
     if not day:
         return None
     first = datetime.fromisoformat(day["first_kickoff_utc"].replace("Z", "")).replace(tzinfo=timezone.utc)
-    lines = [f"{tier.title()}: odds {slip['total_odds']:.2f} · {slip['win_probability']:.0%} chance · {len(slip['legs'])} matches"
+    lines = [f"{TIER_NAMES.get(tier, tier.title())}: odds {slip['total_odds']:.2f} · {slip['win_probability']:.0%} chance · {len(slip['legs'])} matches"
              + (f" · Betpawa code {slip['booking_code']}" if slip.get("booking_code") else "")
-             for tier, slip in day["slips"].items() if slip.get("final")]
+             for tier, slip in [*day["slips"].items(), ("Trial", day.get("trial_slip") or {})] if slip.get("final")]
     if not lines:
         return None
     note = checkin_note(today, _archive_days() if match_days is None else match_days)

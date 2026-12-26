@@ -3472,7 +3472,35 @@
      "fair_odds": 1.23,
      "betpawa_odds": 1.19
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     1,
+     1
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": true,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": true,
+     "double_x2": true,
+     "double_12": false
+    },
+    "source": "ESPN",
+    "event_id": "401878733"
+   }
   },
   {
    "league": {
@@ -4396,7 +4424,7 @@
      "betpawa_price_id": "1619293950",
      "fair_odds": 1.54,
      "price_warning": false,
-     "won": null
+     "won": false
     },
     {
      "date": "2026-12-26",
@@ -4484,7 +4512,7 @@
      "betpawa_price_id": "1619293967",
      "fair_odds": 1.29,
      "price_warning": false,
-     "won": null
+     "won": true
     },
     {
      "date": "2026-12-26",
@@ -4567,8 +4595,12 @@
     "margin": null,
     "time": "17:30",
     "kickoff_utc": "2026-12-26T17:30:00Z",
-    "won": null,
-    "betpawa_price_id": "1619293954"
+    "won": false,
+    "betpawa_price_id": "1619293954",
+    "score": [
+     1,
+     1
+    ]
    },
    {
     "match_id": "EPL|2026-12-26|Newcastle|Manchester City",

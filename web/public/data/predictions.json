@@ -4961,7 +4961,7 @@
               "betpawa_price_id": "1625280625",
               "fair_odds": 1.65,
               "price_warning": false,
-              "won": null
+              "won": false
             },
             {
               "date": "2026-12-26",
@@ -4988,7 +4988,7 @@
           "method": "fresh",
           "rules": "solid_value",
           "final": true,
-          "status": "pending",
+          "status": "lost",
           "locked": true
         }
       },
@@ -5099,13 +5099,17 @@
             "margin": null,
             "time": "17:15",
             "kickoff_utc": "2026-12-26T17:15:00Z",
-            "won": null,
-            "betpawa_price_id": "1625280889"
+            "won": false,
+            "betpawa_price_id": "1625280889",
+            "score": [
+              0,
+              0
+            ]
           }
         ],
         "method": "fresh",
         "final": true,
-        "status": "pending",
+        "status": "lost",
         "locked": true
       }
     },
@@ -14360,7 +14364,7 @@
           "betpawa_price_id": "1625280625",
           "fair_odds": 1.65,
           "price_warning": false,
-          "won": null
+          "won": false
         },
         {
           "date": "2026-12-26",
@@ -14387,7 +14391,7 @@
       "method": "fresh",
       "rules": "solid_value",
       "final": true,
-      "status": "pending"
+      "status": "lost"
     },
     {
       "round": "2026-12-27",
@@ -14875,6 +14879,35 @@
         "double_1x": false,
         "double_x2": true,
         "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "home": "Oud-Heverlee Leuven",
+      "away": "Westerlo",
+      "score": [
+        0,
+        0
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": true,
+        "away_win": false,
+        "over_0.5": false,
+        "over_1.5": false,
+        "over_2.5": false,
+        "over_3.5": false,
+        "under_2.5": true,
+        "under_3.5": true,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": false,
+        "away_1up": false,
+        "home_first": false,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": true,
+        "double_12": false
       }
     },
     {
@@ -51947,7 +51980,7 @@
     {
       "date": "2026-12-26",
       "fixtures": 12,
-      "settled": 7
+      "settled": 8
     },
     {
       "date": "2026-12-22",
@@ -53885,7 +53918,7 @@
     "balance": -14850,
     "staked": 95500,
     "returned": 65650,
-    "pending_stake": 2500,
+    "pending_stake": 0,
     "methods": {
       "old": {
         "slips": 32,
@@ -53894,25 +53927,25 @@
         "profit": -20810
       },
       "new": {
-        "slips": 25,
+        "slips": 26,
         "won": 9,
-        "staked": 42500,
-        "profit": -4040
+        "staked": 43500,
+        "profit": -5040
       },
       "solid_value": {
-        "slips": 1,
+        "slips": 2,
         "won": 0,
-        "staked": 2500,
-        "profit": -2500
+        "staked": 4000,
+        "profit": -4000
       }
     },
-    "profit": -27350,
+    "profit": -29850,
     "tiers": {
       "trial": {
         "slips": 17,
         "won": 6,
-        "lost": 10,
-        "pending": 1,
+        "lost": 11,
+        "pending": 0,
         "staked": 17000,
         "returned": 18250.0,
         "profit": 1250
@@ -53929,8 +53962,8 @@
       "medium": {
         "slips": 17,
         "won": 3,
-        "lost": 13,
-        "pending": 1,
+        "lost": 14,
+        "pending": 0,
         "staked": 25500,
         "returned": 15825.0,
         "profit": -9675
@@ -54407,7 +54440,7 @@
         "tier": "trial",
         "stake": 1000,
         "odds": 3.0,
-        "status": "pending",
+        "status": "lost",
         "returned": 0
       },
       {
@@ -54423,7 +54456,7 @@
         "tier": "medium",
         "stake": 1500,
         "odds": 3.31,
-        "status": "pending",
+        "status": "lost",
         "returned": 0
       }
     ]

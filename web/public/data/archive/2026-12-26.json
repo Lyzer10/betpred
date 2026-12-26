@@ -3152,7 +3152,35 @@
      "fair_odds": 1.33,
      "betpawa_odds": 1.28
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     0,
+     0
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": true,
+     "away_win": false,
+     "over_0.5": false,
+     "over_1.5": false,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": false,
+     "btts_no": true,
+     "home_1up": false,
+     "away_1up": false,
+     "home_first": false,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": true,
+     "double_12": false
+    },
+    "source": "ESPN",
+    "event_id": "401878902"
+   }
   },
   {
    "league": {
@@ -4477,7 +4505,7 @@
      "betpawa_price_id": "1625280625",
      "fair_odds": 1.65,
      "price_warning": false,
-     "won": null
+     "won": false
     },
     {
      "date": "2026-12-26",
@@ -4505,7 +4533,7 @@
    "rules": "solid_value",
    "final": true,
    "locked": true,
-   "status": "pending"
+   "status": "lost"
   }
  },
  "trial_slip": {
@@ -4615,13 +4643,17 @@
     "margin": null,
     "time": "17:15",
     "kickoff_utc": "2026-12-26T17:15:00Z",
-    "won": null,
-    "betpawa_price_id": "1625280889"
+    "won": false,
+    "betpawa_price_id": "1625280889",
+    "score": [
+     0,
+     0
+    ]
    }
   ],
   "method": "fresh",
   "final": true,
   "locked": true,
-  "status": "pending"
+  "status": "lost"
  }
 }

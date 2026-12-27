@@ -8841,7 +8841,7 @@
         "betpawa_price_id": "1625273460",
         "fair_odds": 1.55,
         "price_warning": false,
-        "won": null
+        "won": true
       }
     ],
     "method": "fresh",
@@ -8852,17 +8852,17 @@
   {
     "round": "2026-12-27",
     "tier": "safe",
-    "generated_at": "2026-12-26T15:03:27.227703Z",
-    "total_odds": 2.2,
-    "win_probability": 0.4314,
+    "generated_at": "2026-12-27T04:03:13.407195Z",
+    "total_odds": 2.21,
+    "win_probability": 0.4336,
     "odds_source": "betpawa",
-    "expected_value": -0.0504,
+    "expected_value": -0.0419,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
         "min_correct": 2,
-        "probability": 0.8536
+        "probability": 0.8527
       }
     ],
     "legs": [
@@ -8879,11 +8879,97 @@
         "away": "Arsenal",
         "market": "away_1up",
         "label": "Away 1Up",
-        "probability": 0.7935,
+        "probability": 0.7881,
         "estimated_odds": 1.2,
-        "betpawa_odds": 1.25,
+        "betpawa_odds": 1.26,
         "betpawa_price_id": "1619266562",
-        "fair_odds": 1.26,
+        "fair_odds": 1.27,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-27",
+        "time": "18:15",
+        "kickoff_utc": "2026-12-27T18:15:00Z",
+        "league": {
+          "code": "JUPILER",
+          "name": "Belgian Pro League",
+          "country": "Belgium"
+        },
+        "home": "Mechelen",
+        "away": "Waregem",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.7647,
+        "estimated_odds": 1.2,
+        "betpawa_odds": 1.28,
+        "betpawa_price_id": "1625249774",
+        "fair_odds": 1.31,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-27",
+        "time": "15:30",
+        "kickoff_utc": "2026-12-27T15:30:00Z",
+        "league": {
+          "code": "PRIMEIRA",
+          "name": "Primeira Liga",
+          "country": "Portugal"
+        },
+        "home": "Santa Clara",
+        "away": "Estrela",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.7195,
+        "estimated_odds": 1.28,
+        "betpawa_odds": 1.37,
+        "betpawa_price_id": "1625328947",
+        "fair_odds": 1.39,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "method": "fresh",
+    "rules": "solid_value",
+    "final": false,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-27",
+    "tier": "medium",
+    "generated_at": "2026-12-27T04:03:13.407195Z",
+    "total_odds": 3.33,
+    "win_probability": 0.278,
+    "odds_source": "betpawa",
+    "expected_value": -0.0751,
+    "kelly": 0.0,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 2,
+        "probability": 0.7293
+      }
+    ],
+    "legs": [
+      {
+        "date": "2026-12-27",
+        "time": "14:00",
+        "kickoff_utc": "2026-12-27T14:00:00Z",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Coventry",
+        "away": "Chelsea",
+        "market": "away_1up",
+        "label": "Away 1Up",
+        "probability": 0.7159,
+        "estimated_odds": 1.3,
+        "betpawa_odds": 1.37,
+        "betpawa_price_id": "1619294165",
+        "fair_odds": 1.4,
         "price_warning": false,
         "won": null
       },
@@ -8919,124 +9005,13 @@
         },
         "home": "Gent",
         "away": "Antwerp",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.7877,
-        "estimated_odds": 1.2,
-        "betpawa_odds": 1.24,
-        "betpawa_price_id": "1625281216",
-        "fair_odds": 1.27,
-        "price_warning": false,
-        "won": null
-      }
-    ],
-    "method": "fresh",
-    "rules": "solid_value",
-    "final": false,
-    "status": "pending"
-  },
-  {
-    "round": "2026-12-27",
-    "tier": "medium",
-    "generated_at": "2026-12-26T15:03:27.227703Z",
-    "total_odds": 3.31,
-    "win_probability": 0.2735,
-    "odds_source": "betpawa",
-    "expected_value": -0.0945,
-    "kelly": 0.0,
-    "price_warning": false,
-    "flexi": [
-      {
-        "min_correct": 3,
-        "probability": 0.6931
-      },
-      {
-        "min_correct": 2,
-        "probability": 0.9334
-      }
-    ],
-    "legs": [
-      {
-        "date": "2026-12-27",
-        "time": "14:00",
-        "kickoff_utc": "2026-12-27T14:00:00Z",
-        "league": {
-          "code": "EPL",
-          "name": "Premier League",
-          "country": "England"
-        },
-        "home": "Coventry",
-        "away": "Chelsea",
-        "market": "away_1up",
-        "label": "Away 1Up",
-        "probability": 0.7179,
-        "estimated_odds": 1.3,
-        "betpawa_odds": 1.36,
-        "betpawa_price_id": "1619294165",
-        "fair_odds": 1.39,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-27",
-        "time": "19:00",
-        "kickoff_utc": "2026-12-27T19:00:00Z",
-        "league": {
-          "code": "EPL",
-          "name": "Premier League",
-          "country": "England"
-        },
-        "home": "Crystal Palace",
-        "away": "Arsenal",
-        "market": "away_win",
-        "label": "Away win",
-        "probability": 0.6917,
-        "estimated_odds": 1.41,
-        "betpawa_odds": 1.42,
-        "betpawa_price_id": "1619266545",
-        "fair_odds": 1.45,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-27",
-        "time": "12:30",
-        "kickoff_utc": "2026-12-27T12:30:00Z",
-        "league": {
-          "code": "JUPILER",
-          "name": "Belgian Pro League",
-          "country": "Belgium"
-        },
-        "home": "Anderlecht",
-        "away": "St Truiden",
-        "market": "double_12",
-        "label": "Home or away",
-        "probability": 0.7616,
-        "estimated_odds": 1.23,
-        "betpawa_odds": 1.27,
-        "betpawa_price_id": "1625169316",
-        "fair_odds": 1.31,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-27",
-        "time": "15:30",
-        "kickoff_utc": "2026-12-27T15:30:00Z",
-        "league": {
-          "code": "PRIMEIRA",
-          "name": "Primeira Liga",
-          "country": "Portugal"
-        },
-        "home": "Santa Clara",
-        "away": "Estrela",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.7232,
-        "estimated_odds": 1.28,
-        "betpawa_odds": 1.35,
-        "betpawa_price_id": "1625328947",
-        "fair_odds": 1.38,
+        "market": "over_2.5",
+        "label": "Over 2.5 goals",
+        "probability": 0.5627,
+        "estimated_odds": 1.76,
+        "betpawa_odds": 1.71,
+        "betpawa_price_id": "1625281501",
+        "fair_odds": 1.78,
         "price_warning": false,
         "won": null
       }
@@ -9049,17 +9024,17 @@
   {
     "round": "2026-12-28",
     "tier": "safe",
-    "generated_at": "2026-12-26T15:03:27.227703Z",
-    "total_odds": 2.23,
-    "win_probability": 0.3958,
+    "generated_at": "2026-12-27T04:03:13.407195Z",
+    "total_odds": 2.21,
+    "win_probability": 0.4012,
     "odds_source": "betpawa",
-    "expected_value": -0.1179,
+    "expected_value": -0.1125,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
         "min_correct": 2,
-        "probability": 0.8263
+        "probability": 0.8299
       }
     ],
     "legs": [
@@ -9076,7 +9051,7 @@
         "away": "Sp Braga",
         "market": "double_12",
         "label": "Home or away",
-        "probability": 0.7578,
+        "probability": 0.758,
         "estimated_odds": 1.24,
         "betpawa_odds": 1.27,
         "betpawa_price_id": "1625785384",
@@ -9097,7 +9072,7 @@
         "away": "Arouca",
         "market": "double_1x",
         "label": "Home or draw",
-        "probability": 0.7398,
+        "probability": 0.7391,
         "estimated_odds": 1.27,
         "betpawa_odds": 1.3,
         "betpawa_price_id": "1625785403",
@@ -9118,11 +9093,11 @@
         "away": "Nacional",
         "market": "over_2.5",
         "label": "Over 2.5 goals",
-        "probability": 0.7059,
+        "probability": 0.7161,
         "estimated_odds": 1.33,
-        "betpawa_odds": 1.35,
+        "betpawa_odds": 1.34,
         "betpawa_price_id": "1625847286",
-        "fair_odds": 1.42,
+        "fair_odds": 1.4,
         "price_warning": false,
         "won": null
       }

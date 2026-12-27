@@ -8852,17 +8852,17 @@
   {
     "round": "2026-12-27",
     "tier": "safe",
-    "generated_at": "2026-12-27T10:03:18.876067Z",
-    "total_odds": 2.21,
-    "win_probability": 0.428,
+    "generated_at": "2026-12-27T11:47:42.152791Z",
+    "total_odds": 2.2,
+    "win_probability": 0.4347,
     "odds_source": "betpawa",
-    "expected_value": -0.0544,
+    "expected_value": -0.0434,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
         "min_correct": 2,
-        "probability": 0.8494
+        "probability": 0.8557
       }
     ],
     "legs": [
@@ -8879,97 +8879,11 @@
         "away": "Arsenal",
         "market": "away_1up",
         "label": "Away 1Up",
-        "probability": 0.7912,
+        "probability": 0.7878,
         "estimated_odds": 1.2,
-        "betpawa_odds": 1.25,
+        "betpawa_odds": 1.26,
         "betpawa_price_id": "1619266562",
-        "fair_odds": 1.26,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-27",
-        "time": "18:15",
-        "kickoff_utc": "2026-12-27T18:15:00Z",
-        "league": {
-          "code": "JUPILER",
-          "name": "Belgian Pro League",
-          "country": "Belgium"
-        },
-        "home": "Mechelen",
-        "away": "Waregem",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.7594,
-        "estimated_odds": 1.2,
-        "betpawa_odds": 1.29,
-        "betpawa_price_id": "1625249774",
-        "fair_odds": 1.32,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-27",
-        "time": "15:30",
-        "kickoff_utc": "2026-12-27T15:30:00Z",
-        "league": {
-          "code": "PRIMEIRA",
-          "name": "Primeira Liga",
-          "country": "Portugal"
-        },
-        "home": "Santa Clara",
-        "away": "Estrela",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.7123,
-        "estimated_odds": 1.28,
-        "betpawa_odds": 1.37,
-        "betpawa_price_id": "1625328947",
-        "fair_odds": 1.4,
-        "price_warning": false,
-        "won": null
-      }
-    ],
-    "method": "fresh",
-    "rules": "solid_value",
-    "final": false,
-    "status": "pending"
-  },
-  {
-    "round": "2026-12-27",
-    "tier": "medium",
-    "generated_at": "2026-12-27T10:03:18.876067Z",
-    "total_odds": 3.3,
-    "win_probability": 0.2789,
-    "odds_source": "betpawa",
-    "expected_value": -0.079,
-    "kelly": 0.0,
-    "price_warning": false,
-    "flexi": [
-      {
-        "min_correct": 2,
-        "probability": 0.7303
-      }
-    ],
-    "legs": [
-      {
-        "date": "2026-12-27",
-        "time": "14:00",
-        "kickoff_utc": "2026-12-27T14:00:00Z",
-        "league": {
-          "code": "EPL",
-          "name": "Premier League",
-          "country": "England"
-        },
-        "home": "Coventry",
-        "away": "Chelsea",
-        "market": "away_1up",
-        "label": "Away 1Up",
-        "probability": 0.7166,
-        "estimated_odds": 1.3,
-        "betpawa_odds": 1.36,
-        "betpawa_price_id": "1619294165",
-        "fair_odds": 1.4,
+        "fair_odds": 1.27,
         "price_warning": false,
         "won": null
       },
@@ -9005,6 +8919,92 @@
         },
         "home": "Gent",
         "away": "Antwerp",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.7977,
+        "estimated_odds": 1.2,
+        "betpawa_odds": 1.23,
+        "betpawa_price_id": "1625281216",
+        "fair_odds": 1.25,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "method": "fresh",
+    "rules": "solid_value",
+    "final": true,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-27",
+    "tier": "medium",
+    "generated_at": "2026-12-27T11:47:42.152791Z",
+    "total_odds": 3.33,
+    "win_probability": 0.2767,
+    "odds_source": "betpawa",
+    "expected_value": -0.0797,
+    "kelly": 0.0,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 2,
+        "probability": 0.7278
+      }
+    ],
+    "legs": [
+      {
+        "date": "2026-12-27",
+        "time": "14:00",
+        "kickoff_utc": "2026-12-27T14:00:00Z",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Coventry",
+        "away": "Chelsea",
+        "market": "away_1up",
+        "label": "Away 1Up",
+        "probability": 0.7182,
+        "estimated_odds": 1.3,
+        "betpawa_odds": 1.36,
+        "betpawa_price_id": "1619294165",
+        "fair_odds": 1.39,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-27",
+        "time": "19:00",
+        "kickoff_utc": "2026-12-27T19:00:00Z",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Crystal Palace",
+        "away": "Arsenal",
+        "market": "away_win",
+        "label": "Away win",
+        "probability": 0.6848,
+        "estimated_odds": 1.41,
+        "betpawa_odds": 1.43,
+        "betpawa_price_id": "1619266545",
+        "fair_odds": 1.46,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-27",
+        "time": "17:30",
+        "kickoff_utc": "2026-12-27T17:30:00Z",
+        "league": {
+          "code": "JUPILER",
+          "name": "Belgian Pro League",
+          "country": "Belgium"
+        },
+        "home": "Gent",
+        "away": "Antwerp",
         "market": "over_2.5",
         "label": "Over 2.5 goals",
         "probability": 0.5627,
@@ -9018,23 +9018,23 @@
     ],
     "method": "fresh",
     "rules": "solid_value",
-    "final": false,
+    "final": true,
     "status": "pending"
   },
   {
     "round": "2026-12-28",
     "tier": "safe",
-    "generated_at": "2026-12-27T10:03:18.876067Z",
-    "total_odds": 2.28,
-    "win_probability": 0.3965,
+    "generated_at": "2026-12-27T11:47:42.152791Z",
+    "total_odds": 2.21,
+    "win_probability": 0.4115,
     "odds_source": "betpawa",
-    "expected_value": -0.0957,
+    "expected_value": -0.0887,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
         "min_correct": 2,
-        "probability": 0.8268
+        "probability": 0.8405
       }
     ],
     "legs": [
@@ -9049,13 +9049,13 @@
         },
         "home": "Maritimo",
         "away": "Sp Braga",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.7582,
-        "estimated_odds": 1.25,
-        "betpawa_odds": 1.29,
-        "betpawa_price_id": "1625877009",
-        "fair_odds": 1.32,
+        "market": "double_x2",
+        "label": "Away or draw",
+        "probability": 0.8185,
+        "estimated_odds": 1.15,
+        "betpawa_odds": 1.18,
+        "betpawa_price_id": "1625785383",
+        "fair_odds": 1.22,
         "price_warning": false,
         "won": null
       },
@@ -9070,13 +9070,13 @@
         },
         "home": "Gil Vicente",
         "away": "Arouca",
-        "market": "double_1x",
-        "label": "Home or draw",
-        "probability": 0.7391,
-        "estimated_odds": 1.27,
-        "betpawa_odds": 1.3,
-        "betpawa_price_id": "1625785403",
-        "fair_odds": 1.35,
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.7159,
+        "estimated_odds": 1.3,
+        "betpawa_odds": 1.37,
+        "betpawa_price_id": "1625846439",
+        "fair_odds": 1.4,
         "price_warning": false,
         "won": null
       },
@@ -9093,11 +9093,11 @@
         "away": "Nacional",
         "market": "over_2.5",
         "label": "Over 2.5 goals",
-        "probability": 0.7075,
+        "probability": 0.7022,
         "estimated_odds": 1.33,
-        "betpawa_odds": 1.36,
+        "betpawa_odds": 1.37,
         "betpawa_price_id": "1625847286",
-        "fair_odds": 1.41,
+        "fair_odds": 1.42,
         "price_warning": false,
         "won": null
       }

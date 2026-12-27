@@ -2093,8 +2093,12 @@
         "margin": null,
         "time": "15:00",
         "kickoff_utc": "2026-12-27T15:00:00Z",
-        "won": null,
-        "betpawa_price_id": "1625170169"
+        "won": false,
+        "betpawa_price_id": "1625170169",
+        "score": [
+          0,
+          1
+        ]
       },
       {
         "match_id": "JUPILER|2026-12-27|Gent|Antwerp",
@@ -2123,6 +2127,6 @@
     ],
     "method": "fresh",
     "final": true,
-    "status": "pending"
+    "status": "lost"
   }
 ]

@@ -1114,7 +1114,35 @@
      "fair_odds": 1.21,
      "betpawa_odds": 1.17
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     0,
+     1
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": false,
+     "away_win": true,
+     "over_0.5": true,
+     "over_1.5": false,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": false,
+     "btts_no": true,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": false,
+     "double_x2": true,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401878905"
+   }
   },
   {
    "league": {
@@ -2704,7 +2732,7 @@
      "betpawa_price_id": "1625169246",
      "fair_odds": 1.45,
      "price_warning": false,
-     "won": null
+     "won": false
     },
     {
      "date": "2026-12-27",
@@ -2732,7 +2760,7 @@
    "rules": "solid_value",
    "final": true,
    "locked": true,
-   "status": "pending"
+   "status": "lost"
   },
   "medium": {
    "total_odds": 3.33,
@@ -2906,8 +2934,12 @@
     "margin": null,
     "time": "15:00",
     "kickoff_utc": "2026-12-27T15:00:00Z",
-    "won": null,
-    "betpawa_price_id": "1625170169"
+    "won": false,
+    "betpawa_price_id": "1625170169",
+    "score": [
+     0,
+     1
+    ]
    },
    {
     "match_id": "JUPILER|2026-12-27|Gent|Antwerp",
@@ -2937,6 +2969,6 @@
   "method": "fresh",
   "final": true,
   "locked": true,
-  "status": "pending"
+  "status": "lost"
  }
 }

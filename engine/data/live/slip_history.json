@@ -9024,17 +9024,17 @@
   {
     "round": "2026-12-28",
     "tier": "safe",
-    "generated_at": "2026-12-27T15:04:09.508376Z",
-    "total_odds": 2.21,
-    "win_probability": 0.4115,
+    "generated_at": "2026-12-28T04:02:36.613815Z",
+    "total_odds": 2.23,
+    "win_probability": 0.4072,
     "odds_source": "betpawa",
-    "expected_value": -0.0887,
+    "expected_value": -0.0906,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
         "min_correct": 2,
-        "probability": 0.8405
+        "probability": 0.8371
       }
     ],
     "legs": [
@@ -9051,11 +9051,11 @@
         "away": "Sp Braga",
         "market": "double_x2",
         "label": "Away or draw",
-        "probability": 0.8185,
+        "probability": 0.811,
         "estimated_odds": 1.15,
-        "betpawa_odds": 1.18,
+        "betpawa_odds": 1.19,
         "betpawa_price_id": "1625785383",
-        "fair_odds": 1.22,
+        "fair_odds": 1.23,
         "price_warning": false,
         "won": null
       },
@@ -9072,7 +9072,7 @@
         "away": "Arouca",
         "market": "over_1.5",
         "label": "Over 1.5 goals",
-        "probability": 0.7159,
+        "probability": 0.7157,
         "estimated_odds": 1.3,
         "betpawa_odds": 1.37,
         "betpawa_price_id": "1625846439",
@@ -9093,11 +9093,208 @@
         "away": "Nacional",
         "market": "over_2.5",
         "label": "Over 2.5 goals",
-        "probability": 0.7022,
+        "probability": 0.7015,
         "estimated_odds": 1.33,
         "betpawa_odds": 1.37,
         "betpawa_price_id": "1625847286",
-        "fair_odds": 1.42,
+        "fair_odds": 1.43,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "method": "fresh",
+    "rules": "solid_value",
+    "final": false,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-29",
+    "tier": "safe",
+    "generated_at": "2026-12-28T04:02:36.613815Z",
+    "total_odds": 2.21,
+    "win_probability": 0.4183,
+    "odds_source": "betpawa",
+    "expected_value": -0.074,
+    "kelly": 0.0,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 2,
+        "probability": 0.8648
+      }
+    ],
+    "legs": [
+      {
+        "date": "2026-12-29",
+        "time": "19:30",
+        "kickoff_utc": "2026-12-29T19:30:00Z",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Tottenham",
+        "away": "Brighton",
+        "market": "over_0.5",
+        "label": "Over 0.5 goals",
+        "probability": 0.9333,
+        "estimated_odds": 1.01,
+        "betpawa_odds": 1.05,
+        "betpawa_price_id": "1624475341",
+        "fair_odds": 1.07,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-29",
+        "time": "18:45",
+        "kickoff_utc": "2026-12-29T18:45:00Z",
+        "league": {
+          "code": "PRIMEIRA",
+          "name": "Primeira Liga",
+          "country": "Portugal"
+        },
+        "home": "Casa Pia",
+        "away": "Famalicao",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.7218,
+        "estimated_odds": 1.29,
+        "betpawa_odds": 1.36,
+        "betpawa_price_id": "1625889540",
+        "fair_odds": 1.39,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-29",
+        "time": "20:45",
+        "kickoff_utc": "2026-12-29T20:45:00Z",
+        "league": {
+          "code": "PRIMEIRA",
+          "name": "Primeira Liga",
+          "country": "Portugal"
+        },
+        "home": "Benfica",
+        "away": "Sp Lisbon",
+        "market": "over_2.5",
+        "label": "Over 2.5 goals",
+        "probability": 0.621,
+        "estimated_odds": 1.5,
+        "betpawa_odds": 1.55,
+        "betpawa_price_id": "1625917022",
+        "fair_odds": 1.61,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "method": "fresh",
+    "rules": "solid_value",
+    "final": false,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-29",
+    "tier": "medium",
+    "generated_at": "2026-12-28T04:02:36.613815Z",
+    "total_odds": 3.33,
+    "win_probability": 0.2627,
+    "odds_source": "betpawa",
+    "expected_value": -0.1258,
+    "kelly": 0.0,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 3,
+        "probability": 0.6982
+      },
+      {
+        "min_correct": 2,
+        "probability": 0.9405
+      }
+    ],
+    "legs": [
+      {
+        "date": "2026-12-29",
+        "time": "19:30",
+        "kickoff_utc": "2026-12-29T19:30:00Z",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Hull",
+        "away": "Leeds",
+        "market": "double_x2",
+        "label": "Away or draw",
+        "probability": 0.7866,
+        "estimated_odds": 1.19,
+        "betpawa_odds": 1.23,
+        "betpawa_price_id": "1623475130",
+        "fair_odds": 1.27,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-29",
+        "time": "19:30",
+        "kickoff_utc": "2026-12-29T19:30:00Z",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Tottenham",
+        "away": "Brighton",
+        "market": "away_1up",
+        "label": "Away 1Up",
+        "probability": 0.5559,
+        "estimated_odds": 1.69,
+        "betpawa_odds": 1.7,
+        "betpawa_price_id": "1623476109",
+        "fair_odds": 1.8,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-29",
+        "time": "20:15",
+        "kickoff_utc": "2026-12-29T20:15:00Z",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Everton",
+        "away": "Manchester City",
+        "market": "away_1up",
+        "label": "Away 1Up",
+        "probability": 0.72,
+        "estimated_odds": 1.3,
+        "betpawa_odds": 1.36,
+        "betpawa_price_id": "1624449487",
+        "fair_odds": 1.39,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-29",
+        "time": "20:45",
+        "kickoff_utc": "2026-12-29T20:45:00Z",
+        "league": {
+          "code": "PRIMEIRA",
+          "name": "Primeira Liga",
+          "country": "Portugal"
+        },
+        "home": "Benfica",
+        "away": "Sp Lisbon",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.8345,
+        "estimated_odds": 1.12,
+        "betpawa_odds": 1.17,
+        "betpawa_price_id": "1625917032",
+        "fair_odds": 1.2,
         "price_warning": false,
         "won": null
       }

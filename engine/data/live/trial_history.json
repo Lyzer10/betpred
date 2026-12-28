@@ -2132,5 +2132,70 @@
     "method": "fresh",
     "final": true,
     "status": "lost"
+  },
+  {
+    "round": "2026-12-29",
+    "tier": "trial",
+    "generated_at": "2026-12-28T04:02:36.613815Z",
+    "trial": true,
+    "stake_cap": 0.01,
+    "total_odds": 3.03,
+    "win_probability": 0.3201,
+    "expected_value": -0.0289,
+    "odds_source": "betpawa",
+    "margin": null,
+    "legs": [
+      {
+        "match_id": "EPL|2026-12-29|Hull|Leeds",
+        "date": "2026-12-29",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Hull",
+        "away": "Leeds",
+        "market": "away_2up",
+        "label": "Away win (2UP)",
+        "probability": 0.5327,
+        "raw_probability": 0.5327,
+        "betpawa_odds": 1.85,
+        "fair_odds": 1.88,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "19:30",
+        "kickoff_utc": "2026-12-29T19:30:00Z",
+        "won": null,
+        "betpawa_price_id": "1623475120"
+      },
+      {
+        "match_id": "EPL|2026-12-29|Everton|Manchester City",
+        "date": "2026-12-29",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Everton",
+        "away": "Manchester City",
+        "market": "away_2up",
+        "label": "Away win (2UP)",
+        "probability": 0.6008,
+        "raw_probability": 0.6008,
+        "betpawa_odds": 1.64,
+        "fair_odds": 1.66,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "20:15",
+        "kickoff_utc": "2026-12-29T20:15:00Z",
+        "won": null,
+        "betpawa_price_id": "1624449397"
+      }
+    ],
+    "method": "fresh",
+    "final": false,
+    "status": "pending"
   }
 ]

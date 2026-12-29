@@ -4011,7 +4011,7 @@
               "betpawa_price_id": "1624448824",
               "fair_odds": 1.38,
               "price_warning": false,
-              "won": null
+              "won": true
             },
             {
               "date": "2026-12-29",
@@ -4095,8 +4095,12 @@
             "margin": null,
             "time": "19:30",
             "kickoff_utc": "2026-12-29T19:30:00Z",
-            "won": null,
-            "betpawa_price_id": "1623476096"
+            "won": false,
+            "betpawa_price_id": "1623476096",
+            "score": [
+              1,
+              1
+            ]
           },
           {
             "match_id": "EPL|2026-12-29|Everton|Manchester City",
@@ -4125,7 +4129,7 @@
         ],
         "method": "fresh",
         "final": true,
-        "status": "pending",
+        "status": "lost",
         "locked": false,
         "booking_code": "N2IIH0J"
       }
@@ -13644,7 +13648,7 @@
           "betpawa_price_id": "1624448824",
           "fair_odds": 1.38,
           "price_warning": false,
-          "won": null
+          "won": true
         },
         {
           "date": "2026-12-29",
@@ -13917,6 +13921,64 @@
         "away_1up": true,
         "home_first": false,
         "away_first": true,
+        "double_1x": true,
+        "double_x2": true,
+        "double_12": false
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "home": "Hull",
+      "away": "Leeds",
+      "score": [
+        0,
+        5
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": false,
+        "away_win": true,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": false,
+        "btts_no": true,
+        "home_1up": false,
+        "away_1up": true,
+        "home_first": false,
+        "away_first": true,
+        "double_1x": false,
+        "double_x2": true,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "home": "Tottenham",
+      "away": "Brighton",
+      "score": [
+        1,
+        1
+      ],
+      "outcomes": {
+        "home_win": false,
+        "draw": true,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": false,
+        "over_3.5": false,
+        "under_2.5": true,
+        "under_3.5": true,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
         "double_1x": true,
         "double_x2": true,
         "double_12": false
@@ -49421,7 +49483,7 @@
     {
       "date": "2026-12-29",
       "fixtures": 5,
-      "settled": 1
+      "settled": 3
     },
     {
       "date": "2026-12-28",
@@ -51392,7 +51454,7 @@
     "balance": -21700,
     "staked": 108000,
     "returned": 71300,
-    "pending_stake": 5000,
+    "pending_stake": 4000,
     "methods": {
       "old": {
         "slips": 32,
@@ -51401,10 +51463,10 @@
         "profit": -20810
       },
       "new": {
-        "slips": 27,
+        "slips": 28,
         "won": 9,
-        "staked": 44500,
-        "profit": -6040
+        "staked": 45500,
+        "profit": -7040
       },
       "solid_value": {
         "slips": 5,
@@ -51413,13 +51475,13 @@
         "profit": -4850
       }
     },
-    "profit": -31700,
+    "profit": -32700,
     "tiers": {
       "trial": {
         "slips": 19,
         "won": 6,
-        "lost": 12,
-        "pending": 1,
+        "lost": 13,
+        "pending": 0,
         "staked": 19000,
         "returned": 18250.0,
         "profit": -750
@@ -51970,7 +52032,7 @@
         "tier": "trial",
         "stake": 1000,
         "odds": 3.02,
-        "status": "pending",
+        "status": "lost",
         "returned": 0
       },
       {

@@ -9110,131 +9110,20 @@
   {
     "round": "2026-12-29",
     "tier": "safe",
-    "generated_at": "2026-12-29T04:03:56.717118Z",
-    "total_odds": 2.22,
-    "win_probability": 0.416,
+    "generated_at": "2026-12-29T10:03:16.198247Z",
+    "total_odds": 2.2,
+    "win_probability": 0.4258,
     "odds_source": "betpawa",
-    "expected_value": -0.0777,
+    "expected_value": -0.0621,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
         "min_correct": 2,
-        "probability": 0.843
+        "probability": 0.8493
       }
     ],
     "legs": [
-      {
-        "date": "2026-12-29",
-        "time": "19:30",
-        "kickoff_utc": "2026-12-29T19:30:00Z",
-        "league": {
-          "code": "EPL",
-          "name": "Premier League",
-          "country": "England"
-        },
-        "home": "Hull",
-        "away": "Leeds",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.7133,
-        "estimated_odds": 1.29,
-        "betpawa_odds": 1.36,
-        "betpawa_price_id": "1624448824",
-        "fair_odds": 1.4,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-29",
-        "time": "20:15",
-        "kickoff_utc": "2026-12-29T20:15:00Z",
-        "league": {
-          "code": "EPL",
-          "name": "Premier League",
-          "country": "England"
-        },
-        "home": "Everton",
-        "away": "Manchester City",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.8162,
-        "estimated_odds": 1.13,
-        "betpawa_odds": 1.19,
-        "betpawa_price_id": "1623583584",
-        "fair_odds": 1.23,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2026-12-29",
-        "time": "18:45",
-        "kickoff_utc": "2026-12-29T18:45:00Z",
-        "league": {
-          "code": "PRIMEIRA",
-          "name": "Primeira Liga",
-          "country": "Portugal"
-        },
-        "home": "Casa Pia",
-        "away": "Famalicao",
-        "market": "over_1.5",
-        "label": "Over 1.5 goals",
-        "probability": 0.7145,
-        "estimated_odds": 1.31,
-        "betpawa_odds": 1.37,
-        "betpawa_price_id": "1625889540",
-        "fair_odds": 1.4,
-        "price_warning": false,
-        "won": null
-      }
-    ],
-    "method": "fresh",
-    "rules": "solid_value",
-    "final": false,
-    "status": "pending"
-  },
-  {
-    "round": "2026-12-29",
-    "tier": "medium",
-    "generated_at": "2026-12-29T04:03:56.717118Z",
-    "total_odds": 3.32,
-    "win_probability": 0.2673,
-    "odds_source": "betpawa",
-    "expected_value": -0.112,
-    "kelly": 0.0,
-    "price_warning": false,
-    "flexi": [
-      {
-        "min_correct": 3,
-        "probability": 0.7007
-      },
-      {
-        "min_correct": 2,
-        "probability": 0.9437
-      }
-    ],
-    "legs": [
-      {
-        "date": "2026-12-29",
-        "time": "19:30",
-        "kickoff_utc": "2026-12-29T19:30:00Z",
-        "league": {
-          "code": "EPL",
-          "name": "Premier League",
-          "country": "England"
-        },
-        "home": "Hull",
-        "away": "Leeds",
-        "market": "away_1up",
-        "label": "Away 1Up",
-        "probability": 0.6371,
-        "estimated_odds": 1.47,
-        "betpawa_odds": 1.51,
-        "betpawa_price_id": "1623475133",
-        "fair_odds": 1.57,
-        "price_warning": false,
-        "won": null
-      },
       {
         "date": "2026-12-29",
         "time": "20:15",
@@ -9248,11 +9137,11 @@
         "away": "Manchester City",
         "market": "away_1up",
         "label": "Away 1Up",
-        "probability": 0.7306,
-        "estimated_odds": 1.28,
-        "betpawa_odds": 1.34,
+        "probability": 0.7347,
+        "estimated_odds": 1.27,
+        "betpawa_odds": 1.33,
         "betpawa_price_id": "1624449487",
-        "fair_odds": 1.37,
+        "fair_odds": 1.36,
         "price_warning": false,
         "won": null
       },
@@ -9267,13 +9156,13 @@
         },
         "home": "Casa Pia",
         "away": "Famalicao",
-        "market": "over_0.5",
-        "label": "Over 0.5 goals",
-        "probability": 0.9088,
-        "estimated_odds": 1.03,
-        "betpawa_odds": 1.08,
-        "betpawa_price_id": "1625889544",
-        "fair_odds": 1.1,
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.7099,
+        "estimated_odds": 1.32,
+        "betpawa_odds": 1.38,
+        "betpawa_price_id": "1625889540",
+        "fair_odds": 1.41,
         "price_warning": false,
         "won": null
       },
@@ -9288,13 +9177,99 @@
         },
         "home": "Benfica",
         "away": "Sp Lisbon",
-        "market": "over_2.5",
-        "label": "Over 2.5 goals",
-        "probability": 0.632,
-        "estimated_odds": 1.48,
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.8164,
+        "estimated_odds": 1.14,
+        "betpawa_odds": 1.2,
+        "betpawa_price_id": "1625917032",
+        "fair_odds": 1.22,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "method": "fresh",
+    "rules": "solid_value",
+    "final": false,
+    "status": "pending"
+  },
+  {
+    "round": "2026-12-29",
+    "tier": "medium",
+    "generated_at": "2026-12-29T10:03:16.198247Z",
+    "total_odds": 3.31,
+    "win_probability": 0.2654,
+    "odds_source": "betpawa",
+    "expected_value": -0.1221,
+    "kelly": 0.0,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 2,
+        "probability": 0.712
+      }
+    ],
+    "legs": [
+      {
+        "date": "2026-12-29",
+        "time": "19:30",
+        "kickoff_utc": "2026-12-29T19:30:00Z",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Hull",
+        "away": "Leeds",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.716,
+        "estimated_odds": 1.28,
+        "betpawa_odds": 1.36,
+        "betpawa_price_id": "1624448824",
+        "fair_odds": 1.4,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-29",
+        "time": "19:30",
+        "kickoff_utc": "2026-12-29T19:30:00Z",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Tottenham",
+        "away": "Brighton",
+        "market": "away_1up",
+        "label": "Away 1Up",
+        "probability": 0.5942,
+        "estimated_odds": 1.58,
+        "betpawa_odds": 1.6,
+        "betpawa_price_id": "1623476109",
+        "fair_odds": 1.68,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-29",
+        "time": "18:45",
+        "kickoff_utc": "2026-12-29T18:45:00Z",
+        "league": {
+          "code": "PRIMEIRA",
+          "name": "Primeira Liga",
+          "country": "Portugal"
+        },
+        "home": "Casa Pia",
+        "away": "Famalicao",
+        "market": "double_1x",
+        "label": "Home or draw",
+        "probability": 0.6238,
+        "estimated_odds": 1.5,
         "betpawa_odds": 1.52,
-        "betpawa_price_id": "1625917022",
-        "fair_odds": 1.58,
+        "betpawa_price_id": "1625888917",
+        "fair_odds": 1.6,
         "price_warning": false,
         "won": null
       }
@@ -9307,15 +9282,41 @@
   {
     "round": "2026-12-30",
     "tier": "safe",
-    "generated_at": "2026-12-29T04:03:56.717118Z",
-    "total_odds": 2.21,
-    "win_probability": 0.4234,
+    "generated_at": "2026-12-29T10:03:16.198247Z",
+    "total_odds": 2.23,
+    "win_probability": 0.4231,
     "odds_source": "betpawa",
-    "expected_value": -0.0639,
+    "expected_value": -0.0564,
     "kelly": 0.0,
     "price_warning": false,
-    "flexi": [],
+    "flexi": [
+      {
+        "min_correct": 2,
+        "probability": 0.8447
+      }
+    ],
     "legs": [
+      {
+        "date": "2026-12-30",
+        "time": "19:30",
+        "kickoff_utc": "2026-12-30T19:30:00Z",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Fulham",
+        "away": "Arsenal",
+        "market": "away_1up",
+        "label": "Away 1Up",
+        "probability": 0.7551,
+        "estimated_odds": 1.24,
+        "betpawa_odds": 1.31,
+        "betpawa_price_id": "1624449212",
+        "fair_odds": 1.32,
+        "price_warning": false,
+        "won": null
+      },
       {
         "date": "2026-12-30",
         "time": "19:30",
@@ -9329,11 +9330,11 @@
         "away": "Sunderland",
         "market": "home_1up",
         "label": "Home 1Up",
-        "probability": 0.732,
-        "estimated_odds": 1.28,
-        "betpawa_odds": 1.34,
+        "probability": 0.7359,
+        "estimated_odds": 1.27,
+        "betpawa_odds": 1.33,
         "betpawa_price_id": "1624476123",
-        "fair_odds": 1.37,
+        "fair_odds": 1.36,
         "price_warning": false,
         "won": null
       },
@@ -9342,19 +9343,19 @@
         "time": "20:15",
         "kickoff_utc": "2026-12-30T20:15:00Z",
         "league": {
-          "code": "EPL",
-          "name": "Premier League",
-          "country": "England"
+          "code": "PRIMEIRA",
+          "name": "Primeira Liga",
+          "country": "Portugal"
         },
-        "home": "Aston Villa",
-        "away": "Liverpool",
-        "market": "home_1up",
-        "label": "Home 1Up",
-        "probability": 0.5784,
-        "estimated_odds": 1.62,
-        "betpawa_odds": 1.65,
-        "betpawa_price_id": "1623493828",
-        "fair_odds": 1.73,
+        "home": "Estoril",
+        "away": "Alverca",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.7614,
+        "estimated_odds": 1.23,
+        "betpawa_odds": 1.28,
+        "betpawa_price_id": "1625888997",
+        "fair_odds": 1.31,
         "price_warning": false,
         "won": null
       }
@@ -9367,17 +9368,21 @@
   {
     "round": "2026-12-30",
     "tier": "medium",
-    "generated_at": "2026-12-29T04:03:56.717118Z",
-    "total_odds": 3.32,
-    "win_probability": 0.2739,
+    "generated_at": "2026-12-29T10:03:16.198247Z",
+    "total_odds": 3.3,
+    "win_probability": 0.2729,
     "odds_source": "betpawa",
-    "expected_value": -0.0906,
+    "expected_value": -0.0982,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
+        "min_correct": 3,
+        "probability": 0.6959
+      },
+      {
         "min_correct": 2,
-        "probability": 0.7229
+        "probability": 0.9357
       }
     ],
     "legs": [
@@ -9394,7 +9399,7 @@
         "away": "Arsenal",
         "market": "away_win",
         "label": "Away win",
-        "probability": 0.6446,
+        "probability": 0.6462,
         "estimated_odds": 1.45,
         "betpawa_odds": 1.52,
         "betpawa_price_id": "1624449195",
@@ -9404,22 +9409,43 @@
       },
       {
         "date": "2026-12-30",
-        "time": "20:15",
-        "kickoff_utc": "2026-12-30T20:15:00Z",
+        "time": "19:30",
+        "kickoff_utc": "2026-12-30T19:30:00Z",
         "league": {
           "code": "EPL",
           "name": "Premier League",
           "country": "England"
         },
-        "home": "Aston Villa",
-        "away": "Liverpool",
-        "market": "away_1up",
-        "label": "Away 1Up",
-        "probability": 0.582,
-        "estimated_odds": 1.61,
-        "betpawa_odds": 1.63,
-        "betpawa_price_id": "1623493829",
-        "fair_odds": 1.72,
+        "home": "Manchester United",
+        "away": "Sunderland",
+        "market": "over_1.5",
+        "label": "Over 1.5 goals",
+        "probability": 0.7985,
+        "estimated_odds": 1.16,
+        "betpawa_odds": 1.22,
+        "betpawa_price_id": "1624475782",
+        "fair_odds": 1.25,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2026-12-30",
+        "time": "19:30",
+        "kickoff_utc": "2026-12-30T19:30:00Z",
+        "league": {
+          "code": "EPL",
+          "name": "Premier League",
+          "country": "England"
+        },
+        "home": "Newcastle",
+        "away": "Nottingham Forest",
+        "market": "double_12",
+        "label": "Home or away",
+        "probability": 0.7291,
+        "estimated_odds": 1.28,
+        "betpawa_odds": 1.32,
+        "betpawa_price_id": "1623495219",
+        "fair_odds": 1.37,
         "price_warning": false,
         "won": null
       },
@@ -9436,11 +9462,11 @@
         "away": "Chelsea",
         "market": "away_1up",
         "label": "Away 1Up",
-        "probability": 0.7302,
-        "estimated_odds": 1.28,
-        "betpawa_odds": 1.34,
+        "probability": 0.7254,
+        "estimated_odds": 1.29,
+        "betpawa_odds": 1.35,
         "betpawa_price_id": "1624476540",
-        "fair_odds": 1.37,
+        "fair_odds": 1.38,
         "price_warning": false,
         "won": null
       }

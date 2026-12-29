@@ -2547,13 +2547,13 @@
               "betpawa_price_id": "1625785363",
               "fair_odds": 1.1,
               "price_warning": false,
-              "won": null
+              "won": true
             }
           ],
           "method": "fresh",
           "rules": "solid_value",
           "final": true,
-          "status": "pending",
+          "status": "won",
           "locked": false,
           "booking_code": "SC5VCNC"
         }
@@ -11915,13 +11915,13 @@
           "betpawa_price_id": "1625785363",
           "fair_odds": 1.1,
           "price_warning": false,
-          "won": null
+          "won": true
         }
       ],
       "method": "fresh",
       "rules": "solid_value",
       "final": true,
-      "status": "pending"
+      "status": "won"
     },
     {
       "round": "2026-12-29",
@@ -12153,6 +12153,35 @@
         "double_1x": true,
         "double_x2": true,
         "double_12": false
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "home": "Porto",
+      "away": "Nacional",
+      "score": [
+        3,
+        1
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": true,
+        "under_2.5": false,
+        "under_3.5": false,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
       }
     },
     {
@@ -47886,7 +47915,7 @@
     {
       "date": "2026-12-28",
       "fixtures": 3,
-      "settled": 2
+      "settled": 3
     },
     {
       "date": "2026-12-27",
@@ -49849,10 +49878,10 @@
       "big": 1000
     },
     "bookmaker": "betpawa",
-    "balance": -22350,
+    "balance": -16700,
     "staked": 103000,
-    "returned": 65650,
-    "pending_stake": 2500,
+    "returned": 71300,
+    "pending_stake": 0,
     "methods": {
       "old": {
         "slips": 32,
@@ -49867,13 +49896,13 @@
         "profit": -6040
       },
       "solid_value": {
-        "slips": 4,
-        "won": 0,
-        "staked": 8000,
-        "profit": -8000
+        "slips": 5,
+        "won": 1,
+        "staked": 10500,
+        "profit": -4850
       }
     },
-    "profit": -34850,
+    "profit": -31700,
     "tiers": {
       "trial": {
         "slips": 18,
@@ -49886,12 +49915,12 @@
       },
       "safe": {
         "slips": 20,
-        "won": 5,
+        "won": 6,
         "lost": 14,
-        "pending": 1,
+        "pending": 0,
         "staked": 50000,
-        "returned": 31575.0,
-        "profit": -18425
+        "returned": 37225.0,
+        "profit": -12775
       },
       "medium": {
         "slips": 18,
@@ -50422,8 +50451,8 @@
         "tier": "safe",
         "stake": 2500,
         "odds": 2.26,
-        "status": "pending",
-        "returned": 0
+        "status": "won",
+        "returned": 5650
       }
     ]
   },

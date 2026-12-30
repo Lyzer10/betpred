@@ -2209,12 +2209,12 @@
   {
     "round": "2026-12-30",
     "tier": "trial",
-    "generated_at": "2026-12-30T15:03:06.972370Z",
+    "generated_at": "2026-12-30T18:47:41.313245Z",
     "trial": true,
     "stake_cap": 0.01,
-    "total_odds": 3.03,
-    "win_probability": 0.3272,
-    "expected_value": -0.0101,
+    "total_odds": 3.12,
+    "win_probability": 0.3208,
+    "expected_value": 0.0026,
     "odds_source": "betpawa",
     "margin": null,
     "legs": [
@@ -2230,10 +2230,10 @@
         "away": "Liverpool",
         "market": "away_2up",
         "label": "Away win (2UP)",
-        "probability": 0.4144,
-        "raw_probability": 0.4144,
-        "betpawa_odds": 2.44,
-        "fair_odds": 2.41,
+        "probability": 0.4087,
+        "raw_probability": 0.4087,
+        "betpawa_odds": 2.5,
+        "fair_odds": 2.45,
         "trial": true,
         "stake_cap": 0.01,
         "margin": null,
@@ -2254,9 +2254,9 @@
         "away": "Alverca",
         "market": "sh_over_0.5",
         "label": "2nd half over 0.5 goals",
-        "probability": 0.7894,
-        "raw_probability": 0.7767,
-        "betpawa_odds": 1.24,
+        "probability": 0.7851,
+        "raw_probability": 0.7731,
+        "betpawa_odds": 1.25,
         "fair_odds": 1.27,
         "trial": true,
         "stake_cap": 0.01,
@@ -2268,7 +2268,7 @@
       }
     ],
     "method": "fresh",
-    "final": false,
+    "final": true,
     "status": "pending"
   }
 ]

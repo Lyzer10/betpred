@@ -584,7 +584,35 @@
      "fair_odds": 1.36,
      "betpawa_odds": 1.31
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     0,
+     2
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": false,
+     "away_win": true,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": false,
+     "btts_no": true,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": false,
+     "double_x2": true,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401879193"
+   }
   },
   {
    "league": {
@@ -1908,7 +1936,35 @@
      "fair_odds": 1.33,
      "betpawa_odds": 1.29
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     2,
+     5
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": false,
+     "away_win": true,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": true,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": false,
+     "double_x2": true,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401879194"
+   }
   },
   {
    "league": {
@@ -2182,7 +2238,35 @@
      "fair_odds": 1.31,
      "betpawa_odds": 1.26
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     0,
+     4
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": false,
+     "away_win": true,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": false,
+     "btts_no": true,
+     "home_1up": false,
+     "away_1up": true,
+     "home_first": false,
+     "away_first": true,
+     "double_1x": false,
+     "double_x2": true,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401879189"
+   }
   },
   {
    "league": {
@@ -2456,7 +2540,35 @@
      "fair_odds": 1.39,
      "betpawa_odds": 1.33
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     1,
+     1
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": true,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": false,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": true,
+     "double_12": false
+    },
+    "source": "ESPN",
+    "event_id": "401885356"
+   }
   }
  ],
  "slips": {
@@ -2535,7 +2647,7 @@
      "betpawa_price_id": "1625888997",
      "fair_odds": 1.32,
      "price_warning": false,
-     "won": null
+     "won": true
     }
    ],
    "method": "fresh",
@@ -2543,7 +2655,7 @@
    "final": true,
    "locked": false,
    "booking_code": "3M3XDFR",
-   "status": "pending"
+   "status": "won"
   },
   "medium": {
    "total_odds": 3.32,
@@ -2620,7 +2732,7 @@
      "betpawa_price_id": "1623493828",
      "fair_odds": 1.7,
      "price_warning": false,
-     "won": null
+     "won": true
     }
    ],
    "method": "fresh",
@@ -2628,7 +2740,7 @@
    "final": true,
    "locked": false,
    "booking_code": "G6MWIB7",
-   "status": "pending"
+   "status": "won"
   }
  },
  "trial_slip": {
@@ -2662,8 +2774,12 @@
     "margin": null,
     "time": "20:15",
     "kickoff_utc": "2026-12-30T20:15:00Z",
-    "won": null,
-    "betpawa_price_id": "1623493816"
+    "won": true,
+    "betpawa_price_id": "1623493816",
+    "score": [
+     2,
+     5
+    ]
    },
    {
     "match_id": "PRIMEIRA|2026-12-30|Estoril|Alverca",
@@ -2686,14 +2802,18 @@
     "margin": null,
     "time": "20:15",
     "kickoff_utc": "2026-12-30T20:15:00Z",
-    "won": null,
-    "betpawa_price_id": "1625889064"
+    "won": true,
+    "betpawa_price_id": "1625889064",
+    "score": [
+     1,
+     1
+    ]
    }
   ],
   "method": "fresh",
   "final": true,
   "locked": false,
   "booking_code": "R3W4GI0",
-  "status": "pending"
+  "status": "won"
  }
 }

@@ -2278,5 +2278,94 @@
     "method": "fresh",
     "final": true,
     "status": "won"
+  },
+  {
+    "round": "2027-01-02",
+    "tier": "trial",
+    "generated_at": "2026-12-31T15:03:18.975590Z",
+    "trial": true,
+    "stake_cap": 0.01,
+    "total_odds": 3.03,
+    "win_probability": 0.3255,
+    "expected_value": -0.0139,
+    "odds_source": "betpawa",
+    "margin": null,
+    "legs": [
+      {
+        "match_id": "LALIGA|2027-01-02|Vallecano|Ath Madrid",
+        "date": "2027-01-02",
+        "league": {
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
+        },
+        "home": "Vallecano",
+        "away": "Ath Madrid",
+        "market": "sh_over_0.5",
+        "label": "2nd half over 0.5 goals",
+        "probability": 0.8198,
+        "raw_probability": 0.8036,
+        "betpawa_odds": 1.22,
+        "fair_odds": 1.22,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "13:00",
+        "kickoff_utc": "2027-01-02T13:00:00Z",
+        "won": null,
+        "betpawa_price_id": "1620024958"
+      },
+      {
+        "match_id": "SERIEA|2027-01-02|Fiorentina|Lazio",
+        "date": "2027-01-02",
+        "league": {
+          "code": "SERIEA",
+          "name": "Serie A",
+          "country": "Italy"
+        },
+        "home": "Fiorentina",
+        "away": "Lazio",
+        "market": "away_2up",
+        "label": "Away win (2UP)",
+        "probability": 0.51,
+        "raw_probability": 0.51,
+        "betpawa_odds": 1.94,
+        "fair_odds": 1.96,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "14:00",
+        "kickoff_utc": "2027-01-02T14:00:00Z",
+        "won": null,
+        "betpawa_price_id": "1619818028"
+      },
+      {
+        "match_id": "SERIEA|2027-01-02|Torino|Venezia",
+        "date": "2027-01-02",
+        "league": {
+          "code": "SERIEA",
+          "name": "Serie A",
+          "country": "Italy"
+        },
+        "home": "Torino",
+        "away": "Venezia",
+        "market": "sh_over_0.5",
+        "label": "2nd half over 0.5 goals",
+        "probability": 0.7786,
+        "raw_probability": 0.7607,
+        "betpawa_odds": 1.28,
+        "fair_odds": 1.28,
+        "trial": true,
+        "stake_cap": 0.01,
+        "margin": null,
+        "time": "14:00",
+        "kickoff_utc": "2027-01-02T14:00:00Z",
+        "won": null,
+        "betpawa_price_id": "1619852505"
+      }
+    ],
+    "method": "fresh",
+    "final": false,
+    "status": "pending"
   }
 ]

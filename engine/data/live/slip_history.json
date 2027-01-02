@@ -9454,107 +9454,17 @@
   {
     "round": "2027-01-02",
     "tier": "safe",
-    "generated_at": "2027-01-02T04:03:04.885768Z",
-    "total_odds": 2.23,
-    "win_probability": 0.4355,
+    "generated_at": "2027-01-02T10:02:42.173059Z",
+    "total_odds": 2.21,
+    "win_probability": 0.4364,
     "odds_source": "betpawa",
-    "expected_value": -0.03,
+    "expected_value": -0.036,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
         "min_correct": 2,
-        "probability": 0.8638
-      }
-    ],
-    "legs": [
-      {
-        "date": "2027-01-02",
-        "time": "15:00",
-        "kickoff_utc": "2027-01-02T15:00:00Z",
-        "league": {
-          "code": "EPL",
-          "name": "Premier League",
-          "country": "England"
-        },
-        "home": "Liverpool",
-        "away": "Coventry",
-        "market": "home_1up",
-        "label": "Home 1Up",
-        "probability": 0.8694,
-        "estimated_odds": 1.09,
-        "betpawa_odds": 1.15,
-        "betpawa_price_id": "1629070587",
-        "fair_odds": 1.15,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2027-01-02",
-        "time": "17:00",
-        "kickoff_utc": "2027-01-02T17:00:00Z",
-        "league": {
-          "code": "SERIEA",
-          "name": "Serie A",
-          "country": "Italy"
-        },
-        "home": "Roma",
-        "away": "Frosinone",
-        "market": "home_win",
-        "label": "Home win",
-        "probability": 0.6581,
-        "estimated_odds": 1.43,
-        "betpawa_odds": 1.49,
-        "betpawa_price_id": "1619824624",
-        "fair_odds": 1.52,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2027-01-02",
-        "time": "20:00",
-        "kickoff_utc": "2027-01-02T20:00:00Z",
-        "league": {
-          "code": "LIGUE1",
-          "name": "Ligue 1",
-          "country": "France"
-        },
-        "home": "Toulouse",
-        "away": "Angers",
-        "market": "home_1up",
-        "label": "Home 1Up",
-        "probability": 0.7611,
-        "estimated_odds": 1.23,
-        "betpawa_odds": 1.3,
-        "betpawa_price_id": "1615283215",
-        "fair_odds": 1.31,
-        "price_warning": false,
-        "won": null
-      }
-    ],
-    "method": "fresh",
-    "rules": "solid_value",
-    "final": false,
-    "status": "pending"
-  },
-  {
-    "round": "2027-01-02",
-    "tier": "medium",
-    "generated_at": "2027-01-02T04:03:04.885768Z",
-    "total_odds": 3.33,
-    "win_probability": 0.2807,
-    "odds_source": "betpawa",
-    "expected_value": -0.0657,
-    "kelly": 0.0,
-    "price_warning": false,
-    "flexi": [
-      {
-        "min_correct": 3,
-        "probability": 0.7129
-      },
-      {
-        "min_correct": 2,
-        "probability": 0.9462
+        "probability": 0.8698
       }
     ],
     "legs": [
@@ -9571,53 +9481,32 @@
         "away": "Ipswich",
         "market": "home_1up",
         "label": "Home 1Up",
-        "probability": 0.8932,
+        "probability": 0.8793,
         "estimated_odds": 1.07,
-        "betpawa_odds": 1.12,
+        "betpawa_odds": 1.14,
         "betpawa_price_id": "1629156187",
-        "fair_odds": 1.12,
+        "fair_odds": 1.14,
         "price_warning": false,
         "won": null
       },
       {
         "date": "2027-01-02",
-        "time": "15:00",
-        "kickoff_utc": "2027-01-02T15:00:00Z",
+        "time": "20:00",
+        "kickoff_utc": "2027-01-02T20:00:00Z",
         "league": {
-          "code": "EPL",
-          "name": "Premier League",
-          "country": "England"
+          "code": "LIGUE1",
+          "name": "Ligue 1",
+          "country": "France"
         },
-        "home": "Brentford",
-        "away": "Crystal Palace",
-        "market": "home_1up",
-        "label": "Home 1Up",
-        "probability": 0.7391,
-        "estimated_odds": 1.28,
-        "betpawa_odds": 1.33,
-        "betpawa_price_id": "1629156230",
-        "fair_odds": 1.35,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2027-01-02",
-        "time": "11:30",
-        "kickoff_utc": "2027-01-02T11:30:00Z",
-        "league": {
-          "code": "SERIEA",
-          "name": "Serie A",
-          "country": "Italy"
-        },
-        "home": "Cagliari",
-        "away": "Genoa",
+        "home": "Monaco",
+        "away": "Nice",
         "market": "over_1.5",
         "label": "Over 1.5 goals",
-        "probability": 0.6561,
-        "estimated_odds": 1.44,
-        "betpawa_odds": 1.48,
-        "betpawa_price_id": "1619851904",
-        "fair_odds": 1.52,
+        "probability": 0.7856,
+        "estimated_odds": 1.16,
+        "betpawa_odds": 1.25,
+        "betpawa_price_id": "1615253113",
+        "fair_odds": 1.27,
         "price_warning": false,
         "won": null
       },
@@ -9634,11 +9523,97 @@
         "away": "Angers",
         "market": "home_win",
         "label": "Home win",
-        "probability": 0.648,
+        "probability": 0.6318,
         "estimated_odds": 1.46,
-        "betpawa_odds": 1.51,
+        "betpawa_odds": 1.55,
         "betpawa_price_id": "1615283197",
-        "fair_odds": 1.54,
+        "fair_odds": 1.58,
+        "price_warning": false,
+        "won": null
+      }
+    ],
+    "method": "fresh",
+    "rules": "solid_value",
+    "final": false,
+    "status": "pending"
+  },
+  {
+    "round": "2027-01-02",
+    "tier": "medium",
+    "generated_at": "2027-01-02T10:02:42.173059Z",
+    "total_odds": 3.31,
+    "win_probability": 0.2819,
+    "odds_source": "betpawa",
+    "expected_value": -0.0676,
+    "kelly": 0.0,
+    "price_warning": false,
+    "flexi": [
+      {
+        "min_correct": 2,
+        "probability": 0.7365
+      }
+    ],
+    "legs": [
+      {
+        "date": "2027-01-02",
+        "time": "13:00",
+        "kickoff_utc": "2027-01-02T13:00:00Z",
+        "league": {
+          "code": "LALIGA",
+          "name": "La Liga",
+          "country": "Spain"
+        },
+        "home": "Vallecano",
+        "away": "Ath Madrid",
+        "market": "over_2.5",
+        "label": "Over 2.5 goals",
+        "probability": 0.5527,
+        "estimated_odds": 1.68,
+        "betpawa_odds": 1.74,
+        "betpawa_price_id": "1620025173",
+        "fair_odds": 1.81,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2027-01-02",
+        "time": "17:00",
+        "kickoff_utc": "2027-01-02T17:00:00Z",
+        "league": {
+          "code": "SERIEA",
+          "name": "Serie A",
+          "country": "Italy"
+        },
+        "home": "Roma",
+        "away": "Frosinone",
+        "market": "home_win",
+        "label": "Home win",
+        "probability": 0.6825,
+        "estimated_odds": 1.43,
+        "betpawa_odds": 1.44,
+        "betpawa_price_id": "1619824624",
+        "fair_odds": 1.47,
+        "price_warning": false,
+        "won": null
+      },
+      {
+        "date": "2027-01-02",
+        "time": "20:00",
+        "kickoff_utc": "2027-01-02T20:00:00Z",
+        "league": {
+          "code": "LIGUE1",
+          "name": "Ligue 1",
+          "country": "France"
+        },
+        "home": "Toulouse",
+        "away": "Angers",
+        "market": "home_1up",
+        "label": "Home 1Up",
+        "probability": 0.7474,
+        "estimated_odds": 1.23,
+        "betpawa_odds": 1.32,
+        "betpawa_price_id": "1615283215",
+        "fair_odds": 1.34,
         "price_warning": false,
         "won": null
       }
@@ -9651,17 +9626,17 @@
   {
     "round": "2027-01-03",
     "tier": "safe",
-    "generated_at": "2027-01-02T04:03:04.885768Z",
+    "generated_at": "2027-01-02T10:02:42.173059Z",
     "total_odds": 2.2,
     "win_probability": 0.4354,
     "odds_source": "betpawa",
-    "expected_value": -0.0401,
+    "expected_value": -0.04,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
         "min_correct": 2,
-        "probability": 0.8971
+        "probability": 0.8972
       }
     ],
     "legs": [
@@ -9678,7 +9653,7 @@
         "away": "Getafe",
         "market": "home_1up",
         "label": "Home 1Up",
-        "probability": 0.9243,
+        "probability": 0.926,
         "estimated_odds": 1.02,
         "betpawa_odds": 1.08,
         "betpawa_price_id": "1620049627",
@@ -9699,7 +9674,7 @@
         "away": "Lecce",
         "market": "home_1up",
         "label": "Home 1Up",
-        "probability": 0.8466,
+        "probability": 0.8451,
         "estimated_odds": 1.12,
         "betpawa_odds": 1.18,
         "betpawa_price_id": "1619816088",
@@ -9737,63 +9712,38 @@
   {
     "round": "2027-01-03",
     "tier": "medium",
-    "generated_at": "2027-01-02T04:03:04.885768Z",
-    "total_odds": 3.31,
-    "win_probability": 0.2795,
+    "generated_at": "2027-01-02T10:02:42.173059Z",
+    "total_odds": 3.3,
+    "win_probability": 0.2797,
     "odds_source": "betpawa",
-    "expected_value": -0.0758,
+    "expected_value": -0.0765,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [
       {
-        "min_correct": 3,
-        "probability": 0.7045
-      },
-      {
         "min_correct": 2,
-        "probability": 0.9395
+        "probability": 0.7284
       }
     ],
     "legs": [
       {
         "date": "2027-01-03",
-        "time": "13:00",
-        "kickoff_utc": "2027-01-03T13:00:00Z",
-        "league": {
-          "code": "LALIGA",
-          "name": "La Liga",
-          "country": "Spain"
-        },
-        "home": "Villarreal",
-        "away": "Sevilla",
-        "market": "home_1up",
-        "label": "Home 1Up",
-        "probability": 0.6638,
-        "estimated_odds": 1.42,
-        "betpawa_odds": 1.46,
-        "betpawa_price_id": "1620049689",
-        "fair_odds": 1.51,
-        "price_warning": false,
-        "won": null
-      },
-      {
-        "date": "2027-01-03",
-        "time": "11:30",
-        "kickoff_utc": "2027-01-03T11:30:00Z",
+        "time": "14:00",
+        "kickoff_utc": "2027-01-03T14:00:00Z",
         "league": {
           "code": "SERIEA",
           "name": "Serie A",
           "country": "Italy"
         },
-        "home": "Inter",
-        "away": "Sassuolo",
-        "market": "home_win",
-        "label": "Home win",
-        "probability": 0.7735,
-        "estimated_odds": 1.21,
-        "betpawa_odds": 1.27,
-        "betpawa_price_id": "1619825146",
-        "fair_odds": 1.29,
+        "home": "Udinese",
+        "away": "Atalanta",
+        "market": "over_2.5",
+        "label": "Over 2.5 goals",
+        "probability": 0.5823,
+        "estimated_odds": 1.61,
+        "betpawa_odds": 1.65,
+        "betpawa_price_id": "1619853274",
+        "fair_odds": 1.72,
         "price_warning": false,
         "won": null
       },
@@ -9810,7 +9760,7 @@
         "away": "Napoli",
         "market": "away_win",
         "label": "Away win",
-        "probability": 0.6746,
+        "probability": 0.6748,
         "estimated_odds": 1.39,
         "betpawa_odds": 1.45,
         "betpawa_price_id": "1619816093",
@@ -9829,13 +9779,13 @@
         },
         "home": "Paris FC",
         "away": "Le Havre",
-        "market": "home_1up",
-        "label": "Home 1Up",
-        "probability": 0.8068,
-        "estimated_odds": 1.16,
-        "betpawa_odds": 1.23,
-        "betpawa_price_id": "1615283935",
-        "fair_odds": 1.24,
+        "market": "home_win",
+        "label": "Home win",
+        "probability": 0.7118,
+        "estimated_odds": 1.33,
+        "betpawa_odds": 1.38,
+        "betpawa_price_id": "1615283917",
+        "fair_odds": 1.4,
         "price_warning": false,
         "won": null
       }
@@ -9848,11 +9798,11 @@
   {
     "round": "2027-01-04",
     "tier": "safe",
-    "generated_at": "2027-01-02T04:03:04.885768Z",
+    "generated_at": "2027-01-02T10:02:42.173059Z",
     "total_odds": 2.33,
-    "win_probability": 0.3923,
+    "win_probability": 0.393,
     "odds_source": "betpawa",
-    "expected_value": -0.085,
+    "expected_value": -0.0835,
     "kelly": 0.0,
     "price_warning": false,
     "flexi": [],
@@ -9870,7 +9820,7 @@
         "away": "Alaves",
         "market": "home_1up",
         "label": "Home 1Up",
-        "probability": 0.7071,
+        "probability": 0.7072,
         "estimated_odds": 1.33,
         "betpawa_odds": 1.38,
         "betpawa_price_id": "1620049935",
@@ -9891,7 +9841,7 @@
         "away": "Maritimo",
         "market": "double_x2",
         "label": "Away or draw",
-        "probability": 0.5548,
+        "probability": 0.5557,
         "estimated_odds": 1.67,
         "betpawa_odds": 1.69,
         "betpawa_price_id": "1627152604",

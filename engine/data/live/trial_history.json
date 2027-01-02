@@ -2312,8 +2312,12 @@
         "margin": null,
         "time": "15:15",
         "kickoff_utc": "2027-01-02T15:15:00Z",
-        "won": null,
-        "betpawa_price_id": "1620050909"
+        "won": false,
+        "betpawa_price_id": "1620050909",
+        "score": [
+          0,
+          0
+        ]
       },
       {
         "match_id": "LIGUE1|2027-01-02|Brest|Marseille",
@@ -2390,7 +2394,7 @@
     ],
     "method": "fresh",
     "final": true,
-    "status": "pending"
+    "status": "lost"
   },
   {
     "round": "2027-01-03",

@@ -4418,7 +4418,35 @@
      "fair_odds": 1.45,
      "betpawa_odds": 1.38
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     0,
+     0
+    ],
+    "outcomes": {
+     "home_win": false,
+     "draw": true,
+     "away_win": false,
+     "over_0.5": false,
+     "over_1.5": false,
+     "over_2.5": false,
+     "over_3.5": false,
+     "under_2.5": true,
+     "under_3.5": true,
+     "btts_yes": false,
+     "btts_no": true,
+     "home_1up": false,
+     "away_1up": false,
+     "home_first": false,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": true,
+     "double_12": false
+    },
+    "source": "ESPN",
+    "event_id": "401882753"
+   }
   },
   {
    "league": {
@@ -7989,8 +8017,12 @@
     "margin": null,
     "time": "15:15",
     "kickoff_utc": "2027-01-02T15:15:00Z",
-    "won": null,
-    "betpawa_price_id": "1620050909"
+    "won": false,
+    "betpawa_price_id": "1620050909",
+    "score": [
+     0,
+     0
+    ]
    },
    {
     "match_id": "LIGUE1|2027-01-02|Brest|Marseille",
@@ -8069,6 +8101,6 @@
   "final": true,
   "locked": false,
   "booking_code": "7E4VFFL",
-  "status": "pending"
+  "status": "lost"
  }
 }

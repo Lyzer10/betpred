@@ -310,7 +310,291 @@
      "fair_odds": 1.37,
      "betpawa_odds": 1.32
     }
-   ]
+   ],
+   "result": {
+    "score": [
+     3,
+     1
+    ],
+    "outcomes": {
+     "home_win": true,
+     "draw": false,
+     "away_win": false,
+     "over_0.5": true,
+     "over_1.5": true,
+     "over_2.5": true,
+     "over_3.5": true,
+     "under_2.5": false,
+     "under_3.5": false,
+     "btts_yes": true,
+     "btts_no": false,
+     "home_1up": true,
+     "away_1up": false,
+     "home_first": true,
+     "away_first": false,
+     "double_1x": true,
+     "double_x2": false,
+     "double_12": true
+    },
+    "source": "ESPN",
+    "event_id": "401879182"
+   },
+   "lineups": {
+    "home_lineup": {
+     "formation": "3-4-2-1",
+     "starters": [
+      {
+       "name": "James Trafford",
+       "number": "1",
+       "position": "G",
+       "formation_place": 1
+      },
+      {
+       "name": "Nico Elvedi",
+       "number": "30",
+       "position": "CD",
+       "formation_place": 5
+      },
+      {
+       "name": "Tarik Muharemovic",
+       "number": "5",
+       "position": "CD-L",
+       "formation_place": 4
+      },
+      {
+       "name": "James Justin",
+       "number": "24",
+       "position": "CD-R",
+       "formation_place": 6
+      },
+      {
+       "name": "Ao Tanaka",
+       "number": "22",
+       "position": "CM-L",
+       "formation_place": 8
+      },
+      {
+       "name": "Ethan Ampadu",
+       "number": "4",
+       "position": "CM-R",
+       "formation_place": 7
+      },
+      {
+       "name": "Gabriel Gudmundsson",
+       "number": "3",
+       "position": "LM",
+       "formation_place": 3
+      },
+      {
+       "name": "Jayden Bogle",
+       "number": "2",
+       "position": "RM",
+       "formation_place": 2
+      },
+      {
+       "name": "Dominic Calvert-Lewin",
+       "number": "9",
+       "position": "F",
+       "formation_place": 9
+      },
+      {
+       "name": "Noah Okafor",
+       "number": "19",
+       "position": "CF-L",
+       "formation_place": 11
+      },
+      {
+       "name": "Sean Longstaff",
+       "number": "8",
+       "position": "CF-R",
+       "formation_place": 10
+      }
+     ],
+     "subs": [
+      {
+       "name": "Michael Zetterer",
+       "number": "16",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Jaka Bijol",
+       "number": "15",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Lukas Nmecha",
+       "number": "14",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Daniel James",
+       "number": "7",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Harry Wilson",
+       "number": "10",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Anton Stach",
+       "number": "18",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Ilia Gruev",
+       "number": "44",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Joe Rodon",
+       "number": "6",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Melvin Bard",
+       "number": "26",
+       "position": "SUB",
+       "formation_place": 0
+      }
+     ]
+    },
+    "away_lineup": {
+     "formation": "4-2-3-1",
+     "starters": [
+      {
+       "name": "Jordan Pickford",
+       "number": "1",
+       "position": "G",
+       "formation_place": 1
+      },
+      {
+       "name": "Jarrad Branthwaite",
+       "number": "4",
+       "position": "CD-L",
+       "formation_place": 6
+      },
+      {
+       "name": "James Tarkowski",
+       "number": "6",
+       "position": "CD-R",
+       "formation_place": 5
+      },
+      {
+       "name": "Vitaliy Mykolenko",
+       "number": "16",
+       "position": "LB",
+       "formation_place": 3
+      },
+      {
+       "name": "Jake O'Brien",
+       "number": "15",
+       "position": "RB",
+       "formation_place": 2
+      },
+      {
+       "name": "Kiernan Dewsbury-Hall",
+       "number": "8",
+       "position": "AM",
+       "formation_place": 10
+      },
+      {
+       "name": "James Garner",
+       "number": "37",
+       "position": "LM",
+       "formation_place": 4
+      },
+      {
+       "name": "Harrison Armstrong",
+       "number": "45",
+       "position": "RM",
+       "formation_place": 8
+      },
+      {
+       "name": "Brennan Johnson",
+       "number": "22",
+       "position": "F",
+       "formation_place": 9
+      },
+      {
+       "name": "Charly Alcaraz",
+       "number": "24",
+       "position": "AM-L",
+       "formation_place": 11
+      },
+      {
+       "name": "Merlin R\u00f6hl",
+       "number": "34",
+       "position": "AM-R",
+       "formation_place": 7
+      }
+     ],
+     "subs": [
+      {
+       "name": "Michael Keane",
+       "number": "5",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Braiden Graham",
+       "number": "58",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Mark Travers",
+       "number": "12",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Tom King",
+       "number": "31",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Tyrique George",
+       "number": "19",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Thierno Barry",
+       "number": "11",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Tyler Dibling",
+       "number": "20",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Jack Grealish",
+       "number": "10",
+       "position": "SUB",
+       "formation_place": 0
+      },
+      {
+       "name": "Ainsley Maitland-Niles",
+       "number": "2",
+       "position": "SUB",
+       "formation_place": 0
+      }
+     ]
+    }
+   }
   }
  ],
  "slips": {}

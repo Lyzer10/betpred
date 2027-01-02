@@ -1,14 +1,6 @@
 {
- "generated_at": "2027-01-01T15:08:02.801711Z",
+ "generated_at": "2027-01-02T04:08:39.521558Z",
  "matches": [
-  {
-   "league": "EPL",
-   "home": "Leeds",
-   "away": "Everton",
-   "kickoff_utc": "2027-01-01T20:00:00Z",
-   "event_id": "401879182",
-   "slug": "eng.1"
-  },
   {
    "league": "SERIEA",
    "home": "Cagliari",
@@ -944,6 +936,70 @@
    "kickoff_utc": "2027-01-14T19:30:00Z",
    "event_id": "401884675",
    "slug": "ger.1"
+  },
+  {
+   "league": "SUPERLIG",
+   "home": "Gaziantep",
+   "away": "Galatasaray",
+   "kickoff_utc": "2027-01-15T17:00:00Z",
+   "event_id": "401888213",
+   "slug": "tur.1"
+  },
+  {
+   "league": "SERIEA",
+   "home": "Parma",
+   "away": "Inter",
+   "kickoff_utc": "2027-01-15T17:30:00Z",
+   "event_id": "401875129",
+   "slug": "ita.1"
+  },
+  {
+   "league": "BUNDES",
+   "home": "Stuttgart",
+   "away": "Mainz",
+   "kickoff_utc": "2027-01-15T19:30:00Z",
+   "event_id": "401884672",
+   "slug": "ger.1"
+  },
+  {
+   "league": "SERIEA",
+   "home": "Atalanta",
+   "away": "Roma",
+   "kickoff_utc": "2027-01-15T19:45:00Z",
+   "event_id": "401875030",
+   "slug": "ita.1"
+  },
+  {
+   "league": "LIGUE1",
+   "home": "Marseille",
+   "away": "Lille",
+   "kickoff_utc": "2027-01-15T19:45:00Z",
+   "event_id": "401876355",
+   "slug": "fra.1"
+  },
+  {
+   "league": "JUPILER",
+   "home": "Beveren",
+   "away": "Club Brugge",
+   "kickoff_utc": "2027-01-15T19:45:00Z",
+   "event_id": "401878896",
+   "slug": "bel.1"
+  },
+  {
+   "league": "LALIGA",
+   "home": "Levante",
+   "away": "Espanol",
+   "kickoff_utc": "2027-01-15T20:00:00Z",
+   "event_id": "401882731",
+   "slug": "esp.1"
+  },
+  {
+   "league": "PRIMEIRA",
+   "home": "Alverca",
+   "away": "Porto",
+   "kickoff_utc": "2027-01-15T20:15:00Z",
+   "event_id": "401885334",
+   "slug": "por.1"
   }
  ],
  "expected_lineups": {
@@ -1971,134 +2027,6 @@
    ],
    "from_match": "Crystal Palace v Bournemouth, 2026-12-30"
   },
-  "Everton": {
-   "formation": "4-2-3-1",
-   "starters": [
-    {
-     "name": "Jordan Pickford",
-     "number": "1",
-     "position": "G",
-     "formation_place": 1
-    },
-    {
-     "name": "Jarrad Branthwaite",
-     "number": "4",
-     "position": "CD-L",
-     "formation_place": 6
-    },
-    {
-     "name": "James Tarkowski",
-     "number": "6",
-     "position": "CD-R",
-     "formation_place": 5
-    },
-    {
-     "name": "Vitaliy Mykolenko",
-     "number": "16",
-     "position": "LB",
-     "formation_place": 3
-    },
-    {
-     "name": "Jake O'Brien",
-     "number": "15",
-     "position": "RB",
-     "formation_place": 2
-    },
-    {
-     "name": "Kiernan Dewsbury-Hall",
-     "number": "8",
-     "position": "AM",
-     "formation_place": 10
-    },
-    {
-     "name": "James Garner",
-     "number": "37",
-     "position": "LM",
-     "formation_place": 4
-    },
-    {
-     "name": "Harrison Armstrong",
-     "number": "45",
-     "position": "RM",
-     "formation_place": 8
-    },
-    {
-     "name": "Brennan Johnson",
-     "number": "22",
-     "position": "F",
-     "formation_place": 9
-    },
-    {
-     "name": "Tyrique George",
-     "number": "19",
-     "position": "AM-L",
-     "formation_place": 11
-    },
-    {
-     "name": "Charly Alcaraz",
-     "number": "24",
-     "position": "AM-R",
-     "formation_place": 7
-    }
-   ],
-   "subs": [
-    {
-     "name": "Ainsley Maitland-Niles",
-     "number": "2",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Hayden Hackney",
-     "number": "30",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Braiden Graham",
-     "number": "58",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Thierno Barry",
-     "number": "11",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Michael Keane",
-     "number": "5",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Mark Travers",
-     "number": "12",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Tom King",
-     "number": "31",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Merlin Röhl",
-     "number": "34",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Tyler Dibling",
-     "number": "20",
-     "position": "SUB",
-     "formation_place": 0
-    }
-   ],
-   "from_match": "Everton v Manchester City, 2026-12-29"
-  },
   "Fulham": {
    "formation": "4-2-3-1",
    "starters": [
@@ -2482,134 +2410,6 @@
     }
    ],
    "from_match": "Ipswich v Chelsea, 2026-12-30"
-  },
-  "Leeds": {
-   "formation": "3-4-2-1",
-   "starters": [
-    {
-     "name": "James Trafford",
-     "number": "1",
-     "position": "G",
-     "formation_place": 1
-    },
-    {
-     "name": "Nico Elvedi",
-     "number": "30",
-     "position": "CD",
-     "formation_place": 5
-    },
-    {
-     "name": "Tarik Muharemovic",
-     "number": "5",
-     "position": "CD-L",
-     "formation_place": 4
-    },
-    {
-     "name": "Joe Rodon",
-     "number": "6",
-     "position": "CD-R",
-     "formation_place": 6
-    },
-    {
-     "name": "Ao Tanaka",
-     "number": "22",
-     "position": "CM-L",
-     "formation_place": 8
-    },
-    {
-     "name": "Ethan Ampadu",
-     "number": "4",
-     "position": "CM-R",
-     "formation_place": 7
-    },
-    {
-     "name": "James Justin",
-     "number": "24",
-     "position": "LM",
-     "formation_place": 3
-    },
-    {
-     "name": "Jayden Bogle",
-     "number": "2",
-     "position": "RM",
-     "formation_place": 2
-    },
-    {
-     "name": "Dominic Calvert-Lewin",
-     "number": "9",
-     "position": "F",
-     "formation_place": 9
-    },
-    {
-     "name": "Noah Okafor",
-     "number": "19",
-     "position": "CF-L",
-     "formation_place": 11
-    },
-    {
-     "name": "Sean Longstaff",
-     "number": "8",
-     "position": "CF-R",
-     "formation_place": 10
-    }
-   ],
-   "subs": [
-    {
-     "name": "Harry Wilson",
-     "number": "10",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Lukas Nmecha",
-     "number": "14",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Gabriel Gudmundsson",
-     "number": "3",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Daniel James",
-     "number": "7",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Ilia Gruev",
-     "number": "44",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Melvin Bard",
-     "number": "26",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Jaka Bijol",
-     "number": "15",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Michael Zetterer",
-     "number": "16",
-     "position": "SUB",
-     "formation_place": 0
-    },
-    {
-     "name": "Anton Stach",
-     "number": "18",
-     "position": "SUB",
-     "formation_place": 0
-    }
-   ],
-   "from_match": "Hull v Leeds, 2026-12-29"
   },
   "Liverpool": {
    "formation": "4-2-3-1",
@@ -3507,11 +3307,303 @@
    ],
    "from_match": "Tottenham v Brighton, 2026-12-29"
   },
+  "Estoril": {
+   "formation": "3-4-2-1",
+   "starters": [
+    {
+     "name": "Martin Turk",
+     "number": "16",
+     "position": "G",
+     "formation_place": 1
+    },
+    {
+     "name": "Xavier Sintes",
+     "number": "6",
+     "position": "CD",
+     "formation_place": 5
+    },
+    {
+     "name": "Samuel Amissah",
+     "number": "35",
+     "position": "CD-L",
+     "formation_place": 4
+    },
+    {
+     "name": "Stelios Andreou",
+     "number": "25",
+     "position": "CD-R",
+     "formation_place": 6
+    },
+    {
+     "name": "Jordan Holsgrove",
+     "number": "10",
+     "position": "CM-L",
+     "formation_place": 8
+    },
+    {
+     "name": "Antef Tsoungui",
+     "number": "5",
+     "position": "CM-R",
+     "formation_place": 7
+    },
+    {
+     "name": "Axel Camblan",
+     "number": "9",
+     "position": "LM",
+     "formation_place": 3
+    },
+    {
+     "name": "Ricard Sánchez",
+     "number": "2",
+     "position": "RM",
+     "formation_place": 2
+    },
+    {
+     "name": "Yanis Begraoui",
+     "number": "14",
+     "position": "F",
+     "formation_place": 9
+    },
+    {
+     "name": "João Carvalho",
+     "number": "12",
+     "position": "CF-L",
+     "formation_place": 11
+    },
+    {
+     "name": "Rafik Guitane",
+     "number": "99",
+     "position": "CF-R",
+     "formation_place": 10
+    }
+   ],
+   "subs": [
+    {
+     "name": "Joel Robles",
+     "number": "1",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Isma Sierra",
+     "number": "15",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Nail Omerovic",
+     "number": "11",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Tiago Brito",
+     "number": "90",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "André Lacximicant",
+     "number": "7",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Pedro Carvalho",
+     "number": "22",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Jan Montes",
+     "number": "24",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Luís Gomes",
+     "number": "80",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Fernando Medrano",
+     "number": "3",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Tiago Parente",
+     "number": "19",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Kelian Baruti Liamba",
+     "number": "48",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Peixinho",
+     "number": "17",
+     "position": "SUB",
+     "formation_place": 0
+    }
+   ],
+   "from_match": "Estoril v Alverca, 2026-12-30"
+  },
+  "Maritimo": {
+   "formation": "4-2-3-1",
+   "starters": [
+    {
+     "name": "Gonçalo Tabuaço",
+     "number": "1",
+     "position": "G",
+     "formation_place": 1
+    },
+    {
+     "name": "Romain Correia",
+     "number": "44",
+     "position": "CD-L",
+     "formation_place": 6
+    },
+    {
+     "name": "Rafael Fernandes",
+     "number": "4",
+     "position": "CD-R",
+     "formation_place": 5
+    },
+    {
+     "name": "Paulo Henrique",
+     "number": "23",
+     "position": "LB",
+     "formation_place": 3
+    },
+    {
+     "name": "Igor Julião",
+     "number": "2",
+     "position": "RB",
+     "formation_place": 2
+    },
+    {
+     "name": "Martín Tejón",
+     "number": "10",
+     "position": "AM",
+     "formation_place": 10
+    },
+    {
+     "name": "Vladan Danilovic",
+     "number": "18",
+     "position": "LM",
+     "formation_place": 4
+    },
+    {
+     "name": "Maxime Dominguez",
+     "number": "8",
+     "position": "RM",
+     "formation_place": 8
+    },
+    {
+     "name": "Adrián Butzke",
+     "number": "17",
+     "position": "F",
+     "formation_place": 9
+    },
+    {
+     "name": "Samuel Bamba",
+     "number": "27",
+     "position": "AM-L",
+     "formation_place": 11
+    },
+    {
+     "name": "Simo",
+     "number": "11",
+     "position": "AM-R",
+     "formation_place": 7
+    }
+   ],
+   "subs": [
+    {
+     "name": "Israel Ayuma",
+     "number": "66",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Mons Bassouamina",
+     "number": "12",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Alfonso Pastor",
+     "number": "13",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Maurice Boakye",
+     "number": "90",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Rodrigo Andrade",
+     "number": "6",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Nilton",
+     "number": "5",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Bryan Limbombe",
+     "number": "35",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Raphael Guzzo",
+     "number": "14",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Gábor Szalai",
+     "number": "22",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Tomas Tavares",
+     "number": "15",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Nathanael Ogbeta",
+     "number": "3",
+     "position": "SUB",
+     "formation_place": 0
+    },
+    {
+     "name": "Fran Vieites",
+     "number": "30",
+     "position": "SUB",
+     "formation_place": 0
+    }
+   ],
+   "from_match": "Maritimo v Sp Braga, 2026-12-28"
+  },
   "Santa Clara": {
    "formation": "4-2-3-1",
    "starters": [
     {
-     "name": "Lucas França",
+     "name": "Lucas Oliveira",
      "number": "1",
      "position": "G",
      "formation_place": 1

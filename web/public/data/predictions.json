@@ -9737,7 +9737,7 @@
               "betpawa_price_id": "1619824624",
               "fair_odds": 1.47,
               "price_warning": false,
-              "won": null
+              "won": true
             },
             {
               "date": "2027-01-02",
@@ -19871,7 +19871,7 @@
           "betpawa_price_id": "1619824624",
           "fair_odds": 1.47,
           "price_warning": false,
-          "won": null
+          "won": true
         },
         {
           "date": "2027-01-02",
@@ -20588,6 +20588,35 @@
         "away_1up": false,
         "home_first": true,
         "away_first": false,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Roma",
+      "away": "Frosinone",
+      "score": [
+        2,
+        1
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": false,
+        "under_2.5": false,
+        "under_3.5": true,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": true,
+        "home_first": false,
+        "away_first": true,
         "double_1x": true,
         "double_x2": false,
         "double_12": true
@@ -56155,7 +56184,7 @@
     {
       "date": "2027-01-02",
       "fixtures": 22,
-      "settled": 12
+      "settled": 13
     },
     {
       "date": "2027-01-01",

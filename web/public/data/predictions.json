@@ -9843,13 +9843,13 @@
               "betpawa_price_id": "1615251786",
               "fair_odds": 1.75,
               "price_warning": false,
-              "won": null
+              "won": true
             }
           ],
           "method": "fresh",
           "rules": "solid_value",
           "final": true,
-          "status": "pending",
+          "status": "won",
           "locked": true
         }
       },
@@ -9912,8 +9912,12 @@
             "margin": null,
             "time": "16:00",
             "kickoff_utc": "2027-01-02T16:00:00Z",
-            "won": null,
-            "betpawa_price_id": "1615251714"
+            "won": false,
+            "betpawa_price_id": "1615251714",
+            "score": [
+              2,
+              1
+            ]
           },
           {
             "match_id": "LIGUE1|2027-01-02|Monaco|Nice",
@@ -19974,13 +19978,13 @@
           "betpawa_price_id": "1615251786",
           "fair_odds": 1.75,
           "price_warning": false,
-          "won": null
+          "won": true
         }
       ],
       "method": "fresh",
       "rules": "solid_value",
       "final": true,
-      "status": "pending"
+      "status": "won"
     },
     {
       "round": "2027-01-03",
@@ -20558,6 +20562,35 @@
         "double_1x": true,
         "double_x2": true,
         "double_12": false
+      }
+    },
+    {
+      "date": "2027-01-02",
+      "home": "Brest",
+      "away": "Marseille",
+      "score": [
+        2,
+        1
+      ],
+      "outcomes": {
+        "home_win": true,
+        "draw": false,
+        "away_win": false,
+        "over_0.5": true,
+        "over_1.5": true,
+        "over_2.5": true,
+        "over_3.5": false,
+        "under_2.5": false,
+        "under_3.5": true,
+        "btts_yes": true,
+        "btts_no": false,
+        "home_1up": true,
+        "away_1up": false,
+        "home_first": true,
+        "away_first": false,
+        "double_1x": true,
+        "double_x2": false,
+        "double_12": true
       }
     },
     {
@@ -56122,7 +56155,7 @@
     {
       "date": "2027-01-02",
       "fixtures": 22,
-      "settled": 11
+      "settled": 12
     },
     {
       "date": "2027-01-01",
